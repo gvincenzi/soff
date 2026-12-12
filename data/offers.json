@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:56:06Z",
+  "generated_at": "2026-12-12T13:01:05Z",
   "count": 248,
   "sources": [
     "CercoLavoro",
@@ -9,6 +9,20 @@
     "inPA"
   ],
   "offers": [
+    {
+      "id": "inpa_d16d91753d2c4c7ba7011c0d5b5f889d",
+      "title": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO ED A TEMPO PIENO (36 ORE SETTIMANALI) DI N. 1 POSTO DI \"COLLABORATORE TECNICO MANUTENTIVO - OPER…",
+      "organization": "Comune di Ferrazzano",
+      "location": "Molise",
+      "remote": false,
+      "category": "Pubblica Amministrazione",
+      "published_at": "2026-12-12",
+      "expires_at": "2026-12-31",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d16d91753d2c4c7ba7011c0d5b5f889d",
+      "source_name": "inPA",
+      "source_type": "API",
+      "summary": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N.1 POSTO DI \"COLLABORATORE TECNICO MANUTENTIVO - OPERAIO PROFESSIONALE - CONDUTTORE MACCHINE OPERATRICI COMPLESSE\""
+    },
     {
       "id": "inpa_9217777ba5ab400485c8ffadca01dd00",
       "title": "Bando di concorso pubblico, per titoli ed esami, per la copertura, a tempo pieno indeterminato, di un posto di Istruttore Ammnistrativo - Area Istruttori - da assegnare all’Area A…",
@@ -2150,20 +2164,6 @@
       "source_name": "inPA",
       "source_type": "API",
       "summary": "Il Comune di Oppido Mamertina indice una procedura di stabilizzazione, ai sensi dell'art. 3, comma 5, del D.L. 22 aprile 2023, n. 44, convertito con modificazioni dalla L. 21 giugno 2023, n. 74, per la copertura di n. 1 posto di Istruttore…"
-    },
-    {
-      "id": "inpa_42ac86a609e84ae99986b1a05796ebe3",
-      "title": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI FUNZIONARIO AVVOCATO – AREA DEI FUNZIONARI/EQ",
-      "organization": "Libero Consorzio Comunale di Enna",
-      "location": "Sicilia",
-      "remote": false,
-      "category": "Pubblica Amministrazione",
-      "published_at": "2026-12-11",
-      "expires_at": "2026-12-31",
-      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42ac86a609e84ae99986b1a05796ebe3",
-      "source_name": "inPA",
-      "source_type": "API",
-      "summary": "Il Libero Consorzio Comunale di Enna ha indetto un concorso pubblico per esami per la copertura di n. 1 posto a tempo pieno e indeterminato di Funzionario Avvocato, inquadrato nell’Area dei Funzionari e dell’Elevata Qualificazione di cui a…"
     },
     {
       "id": "rss_1edc99f218c7",
