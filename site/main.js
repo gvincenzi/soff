@@ -507,6 +507,7 @@ function buildOfferDrawerContent(offer) {
 }
 
 function openOfferDrawer(offerId) {
+  drawerEl.classList.add('is-offer');
   lastFocusedEl = document.activeElement;
   drawerBody.innerHTML = '';
 
@@ -603,6 +604,7 @@ function buildSourcesDrawerContent() {
 }
 
 function openDrawer(type) {
+  drawerEl.classList.remove('is-offer');
   lastFocusedEl = document.activeElement;
   drawerBody.innerHTML = '';
 
