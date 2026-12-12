@@ -1,0 +1,70 @@
+name: Aggiorna dati e pubblica SOFF
+
+on:
+  schedule:
+    - cron: "30 7,18 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["master", "main"]
+    paths:
+      - "site/**"
+      - "collector/**"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Raccogli offerte SOFF
+        run: python3 collector/collect.py
+
+      - name: Salva dataset aggiornato nel repository
+        run: |
+          git config user.name "SOFF Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/offers.json data/feed.xml
+          if git diff --staged --quiet; then
+            echo "Nessuna modifica ai dati."
+          else
+            git commit -m "chore(data): aggiorna offerte SOFF"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+
+      - name: Prepara pacchetto statico per GitHub Pages
+        run: |
+          mkdir -p site/data
+          cp data/offers.json data/feed.xml site/data/
+
+      - name: Carica artifact per GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: collect-and-publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
