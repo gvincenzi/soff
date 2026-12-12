@@ -436,6 +436,9 @@ const SOURCE_DETAILS = {
   'CercoLavoro': 'Aggregatore nazionale con offerte di lavoro e percorsi di alta formazione.',
   'Remotive': 'API aperta dedicata al lavoro da remoto accessibile dall’Italia o Worldwide.',
   'Jobicy': 'API aperta per posizioni remote internazionali filtrabili per Europa/Italia.',
+  'LavoroPerTe Emilia-Romagna': 'Feed ufficiale delle offerte dei Centri per l’Impiego della Regione Emilia-Romagna.',
+  'Scambieuropei': 'Opportunità di formazione, tirocini, volontariato europeo, concorsi e borse di studio.',
+  'We Work Remotely': 'Offerte di lavoro da remoto aperte a candidati in Europa o Worldwide.',
 };
 
 function buildOfferDrawerContent(offer) {

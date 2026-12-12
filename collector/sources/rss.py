@@ -8,26 +8,90 @@ RSS_SOURCES = [
         "url": "https://www.gazzettaufficiale.it/rss/S4",
         "category": "Concorsi & Bandi",
         "location": "Italia",
+        "remote": False,
+    },
+    {
+        "name": "LavoroPerTe Emilia-Romagna",
+        "url": "https://lavoroperte.regione.emilia-romagna.it/MyPortal/RssVacancy",
+        "category": "Lavoro",
+        "location": "Emilia-Romagna",
+        "remote": False,
     },
     {
         "name": "CercoLavoro",
         "url": "https://www.cercolavoro.com/rss/offerte+lavoro+rss.jsp?idsettore=&idprovincia=&idfunzione=&qualifica=&cmd=CERCA",
         "category": "Lavoro",
         "location": "Italia",
+        "remote": False,
     },
     {
         "name": "JobAnnunci",
         "url": "http://www.jobannunci.com/rss/OfferteLavoro.php",
         "category": "Lavoro",
         "location": "Italia",
+        "remote": False,
     },
     {
         "name": "E-Recruitment",
         "url": "http://www.e-recruitment.it/rss/Ultimi.php",
         "category": "Lavoro",
         "location": "Italia",
+        "remote": False,
+    },
+    {
+        "name": "Scambieuropei",
+        "url": "https://www.scambieuropei.info/feed/",
+        "category": "Formazione",
+        "location": "Italia / Europa",
+        "remote": False,
+    },
+    {
+        "name": "We Work Remotely",
+        "url": "https://weworkremotely.com/remote-jobs.rss",
+        "category": "Lavoro Remoto / Tech",
+        "location": "Remoto (EU / Worldwide)",
+        "remote": True,
     },
 ]
+
+TRAINING_KEYWORDS = (
+    "master ", "corso ", "alta formazione", "tirocinio", "tirocini",
+    "stage", "borsa di studio", "borse di studio", "concorso", "volontariato",
+)
+
+SCAMBI_ALLOW = (
+    "tirocin", "stage", "lavoro", "concorso", "borsa", "borse",
+    "volontariat", "corpo europeo", "esc", "scambio", "training", "opportunità",
+)
+
+
+def _is_wwr_valid_for_italy(title: str, region: str, description: str) -> bool:
+    reg = (region or "").lower()
+    ttl = (title or "").lower()
+    desc = (description or "").lower()
+
+    excluded = [
+        "usa only", "us only", "north america only", "americas only",
+        "uk only", "canada only", "latam only", "apac only",
+    ]
+    combined = f"{reg} {ttl} {desc[:300]}"
+    if any(ex in combined for ex in excluded):
+        return False
+
+    allowed = ["anywhere", "worldwide", "europe", "emea", "italy", "italia", "global"]
+    if reg and any(k in reg for k in allowed):
+        return True
+    if not reg and any(k in combined for k in ["anywhere in the world", "worldwide", "europe", "emea"]):
+        return True
+    return False
+
+
+def _detect_category(default_cat: str, title: str) -> str:
+    if default_cat == "Lavoro":
+        ttl = (title or "").lower()
+        if any(k in ttl for k in TRAINING_KEYWORDS):
+            return "Formazione"
+    return default_cat
 
 
 def _parse_feed_items(xml_text: str) -> list[dict]:
@@ -40,6 +104,7 @@ def _parse_feed_items(xml_text: str) -> list[dict]:
             "link": item.findtext("link") or "",
             "date": item.findtext("pubDate") or "",
             "description": item.findtext("description") or "",
+            "region": item.findtext("region") or "",
         })
 
     if items:
@@ -57,6 +122,7 @@ def _parse_feed_items(xml_text: str) -> list[dict]:
             "link": l.attrib.get("href", "") if l is not None else "",
             "date": d.text if d is not None and d.text else "",
             "description": s.text if s is not None and s.text else "",
+            "region": "",
         })
 
     return items
@@ -80,17 +146,27 @@ def collect_rss() -> list[dict]:
             if not title or not link:
                 continue
 
-            # Salta eventuali graduatorie pure dalla Gazzetta Ufficiale per mantenere la bacheca orientata ai bandi aperti
             if src["name"] == "Gazzetta Ufficiale S4" and "GRADUATORIA" in title.upper():
                 continue
+
+            if src["name"] == "Scambieuropei":
+                text_check = f"{title} {item['description']}".lower()
+                if not any(k in text_check for k in SCAMBI_ALLOW):
+                    continue
+
+            if src["name"] == "We Work Remotely":
+                if not _is_wwr_valid_for_italy(title, item.get("region", ""), item["description"]):
+                    continue
+
+            category = _detect_category(src["category"], title)
 
             offers.append({
                 "id": make_id("rss", link),
                 "title": title,
                 "organization": src["name"],
                 "location": src["location"],
-                "remote": False,
-                "category": src["category"],
+                "remote": src["remote"],
+                "category": category,
                 "published_at": normalize_date(item["date"]) or today,
                 "expires_at": "",
                 "url": link,
