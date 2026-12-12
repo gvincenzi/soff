@@ -1,11 +1,12 @@
 import json
+import ssl
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
 
 HEADERS = {
-    "User-Agent": "SOFF-Civic-Test/0.1 (Open Data & RSS exploration)"
+    "User-Agent": "Mozilla/5.0 (compatible; SOFF-Civic-Test/0.1; +https://github.com/gvincenzi/soff)"
 }
 
 
@@ -20,96 +21,51 @@ def fetch_text(url: str, method: str = "GET", payload: dict | None = None, extra
         headers["Content-Type"] = "application/json"
 
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=15, context=ctx) as resp:
         return resp.status, resp.read().decode("utf-8", errors="replace")
 
 
 def test_inpa():
-    print("\n================ inPA (verifica endpoint ricerca) ================")
-    url = "https://portale.inpa.gov.it/concorsi-open/api/bando/search"
-    payload = {"page": 0, "size": 5}
+    print("\n================ inPA (endpoint reale) ================")
+    url = "https://portale.inpa.gov.it/concorsi-smart/api/concorso-public-area/search-better?page=0&size=10"
+    payload = {}
 
     try:
         status, body = fetch_text(
             url,
             method="POST",
             payload=payload,
-            extra_headers={"Accept": "application/json"}
+            extra_headers={
+                "Accept": "application/json",
+                "Origin": "https://www.inpa.gov.it",
+                "Referer": "https://www.inpa.gov.it/"
+            }
         )
-        print(f"HTTP {status} ricevuto.")
+        print(f"HTTP {status} ricevuto!")
         data = json.loads(body)
         items = data.get("content") or data.get("results") or []
-        print(f"Elementi trovati nella pagina: {len(items)} (totale: {data.get('totalElements', 'N/D')})")
-        for item in items[:5]:
-            titolo = item.get("titolo") or item.get("descrizione") or "Senza titolo"
-            ente = item.get("ente") or item.get("nomeEnte") or "Ente N/D"
-            scadenza = str(item.get("dataScadenza") or "")[:10]
-            print(f"- {titolo[:90]} | {ente} (scad: {scadenza})")
+        print(f"Elementi nella pagina: {len(items)} | Totale bandi: {data.get('totalElements', 'N/D')}")
+
+        if items:
+            print(f"Chiavi disponibili nel JSON: {list(items[0].keys())}\n")
+            for item in items[:5]:
+                titolo = item.get("titolo") or item.get("descrizioneBreve") or item.get("codice") or "Senza titolo"
+                enti = item.get("entiRiferimento") or item.get("ente") or "N/D"
+                scad = str(item.get("dataScadenza") or "")[:10]
+                print(f"- {str(titolo)[:95]}")
+                print(f"  Ente: {enti} | Scadenza: {scad} | ID: {item.get('id', 'N/D')}")
     except urllib.error.HTTPError as e:
-        snippet = e.read().decode("utf-8", errors="replace")[:200].replace("\n", " ")
+        snippet = e.read().decode("utf-8", errors="replace")[:300].replace("\n", " ")
         print(f"Errore HTTP {e.code} da inPA: {snippet}")
     except Exception as e:
         print(f"Errore connessione inPA: {e}")
-
-
-def is_valid_for_italy(title: str, location_text: str) -> bool:
-    loc = (location_text or "").lower()
-    ttl = (title or "").lower()
-
-    allowed_geo = ["italy", "italia", "europe", "emea", "worldwide", "anywhere"]
-    if not any(k in loc for k in allowed_geo):
-        return False
-
-    # Esclude offerte etichettate Europe/EMEA ma vincolate ad altri paesi nel titolo o nella location
-    excluded_markers = [
-        "usa only", "us only", "uk only", "united kingdom", "germany", "deutschland",
-        "switzerland", "france", "spain", "netherlands", "poland", "nordics",
-        "latam", "canada", "australia", "(m/w/d)", "(m/f/d)"
-    ]
-    combined = f"{loc} {ttl}"
-    if any(ex in combined for ex in excluded_markers) and "italy" not in combined and "italia" not in combined:
-        return False
-
-    return True
-
-
-def test_remotive():
-    print("\n================ REMOTIVE (filtro stretto Italia/EU/Worldwide) ================")
-    try:
-        _, body = fetch_text("https://remotive.com/api/remote-jobs?limit=50")
-        jobs = json.loads(body).get("jobs", [])
-        relevant = [
-            j for j in jobs
-            if is_valid_for_italy(j.get("title", ""), j.get("candidate_required_location", ""))
-        ]
-        print(f"Ricevute {len(jobs)} offerte | Valide per Italia: {len(relevant)}")
-        for j in relevant[:5]:
-            print(f"- {j.get('title')} | {j.get('company_name')} | {j.get('candidate_required_location')}")
-    except Exception as e:
-        print(f"Errore Remotive: {e}")
-
-
-def test_jobicy():
-    print("\n================ JOBICY (filtro stretto Italia/EU/Worldwide) ================")
-    try:
-        _, body = fetch_text("https://jobicy.com/api/v2/remote-jobs?count=50")
-        jobs = json.loads(body).get("jobs", [])
-        relevant = [
-            j for j in jobs
-            if is_valid_for_italy(j.get("jobTitle", ""), j.get("jobGeo", ""))
-        ]
-        print(f"Ricevute {len(jobs)} offerte | Valide per Italia: {len(relevant)}")
-        for j in relevant[:5]:
-            print(f"- {j.get('jobTitle')} | {j.get('companyName')} | {j.get('jobGeo')}")
-    except Exception as e:
-        print(f"Errore Jobicy: {e}")
 
 
 def parse_rss_or_atom(xml_text: str) -> list[dict]:
     root = ET.fromstring(xml_text)
     entries = []
 
-    # Caso 1: RSS 2.0 (<channel><item>...)
     items = root.findall(".//item")
     if items:
         for item in items:
@@ -120,7 +76,6 @@ def parse_rss_or_atom(xml_text: str) -> list[dict]:
             })
         return entries
 
-    # Caso 2: Atom (<entry>...)
     ns = {"atom": "http://www.w3.org/2005/Atom"}
     atom_entries = root.findall(".//atom:entry", ns) or root.findall(".//entry")
     for entry in atom_entries:
@@ -140,27 +95,38 @@ def parse_rss_or_atom(xml_text: str) -> list[dict]:
     return entries
 
 
-def test_rss_feeds():
-    print("\n================ TEST LETTORE RSS / ATOM ================")
-    # Aggiungi qui eventuali feed RSS storici di SoffBlog o nuovi portali italiani da verificare
-    rss_feeds = [
-        ("Gazzetta Ufficiale - Concorsi (verifica storica)", "https://www.gazzettaufficiale.it/rss/S4"),
+def test_historical_rss():
+    print("\n================ TEST FEED RSS STORICI + GAZZETTA ================")
+    feeds = [
+        ("Gazzetta Ufficiale S4", "https://www.gazzettaufficiale.it/rss/S4"),
+        ("LavoroPerTe Calabria", "https://lavoroperte.politicheattivecalabria.it/MyPortal/RssVacancy"),
+        ("Monster Italia", "http://rss.jobsearch.monster.com/rssquery.ashx?rad_units=km&cy=it&pp=15&sort=rv.di.dt&geo=Calabria%2c2%2c0%2c0%2c1257&baseurl=offerte-lavoro.monster.it"),
+        ("Corriere Lavoro", "https://lavoro.corriere.it/Annunci.aspx?XSLTTYpe=2&SedeID=/2568724/2568746/2568747/&btnCercaClicked=True&btnCercaClicked=True"),
+        ("Repubblica MioJob", "https://www.repubblica.it/economia/miojob/rss/offerte/lavoro/cerca/offer_location_region-calabria"),
+        ("Jobbydoo Blog", "https://www.jobbydoo.it/blog/feed"),
+        ("LavoraConNoi Italia", "https://www.lavoraconnoi-italia.it/feed/"),
+        ("CercoLavoro", "https://www.cercolavoro.com/rss/offerte+lavoro+rss.jsp?idsettore=&idprovincia=62&idfunzione=&qualifica=&cmd=CERCA"),
+        ("Corriere del Lavoro", "https://www.corrieredellavoro.com/feed-rss-lavoro/offerte-di-lavoro.asp?p=CS"),
+        ("JobAnnunci", "http://www.jobannunci.com/rss/OfferteLavoro.php"),
+        ("E-Recruitment", "http://www.e-recruitment.it/rss/Ultimi.php"),
     ]
 
-    for name, url in rss_feeds:
-        print(f"\n--- {name} ---")
+    for name, url in feeds:
         try:
-            status, xml_body = fetch_text(url)
-            items = parse_rss_or_atom(xml_body)
-            print(f"HTTP {status} | Trovati {len(items)} elementi")
-            for it in items[:5]:
-                print(f"- {it['title'][:90]} ({it['date'][:16]})")
+            status, body = fetch_text(url)
+            items = parse_rss_or_atom(body)
+            first_info = ""
+            if items:
+                first_info = f" | Ultimo: '{items[0]['title'][:50]}' ({items[0]['date'][:20]})"
+            print(f"[OK] {name}: HTTP {status}, {len(items)} elementi{first_info}")
+        except urllib.error.HTTPError as e:
+            print(f"[KO] {name}: HTTP {e.code}")
+        except ET.ParseError:
+            print(f"[KO] {name}: Risposta ricevuta ma non è XML/RSS valido (probabile pagina HTML/redirect)")
         except Exception as e:
-            print(f"Errore lettura feed {url}: {e}")
+            print(f"[KO] {name}: {type(e).__name__} - {str(e)[:80]}")
 
 
 if __name__ == "__main__":
     test_inpa()
-    test_remotive()
-    test_jobicy()
-    test_rss_feeds()
+    test_historical_rss()
