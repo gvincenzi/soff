@@ -54,6 +54,7 @@
   flex-direction: column;
   transform: translateX(100%);
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
 }
 
 .drawer.is-open {
@@ -64,8 +65,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 18px 22px;
+  padding: 20px 26px;
   border-bottom: 1px solid var(--soff-border);
+  position: relative; z-index: 1;
 }
 
 .drawer-title {
@@ -95,23 +97,26 @@
 }
 
 .drawer-body {
-  padding: 22px;
+  padding: 28px 26px;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 28px;
+  position: relative; z-index: 1;
 }
 
 .drawer-section h3 {
-  margin: 0 0 8px;
-  font-size: 1rem;
+  margin: 0 0 14px;
+  font-size: 1.14rem;
   font-weight: 700;
+  line-height: 1.38;
   color: var(--soff-ink);
 }
 
 .drawer-section p {
-  margin: 0 0 10px;
-  font-size: 0.92rem;
+  margin: 0 0 14px;
+  font-size: 0.94rem;
+  line-height: 1.65;
   color: var(--soff-slate);
 }
 
@@ -303,4 +308,51 @@
 
 .author-hub a:hover {
   text-decoration: underline;
+}
+
+/* Dettaglio singola offerta nel drawer */
+.drawer-offer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.drawer-offer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px;
+  margin: 16px 0 20px;
+  border-radius: 10px;
+  border: 1px solid var(--soff-border);
+  background: var(--soff-bg);
+  font-size: 0.9rem;
+  color: var(--soff-slate);
+}
+
+.drawer-offer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--soff-border);
+}
+
+/* Filigrana logo quadrato nel dettaglio offerta */
+.drawer-watermark {
+  position: absolute;
+  right: -28px;
+  bottom: -24px;
+  width: 210px;
+  height: 210px;
+  opacity: 0.08;
+  pointer-events: none;
+  z-index: 0;
+  display: none;
+}
+
+.drawer.is-offer .drawer-watermark {
+  display: block;
 }

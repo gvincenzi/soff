@@ -249,6 +249,19 @@
       </button>
     </div>
     <div id="drawer-body" class="drawer-body"></div>
+    <svg class="drawer-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <mask id="soff-watermark-mask">
+          <rect width="100" height="100" fill="white"/>
+          <circle cx="50" cy="50" r="11" fill="black"/>
+          <circle cx="18" cy="50" r="10" fill="black"/>
+          <circle cx="82" cy="50" r="12" fill="black"/>
+        </mask>
+      </defs>
+      <circle cx="50" cy="50" r="32" fill="var(--soff-wheel-now)" mask="url(#soff-watermark-mask)"/>
+      <path d="M 3 50 H 19 M 14 45 L 20 50 L 14 55" fill="none" stroke="var(--soff-wheel-now)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 76 50 H 95 M 89 44 L 96 50 L 89 56" fill="none" stroke="var(--soff-magenta)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
   </aside>
 
   <template id="tpl-drawer-project">
