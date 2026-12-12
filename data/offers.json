@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T10:46:11Z",
-  "count": 245,
+  "generated_at": "2026-12-12T12:56:06Z",
+  "count": 248,
   "sources": [
     "CercoLavoro",
     "Gazzetta Ufficiale S4",
@@ -9,6 +9,20 @@
     "inPA"
   ],
   "offers": [
+    {
+      "id": "inpa_9217777ba5ab400485c8ffadca01dd00",
+      "title": "Bando di concorso pubblico, per titoli ed esami, per la copertura, a tempo pieno indeterminato, di un posto di Istruttore Ammnistrativo - Area Istruttori - da assegnare all’Area A…",
+      "organization": "Comune di Villanova Monteleone",
+      "location": "Sardegna",
+      "remote": false,
+      "category": "Pubblica Amministrazione",
+      "published_at": "2026-12-12",
+      "expires_at": "2027-01-11",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9217777ba5ab400485c8ffadca01dd00",
+      "source_name": "inPA",
+      "source_type": "API",
+      "summary": "Bando di concorso pubblico, per titoli ed esami, per la copertura, a tempo pieno indeterminato, di un posto di Istruttore Ammnistrativo - Area Istruttori - da assegnare all’Area Amministrativa – Servizi Demografici ."
+    },
     {
       "id": "inpa_e28e3c54cb404e6394d4a1ccd9375a57",
       "title": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA PER N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AGENTE DI POLIZIA LOCALE, EX ART. 30 DEL D.LGS. N. 165/2001, PRESSO IL SERVIZIO “…",
@@ -1438,6 +1452,48 @@
       "summary": "Cosa farai Assemblaggio meccanico di macchine e impianti. Cablaggio elettrico e settaggio dei dispositivi di controllo. Collaudo interno di macchine ed impianti elettromeccanici. Smontaggio e attività di manutenzione preventiva. Requisiti…"
     },
     {
+      "id": "jobicy_168634",
+      "title": "Junior Sales Representative - DACH (f/m/d)",
+      "organization": "ecosio",
+      "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
+      "remote": true,
+      "category": "Lavoro Remoto / Tech",
+      "published_at": "2026-12-12",
+      "expires_at": "",
+      "url": "https://jobicy.com/jobs/168634-junior-sales-representative-dach-f-m-d",
+      "source_name": "Jobicy",
+      "source_type": "API",
+      "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading globa…"
+    },
+    {
+      "id": "jobicy_168632",
+      "title": "Full Stack Developer - Java & React (f/m/d)",
+      "organization": "ecosio",
+      "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
+      "remote": true,
+      "category": "Lavoro Remoto / Tech",
+      "published_at": "2026-12-12",
+      "expires_at": "",
+      "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4",
+      "source_name": "Jobicy",
+      "source_type": "API",
+      "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading globa…"
+    },
+    {
+      "id": "jobicy_168597",
+      "title": "Senior Application Security Engineer",
+      "organization": "ShopFully",
+      "location": "Italy, Spain",
+      "remote": true,
+      "category": "Lavoro Remoto / Tech",
+      "published_at": "2026-12-12",
+      "expires_at": "",
+      "url": "https://jobicy.com/jobs/168597-senior-application-security-engineer-7",
+      "source_name": "Jobicy",
+      "source_type": "API",
+      "summary": "We are the platform turning browsing into shopping. We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping…"
+    },
+    {
       "id": "jobicy_168587",
       "title": "Senior Event Marketer, Northern Europe",
       "organization": "Bloomreach",
@@ -2110,20 +2166,6 @@
       "summary": "Il Libero Consorzio Comunale di Enna ha indetto un concorso pubblico per esami per la copertura di n. 1 posto a tempo pieno e indeterminato di Funzionario Avvocato, inquadrato nell’Area dei Funzionari e dell’Elevata Qualificazione di cui a…"
     },
     {
-      "id": "inpa_40497109711e47f391c5a6bb7801b210",
-      "title": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI ESECUTORE TECNICO - AREA DEGLI OPERATORI ESPERTI - PRESSO IL…",
-      "organization": "Comune di Varazze",
-      "location": "Liguria",
-      "remote": false,
-      "category": "Pubblica Amministrazione",
-      "published_at": "2026-12-11",
-      "expires_at": "2026-12-31",
-      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=40497109711e47f391c5a6bb7801b210",
-      "source_name": "inPA",
-      "source_type": "API",
-      "summary": "Concorso Esecutori Tecnici"
-    },
-    {
       "id": "rss_1edc99f218c7",
       "title": "MINISTERO DELLA DIFESA - CONCORSO",
       "organization": "Gazzetta Ufficiale S4",
@@ -2377,7 +2419,7 @@
     },
     {
       "id": "rss_b38a3522cbdf",
-      "title": "UNIVERSITA' DI URBINO «CARLO BO» - CONCORSO (scad. 10 gennaio 2026)",
+      "title": "UNIVERSITA' DI URBINO «CARLO BO» - CONCORSO (scad. 10 gennaio 2027)",
       "organization": "Gazzetta Ufficiale S4",
       "location": "Italia",
       "remote": false,
@@ -3035,7 +3077,7 @@
     },
     {
       "id": "rss_7a017962c5fe",
-      "title": "AZIENDA SANITARIA LOCALE DI MATERA - CONCORSO (scad. 10 gennaio 2026)",
+      "title": "AZIENDA SANITARIA LOCALE DI MATERA - CONCORSO (scad. 10 gennaio 2027)",
       "organization": "Gazzetta Ufficiale S4",
       "location": "Italia",
       "remote": false,
