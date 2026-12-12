@@ -6,6 +6,24 @@
   <title>SOFF · Sorgenti Open Formazione &amp; Futuro</title>
   <meta name="description" content="Bacheca civica di lavoro e formazione da fonti aperte · Erede di SoffBlog (dal 17 maggio 2012)" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#D6007F" />
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="SOFF" />
+  <meta property="og:title" content="SOFF · Sorgenti Open Formazione &amp; Futuro" />
+  <meta property="og:description" content="Bacheca civica di lavoro e formazione da fonti aperte · Erede di SoffBlog (dal 17 maggio 2012)" />
+  <meta property="og:url" content="https://gvincenzi.github.io/soff/" />
+  <meta property="og:image" content="https://gvincenzi.github.io/soff/icon-180.png" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SOFF · Sorgenti Open Formazione &amp; Futuro" />
+  <meta name="twitter:description" content="Bacheca civica di lavoro e formazione da fonti aperte · Erede di SoffBlog (dal 17 maggio 2012)" />
+  <meta name="twitter:image" content="https://gvincenzi.github.io/soff/icon-180.png" />
+
   <link rel="alternate" type="application/rss+xml" title="SOFF Feed RSS" href="./data/feed.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,6 +37,7 @@
     })();
   </script>
   <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./drawer.css" />
 </head>
 <body>
   <header class="navbar">
@@ -52,9 +71,53 @@
         </svg>
       </a>
 
-      <nav class="navbar-actions" aria-label="Strumenti e dati">
-        <a class="nav-pill" href="./data/offers.json" target="_blank" rel="noopener">JSON</a>
-        <a class="nav-pill" href="./data/feed.xml" target="_blank" rel="noopener">RSS</a>
+      <nav class="navbar-actions" aria-label="Informazioni e dati aperti">
+        <button class="nav-btn" type="button" data-drawer="project">Progetto</button>
+        <button class="nav-btn" type="button" data-drawer="sources">Sorgenti</button>
+        <button class="nav-btn" type="button" data-drawer="license">Open Source</button>
+        <div class="share-wrap">
+          <button id="share-trigger" class="share-trigger" type="button" aria-expanded="false" aria-haspopup="menu" aria-label="Condividi SOFF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span class="share-trigger-label">Condividi</span>
+          </button>
+
+          <div id="share-popover" class="share-popover" role="menu" hidden>
+            <button id="share-copy" class="share-item" type="button" role="menuitem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+              <span id="share-copy-label">Copia il link</span>
+            </button>
+
+            <a id="share-x" class="share-item" href="#" target="_blank" rel="noopener noreferrer" role="menuitem">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              <span>Condividi su X</span>
+            </a>
+
+            <a id="share-linkedin" class="share-item" href="#" target="_blank" rel="noopener noreferrer" role="menuitem">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>Condividi su LinkedIn</span>
+            </a>
+
+            <a id="share-whatsapp" class="share-item" href="#" target="_blank" rel="noopener noreferrer" role="menuitem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span>Invia su WhatsApp</span>
+            </a>
+          </div>
+        </div>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambia tema chiaro/scuro" title="Cambia tema">
           <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
@@ -140,9 +203,25 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>SOFF</strong> · Sorgenti Open Formazione &amp; Futuro · Dal 17 maggio 2012.
+      <div class="footer-brand">
+        <svg class="footer-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="28" height="28" aria-hidden="true">
+          <defs>
+            <mask id="soff-footer-mask">
+              <rect width="100" height="100" fill="white"/>
+              <circle cx="50" cy="50" r="11" fill="black"/>
+              <circle cx="18" cy="50" r="10" fill="black"/>
+              <circle cx="82" cy="50" r="12" fill="black"/>
+            </mask>
+          </defs>
+          <circle cx="50" cy="50" r="32" fill="var(--soff-wheel-now)" mask="url(#soff-footer-mask)"/>
+          <path d="M 3 50 H 19 M 14 45 L 20 50 L 14 55" fill="none" stroke="var(--soff-wheel-now)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 76 50 H 95 M 89 44 L 96 50 L 89 56" fill="none" stroke="var(--soff-magenta)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <strong>SOFF</strong> · Sorgenti Open Formazione &amp; Futuro · Dal 17 maggio 2012.
+        </div>
       </div>
+
       <div class="footer-links">
         <a href="https://github.com/gvincenzi/soff" target="_blank" rel="noopener">Codice su GitHub</a>
         <a href="./data/offers.json" target="_blank" rel="noopener">Dataset JSON</a>
@@ -157,6 +236,107 @@
       <path d="M12 19V5M5 12l7-7 7 7"/>
     </svg>
   </button>
+
+    <!-- Drawer laterale informativo -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="info-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="drawer-title" class="drawer-title"></h2>
+      <button id="drawer-close" class="drawer-close" type="button" aria-label="Chiudi pannello">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <template id="tpl-drawer-project">
+    <div class="drawer-section">
+      <span class="drawer-kicker">Dal 17 maggio 2012</span>
+      <h3>Dalla memoria di SoffBlog al nuovo SOFF</h3>
+      <p>
+        <strong>Sorgenti Open Formazione &amp; Futuro</strong> raccoglie l'eredità di <em>SoffBlog</em>, nato nel maggio 2012 su Altervista e alimentato negli anni dai progetti open source <code>byoflow</code> e <code>gistflow</code>.
+      </p>
+      <p>
+        L'obiettivo rimane lo stesso di quindici anni fa, con strumenti contemporanei: offrire ai cittadini un punto unico, gratuito e trasparente per orientarsi tra opportunità di lavoro, concorsi pubblici e percorsi formativi in Italia.
+      </p>
+    </div>
+
+    <div class="drawer-section">
+      <h3>Principi del servizio civico</h3>
+      <ul class="drawer-list">
+        <li><strong>Zero pubblicità:</strong> nessun banner, nessun annuncio sponsorizzato, nessuna profilazione degli utenti.</li>
+        <li><strong>Rimando diretto alle fonti:</strong> ogni scheda punta all'ente o al portale originale dove completare la candidatura.</li>
+        <li><strong>Architettura leggera:</strong> nessun database server da mantenere, aggiornamento automatico quotidiano e pubblicazione statica.</li>
+      </ul>
+    </div>
+
+    <div class="drawer-section">
+      <span class="drawer-kicker">Gli autori</span>
+      <h3>Origine e sviluppo</h3>
+
+      <div class="drawer-links">
+        <div class="author-card">
+          <div class="author-header">
+            <strong>Giancarlo Vivone</strong>
+            <a class="author-link" href="https://www.linkedin.com/in/giancarlo-vivone-36007432/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+          <p class="author-bio">
+            Esperto di sviluppo locale, etica d'impresa e responsabilità sociale (Cosenza), laureato in Scienze Economiche e Sociali all'Unical e auditor SA 8000. Presidente dell'APS ResponsabItaly, co-fondatore del Manifesto A23 e attivo nella finanza etica con Banca Etica, è stato Responsabile del Servizio Orientamento e Fabbisogno Formativo (SOFF) della Provincia di Cosenza da cui nacque l'iniziativa originaria.
+          </p>
+        </div>
+
+        <div class="author-card">
+          <div class="author-header">
+            <strong>Giuseppe Vincenzi</strong>
+            <a class="author-link" href="https://gvincenzi.github.io" target="_blank" rel="noopener">Sito personale ↗</a>
+          </div>
+          <p class="author-bio">
+            Ingegnere dell'automazione industriale e IT Process / Technical Architect per AirFrance a Parigi, attivo tra sviluppo software, API e gestione dei dati, oltre che autore di manuali tecnici, musicista e autore teatrale.
+          </p>
+          <p class="author-hub">
+            SOFF è inserito tra le soluzioni software del suo
+            <a href="https://gvincenzi.github.io/civictech" target="_blank" rel="noopener">Hub Civic Tech ↗</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-drawer-license">
+    <div class="drawer-section">
+      <span class="drawer-kicker">Codice &amp; Dati Aperti</span>
+      <h3>Open Source e Trasparenza</h3>
+      <p>
+        Il raccoglitore dati in Python, i workflow di automazione su GitHub Actions e l'interfaccia web statica sono interamente pubblici e ispezionabili su GitHub.
+      </p>
+      <div class="drawer-links">
+        <a class="drawer-link-card" href="https://github.com/gvincenzi/soff" target="_blank" rel="noopener">
+          <strong>Repository SOFF su GitHub</strong>
+          <span>Codice sorgente, workflow e segnalazione nuove fonti</span>
+        </a>
+        <a class="drawer-link-card" href="https://github.com/gvincenzi/gistflow" target="_blank" rel="noopener">
+          <strong>GistFlow (progetto storico)</strong>
+          <span>L'evoluzione Java da cui nasce l'idea dei connettori modulari</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="drawer-section">
+      <h3>Riutilizzo dei dati</h3>
+      <p>
+        Il dataset aggregato è esportato automaticamente in formato aperto senza necessità di registrazione:
+      </p>
+      <div class="drawer-actions-row">
+        <a class="nav-pill" href="./data/offers.json" target="_blank" rel="noopener">Scarica offers.json</a>
+        <a class="nav-pill" href="./data/feed.xml" target="_blank" rel="noopener">Apri feed.xml (RSS)</a>
+      </div>
+      <p class="drawer-note">
+        I singoli annunci restano soggetti ai termini e alle licenze delle rispettive fonti originali (es. Pubblica Amministrazione, Gazzetta Ufficiale, portali terzi).
+      </p>
+    </div>
+  </template>
 
   <script src="./main.js" defer></script>
 </body>

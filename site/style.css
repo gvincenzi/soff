@@ -607,3 +607,114 @@ select:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* Menu Condividi nella Navbar */
+.share-wrap {
+  position: relative;
+}
+
+.share-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--soff-border);
+  background: var(--soff-surface);
+  color: var(--soff-ink);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.share-trigger:hover,
+.share-trigger[aria-expanded="true"] {
+  border-color: var(--soff-magenta);
+  color: var(--soff-magenta);
+  background: var(--soff-magenta-soft);
+}
+
+.share-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 80;
+  width: 230px;
+  padding: 6px;
+  border-radius: 12px;
+  border: 1px solid var(--soff-border);
+  background: var(--soff-surface);
+  box-shadow: var(--soff-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.share-popover[hidden] {
+  display: none;
+}
+
+.share-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--soff-ink);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.16s, color 0.16s;
+}
+
+.share-item:hover {
+  background: var(--soff-magenta-soft);
+  color: var(--soff-magenta);
+}
+
+.share-item.is-copied {
+  color: var(--soff-magenta);
+}
+
+@media (max-width: 600px) {
+  .share-trigger-label {
+    display: none;
+  }
+  .share-trigger {
+    width: 36px;
+    padding: 0;
+    justify-content: center;
+  }
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-icon {
+  flex-shrink: 0;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.footer-brand:hover .footer-icon {
+  transform: rotate(90deg);
+}

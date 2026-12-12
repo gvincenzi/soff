@@ -305,3 +305,194 @@ loadMoreBtn.addEventListener('click', () => {
 });
 
 init();
+
+/* ---------------- Drawer informativo ---------------- */
+const drawerEl = document.getElementById('info-drawer');
+const drawerBackdrop = document.getElementById('drawer-backdrop');
+const drawerTitle = document.getElementById('drawer-title');
+const drawerBody = document.getElementById('drawer-body');
+const drawerCloseBtn = document.getElementById('drawer-close');
+let lastFocusedEl = null;
+
+const SOURCE_DETAILS = {
+  'inPA': 'Portale unico del reclutamento nella Pubblica Amministrazione italiana (concorsi, mobilità, incarichi).',
+  'Gazzetta Ufficiale S4': 'Feed ufficiale dei concorsi ed esami pubblicati nella 4ª Serie Speciale.',
+  'CercoLavoro': 'Aggregatore nazionale con offerte di lavoro e percorsi di alta formazione.',
+  'Remotive': 'API aperta dedicata al lavoro da remoto accessibile dall’Italia o Worldwide.',
+  'Jobicy': 'API aperta per posizioni remote internazionali filtrabili per Europa/Italia.',
+};
+
+function buildSourcesDrawerContent() {
+  const wrap = createEl('div', 'drawer-section');
+  wrap.appendChild(createEl('span', 'drawer-kicker', 'Pipeline automatica'));
+  const h3 = createEl('h3', '', 'Fonti attive oggi');
+  wrap.appendChild(h3);
+
+  const intro = createEl(
+    'p',
+    '',
+    'Le offerte sono raccolte due volte al giorno da GitHub Actions, ripulite dai duplicati e pubblicate senza alcun database.'
+  );
+  wrap.appendChild(intro);
+
+  const counts = {};
+  const types = {};
+  for (const offer of allOffers) {
+    const name = offer.source_name || 'Altro';
+    counts[name] = (counts[name] || 0) + 1;
+    types[name] = offer.source_type || 'API';
+  }
+
+  const list = createEl('div', 'drawer-links');
+  const names = Object.keys(counts).sort();
+
+  if (names.length === 0) {
+    list.appendChild(createEl('p', 'drawer-note', 'Nessuna sorgente ancora caricata.'));
+  } else {
+    for (const name of names) {
+      const item = createEl('div', 'source-item');
+      const top = createEl('div', 'source-item-top');
+      top.appendChild(createEl('span', 'source-item-name', `${name} · ${types[name]}`));
+      top.appendChild(createEl('span', 'source-item-count', `${counts[name]} offerte`));
+      item.appendChild(top);
+
+      if (SOURCE_DETAILS[name]) {
+        item.appendChild(createEl('p', 'source-item-desc', SOURCE_DETAILS[name]));
+      }
+
+      const filterBtn = createEl('button', 'source-filter-btn', 'Mostra in bacheca →');
+      filterBtn.type = 'button';
+      filterBtn.addEventListener('click', () => {
+        srcSelect.value = name;
+        applyFilters(true);
+        closeDrawer();
+      });
+      item.appendChild(filterBtn);
+      list.appendChild(item);
+    }
+  }
+
+  wrap.appendChild(list);
+  return wrap;
+}
+
+function openDrawer(type) {
+  lastFocusedEl = document.activeElement;
+  drawerBody.innerHTML = '';
+
+  if (type === 'project') {
+    drawerTitle.textContent = 'Il progetto SOFF';
+    const tpl = document.getElementById('tpl-drawer-project');
+    drawerBody.appendChild(tpl.content.cloneNode(true));
+  } else if (type === 'license') {
+    drawerTitle.textContent = 'Licenza & Open Source';
+    const tpl = document.getElementById('tpl-drawer-license');
+    drawerBody.appendChild(tpl.content.cloneNode(true));
+  } else if (type === 'sources') {
+    drawerTitle.textContent = 'Sorgenti aperte';
+    drawerBody.appendChild(buildSourcesDrawerContent());
+  }
+
+  drawerBackdrop.hidden = false;
+  drawerEl.hidden = false;
+  document.body.style.overflow = 'hidden';
+
+  requestAnimationFrame(() => {
+    drawerBackdrop.classList.add('is-open');
+    drawerEl.classList.add('is-open');
+    drawerCloseBtn.focus();
+  });
+}
+
+function closeDrawer() {
+  drawerBackdrop.classList.remove('is-open');
+  drawerEl.classList.remove('is-open');
+  document.body.style.overflow = '';
+
+  setTimeout(() => {
+    drawerBackdrop.hidden = true;
+    drawerEl.hidden = true;
+    if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+      lastFocusedEl.focus();
+    }
+  }, 260);
+}
+
+for (const btn of document.querySelectorAll('[data-drawer]')) {
+  btn.addEventListener('click', () => openDrawer(btn.dataset.drawer));
+}
+
+drawerCloseBtn.addEventListener('click', closeDrawer);
+drawerBackdrop.addEventListener('click', closeDrawer);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !drawerEl.hidden) {
+    closeDrawer();
+  }
+});
+
+/* ---------------- Menu Condividi ---------------- */
+const shareTrigger = document.getElementById('share-trigger');
+const sharePopover = document.getElementById('share-popover');
+const shareCopyBtn = document.getElementById('share-copy');
+const shareCopyLabel = document.getElementById('share-copy-label');
+const shareX = document.getElementById('share-x');
+const shareLinkedin = document.getElementById('share-linkedin');
+const shareWhatsapp = document.getElementById('share-whatsapp');
+
+function updateShareLinks() {
+  const url = window.location.href;
+  const text = 'SOFF · Sorgenti Open Formazione & Futuro — Bacheca civica di lavoro e formazione da fonti aperte';
+  const encUrl = encodeURIComponent(url);
+  const encText = encodeURIComponent(text);
+
+  shareX.href = `https://twitter.com/intent/tweet?text=${encText}&url=${encUrl}`;
+  shareLinkedin.href = `https://www.linkedin.com/sharing/share-offsite/?url=${encUrl}`;
+  shareWhatsapp.href = `https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`;
+}
+
+function closeShareMenu() {
+  if (!sharePopover || sharePopover.hidden) return;
+  sharePopover.hidden = true;
+  shareTrigger.setAttribute('aria-expanded', 'false');
+}
+
+if (shareTrigger && sharePopover) {
+  shareTrigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = !sharePopover.hidden;
+    if (isOpen) {
+      closeShareMenu();
+    } else {
+      updateShareLinks();
+      sharePopover.hidden = false;
+      shareTrigger.setAttribute('aria-expanded', 'true');
+    }
+  });
+
+  shareCopyBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      shareCopyLabel.textContent = 'Link copiato!';
+      shareCopyBtn.classList.add('is-copied');
+      setTimeout(() => {
+        shareCopyLabel.textContent = 'Copia il link';
+        shareCopyBtn.classList.remove('is-copied');
+        closeShareMenu();
+      }, 1100);
+    } catch {
+      window.prompt('Copia questo link per condividere SOFF:', window.location.href);
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!sharePopover.hidden && !e.target.closest('.share-wrap')) {
+      closeShareMenu();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeShareMenu();
+    }
+  });
+}
