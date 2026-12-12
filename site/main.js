@@ -21,6 +21,83 @@ let allOffers = [];
 let filteredOffers = [];
 let visibleLimit = PAGE_SIZE;
 let debounceTimer = null;
+let activeOfferId = null;
+
+function getOfferShareUrl(offerId) {
+  const url = new URL(window.location.pathname, window.location.origin);
+  url.searchParams.set('offer', offerId);
+  return url.toString();
+}
+
+function buildShareIconSvg() {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('width', '15');
+  svg.setAttribute('height', '15');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '2.2');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+
+  const circles = [
+    ['18', '5', '3'],
+    ['6', '12', '3'],
+    ['18', '19', '3'],
+  ];
+  for (const [cx, cy, r] of circles) {
+    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    c.setAttribute('cx', cx);
+    c.setAttribute('cy', cy);
+    c.setAttribute('r', r);
+    svg.appendChild(c);
+  }
+  const lines = [
+    ['8.59', '13.51', '15.42', '17.49'],
+    ['15.41', '6.51', '8.59', '10.49'],
+  ];
+  for (const [x1, y1, x2, y2] of lines) {
+    const l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    l.setAttribute('x1', x1);
+    l.setAttribute('y1', y1);
+    l.setAttribute('x2', x2);
+    l.setAttribute('y2', y2);
+    svg.appendChild(l);
+  }
+  return svg;
+}
+
+async function shareSingleOffer(offer, btnEl, labelEl) {
+  const shareUrl = getOfferShareUrl(offer.id);
+  const shareData = {
+    title: offer.title || 'Offerta su SOFF',
+    text: `${offer.title} — ${offer.organization || 'SOFF'}`,
+    url: shareUrl,
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+      return;
+    } catch (err) {
+      if (err.name === 'AbortError') return;
+    }
+  }
+
+  try {
+    await navigator.clipboard.writeText(shareUrl);
+    const originalText = labelEl.textContent;
+    labelEl.textContent = 'Link copiato!';
+    btnEl.classList.add('is-copied');
+    setTimeout(() => {
+      labelEl.textContent = originalText;
+      btnEl.classList.remove('is-copied');
+    }, 1800);
+  } catch {
+    window.prompt('Copia questo link per condividere l’offerta:', shareUrl);
+  }
+}
 
 function createEl(tag, className, text) {
   const el = document.createElement(tag);
@@ -67,6 +144,21 @@ function buildFlowArrowSvg() {
 function renderCard(offer) {
   const card = createEl('article', 'offer-card');
 
+  if (offer.id) {
+    card.tabIndex = 0;
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('a, button')) return;
+      openOfferDrawer(offer.id);
+    });
+    card.addEventListener('keydown', (e) => {
+      if (e.target !== card) return;
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openOfferDrawer(offer.id);
+      }
+    });
+  }
+
   const badges = createEl('div', 'offer-badges');
   badges.appendChild(createEl('span', 'badge badge-source', offer.source_name || 'Fonte'));
   badges.appendChild(createEl('span', 'badge', offer.category || 'Altro'));
@@ -106,15 +198,29 @@ function renderCard(offer) {
   }
   actions.appendChild(createEl('div', 'offer-dates', dateText));
 
+    const actionsGroup = createEl('div', 'offer-actions-group');
+
+  if (offer.id) {
+    const shareBtn = createEl('button', 'btn-share-card');
+    shareBtn.type = 'button';
+    shareBtn.setAttribute('aria-label', `Condividi ${offer.title || 'offerta'}`);
+    shareBtn.appendChild(buildShareIconSvg());
+    const shareLbl = createEl('span', '', 'Condividi');
+    shareBtn.appendChild(shareLbl);
+    shareBtn.addEventListener('click', () => shareSingleOffer(offer, shareBtn, shareLbl));
+    actionsGroup.appendChild(shareBtn);
+  }
+
   if (isSafeHttpUrl(offer.url)) {
     const link = createEl('a', 'btn-flow', "Vai all'annuncio originale");
     link.href = offer.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.appendChild(buildFlowArrowSvg());
-    actions.appendChild(link);
+    actionsGroup.appendChild(link);
   }
 
+  actions.appendChild(actionsGroup);
   card.appendChild(actions);
   return card;
 }
@@ -164,6 +270,7 @@ function syncUrlParams() {
   if (catSelect.value) params.set('category', catSelect.value);
   if (srcSelect.value) params.set('source', srcSelect.value);
   if (remoteCheck.checked) params.set('remote', '1');
+  if (activeOfferId) params.set('offer', activeOfferId);
 
   const query = params.toString();
   const nextUrl = query ? `${window.location.pathname}?${query}` : window.location.pathname;
@@ -264,6 +371,15 @@ async function init() {
     renderSourceChips(sources);
 
     restoreUrlParams();
+
+    const initialOfferId = new URLSearchParams(window.location.search).get('offer');
+    restoreUrlParams();
+    applyFilters(true);
+
+    if (initialOfferId) {
+      openOfferDrawer(initialOfferId);
+    }
+
     applyFilters(true);
   } catch (err) {
     counterEl.textContent = 'Errore nel caricamento';
@@ -321,6 +437,116 @@ const SOURCE_DETAILS = {
   'Remotive': 'API aperta dedicata al lavoro da remoto accessibile dall’Italia o Worldwide.',
   'Jobicy': 'API aperta per posizioni remote internazionali filtrabili per Europa/Italia.',
 };
+
+function buildOfferDrawerContent(offer) {
+  const wrap = createEl('div', 'drawer-section');
+
+  const badges = createEl('div', 'drawer-offer-badges');
+  badges.appendChild(createEl('span', 'badge badge-source', offer.source_name || 'Fonte'));
+  badges.appendChild(createEl('span', 'badge', offer.category || 'Altro'));
+  if (offer.remote) {
+    badges.appendChild(createEl('span', 'badge badge-remote', 'Remoto'));
+  }
+  const remainingDays = daysUntil(offer.expires_at);
+  if (remainingDays !== null && remainingDays >= 0 && remainingDays <= 7) {
+    const label = remainingDays === 0 ? 'Scade oggi' : `Scade tra ${remainingDays}g`;
+    badges.appendChild(createEl('span', 'badge badge-urgent', label));
+  }
+  wrap.appendChild(badges);
+
+  wrap.appendChild(createEl('h3', '', offer.title || 'Senza titolo'));
+
+  const meta = createEl('div', 'drawer-offer-meta');
+  const orgLine = createEl('div');
+  orgLine.appendChild(createEl('strong', '', 'Ente: '));
+  orgLine.appendChild(document.createTextNode(offer.organization || 'N/D'));
+  meta.appendChild(orgLine);
+
+  const locLine = createEl('div');
+  locLine.appendChild(createEl('strong', '', 'Luogo: '));
+  locLine.appendChild(document.createTextNode(offer.location || 'Italia'));
+  meta.appendChild(locLine);
+
+  const pubLine = createEl('div');
+  pubLine.appendChild(createEl('strong', '', 'Pubblicato: '));
+  pubLine.appendChild(document.createTextNode(offer.published_at || 'N/D'));
+  meta.appendChild(pubLine);
+
+  if (offer.expires_at) {
+    const expLine = createEl('div');
+    expLine.appendChild(createEl('strong', '', 'Scadenza: '));
+    expLine.appendChild(document.createTextNode(offer.expires_at));
+    meta.appendChild(expLine);
+  }
+  wrap.appendChild(meta);
+
+  if (offer.summary) {
+    wrap.appendChild(createEl('p', '', offer.summary));
+  }
+
+  const actions = createEl('div', 'drawer-offer-actions');
+  if (isSafeHttpUrl(offer.url)) {
+    const link = createEl('a', 'btn-flow', "Vai all'annuncio originale");
+    link.href = offer.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.appendChild(buildFlowArrowSvg());
+    actions.appendChild(link);
+  }
+
+  const shareBtn = createEl('button', 'btn-share-card');
+  shareBtn.type = 'button';
+  shareBtn.appendChild(buildShareIconSvg());
+  const shareLbl = createEl('span', '', 'Condividi offerta');
+  shareBtn.appendChild(shareLbl);
+  shareBtn.addEventListener('click', () => shareSingleOffer(offer, shareBtn, shareLbl));
+  actions.appendChild(shareBtn);
+
+  wrap.appendChild(actions);
+  return wrap;
+}
+
+function openOfferDrawer(offerId) {
+  lastFocusedEl = document.activeElement;
+  drawerBody.innerHTML = '';
+
+  const offer = allOffers.find((o) => o.id === offerId);
+  if (offer) {
+    activeOfferId = offer.id;
+    syncUrlParams();
+    drawerTitle.textContent = 'Dettaglio offerta';
+    drawerBody.appendChild(buildOfferDrawerContent(offer));
+  } else {
+    activeOfferId = null;
+    syncUrlParams();
+    drawerTitle.textContent = 'Offerta non disponibile';
+    const wrap = createEl('div', 'drawer-section');
+    wrap.appendChild(createEl('span', 'drawer-kicker', 'Archivio aggiornato'));
+    wrap.appendChild(createEl('h3', '', 'Questa offerta è scaduta o non è più attiva'));
+    wrap.appendChild(
+      createEl(
+        'p',
+        '',
+        'Il link che hai aperto si riferisce a un annuncio che ha superato la data di scadenza o è stato rimosso dalla fonte originale.'
+      )
+    );
+    const exploreBtn = createEl('button', 'btn-outline', 'Esplora le offerte attive');
+    exploreBtn.type = 'button';
+    exploreBtn.addEventListener('click', closeDrawer);
+    wrap.appendChild(exploreBtn);
+    drawerBody.appendChild(wrap);
+  }
+
+  drawerBackdrop.hidden = false;
+  drawerEl.hidden = false;
+  document.body.style.overflow = 'hidden';
+
+  requestAnimationFrame(() => {
+    drawerBackdrop.classList.add('is-open');
+    drawerEl.classList.add('is-open');
+    drawerCloseBtn.focus();
+  });
+}
 
 function buildSourcesDrawerContent() {
   const wrap = createEl('div', 'drawer-section');
@@ -405,6 +631,10 @@ function openDrawer(type) {
 }
 
 function closeDrawer() {
+  if (activeOfferId) {
+    activeOfferId = null;
+    syncUrlParams();
+  }
   drawerBackdrop.classList.remove('is-open');
   drawerEl.classList.remove('is-open');
   document.body.style.overflow = '';
