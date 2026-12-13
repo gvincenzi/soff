@@ -3,10 +3,23 @@ name: Test nuovi feed (manuale)
 on:
   workflow_dispatch:
     inputs:
+      urls:
+        description: "Uno o più URL di feed RSS/Atom/XML (separati da spazio o virgola)"
+        required: true
       samples:
         description: "Numero di item di esempio da stampare per feed"
         required: false
         default: "5"
+      ua_mode:
+        description: "Profilo User-Agent"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - python-default
+          - soff
+          - browser
 
 permissions:
   contents: read
@@ -23,13 +36,13 @@ jobs:
           python-version: "3.12"
 
       - name: Verifica presenza script
-        run: |
-          echo "Branch: $GITHUB_REF_NAME - Commit: $GITHUB_SHA"
-          test -f collector/sources/test_new_feeds.py || { echo "::error::collector/sources/test_new_feeds.py non trovato su questo branch"; exit 1; }
+        run: test -f collector/sources/test_new_feeds.py
 
       - name: Esegui test feed
         env:
+          FEED_URLS: ${{ github.event.inputs.urls }}
           SAMPLES: ${{ github.event.inputs.samples }}
+          UA_MODE: ${{ github.event.inputs.ua_mode }}
         run: python3 collector/sources/test_new_feeds.py
 
       - name: Salva report
