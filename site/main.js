@@ -370,16 +370,13 @@ async function init() {
     populateSelect(srcSelect, sources);
     renderSourceChips(sources);
 
-    restoreUrlParams();
-
     const initialOfferId = new URLSearchParams(window.location.search).get('offer');
-    restoreUrlParams();
-    applyFilters(true);
 
     if (initialOfferId) {
       openOfferDrawer(initialOfferId);
     }
 
+    restoreUrlParams();
     applyFilters(true);
   } catch (err) {
     counterEl.textContent = 'Errore nel caricamento';

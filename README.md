@@ -83,33 +83,3 @@ python3 collector/collect.py
 ## Licenza
 
 Il codice sorgente di questo repository è distribuito sotto **licenza MIT** — vedi il file [LICENSE](./LICENSE) per i dettagli.
-```
-
----
-
-### 3. Aggiornamento rapido nel drawer del sito (`site/index.html`)
-Dentro `<template id="tpl-drawer-license">`, puoi aggiungere questo breve riferimento alla licenza MIT così è visibile anche dall'interfaccia web:
-
-```html
-    <div class="drawer-section">
-      <span class="drawer-kicker">Codice &amp; Dati Aperti</span>
-      <h3>Open Source · Licenza MIT</h3>
-      <p>
-        Il codice sorgente di SOFF (raccoglitore Python, workflow GitHub Actions e interfaccia web) è rilasciato sotto <strong>licenza MIT</strong> ed è liberamente riutilizzabile.
-      </p>
-      <div class="drawer-links">
-        <a class="drawer-link-card" href="https://github.com/gvincenzi/soff/blob/master/LICENSE" target="_blank" rel="noopener">
-          <strong>Licenza MIT su GitHub</strong>
-          <span>Testo completo della licenza del software</span>
-        </a>
-        <a class="drawer-link-card" href="https://github.com/gvincenzi/soff" target="_blank" rel="noopener">
-          <strong>Repository SOFF su GitHub</strong>
-          <span>Codice sorgente, workflow e segnalazione nuove fonti</span>
-        </a>
-        <a class="drawer-link-card" href="https://github.com/gvincenzi/gistflow" target="_blank" rel="noopener">
-          <strong>GistFlow (progetto storico)</strong>
-          <span>L'evoluzione Java da cui nasce l'idea dei connettori modulari</span>
-        </a>
-      </div>
-    </div>
-```
