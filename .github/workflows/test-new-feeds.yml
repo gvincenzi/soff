@@ -1,0 +1,36 @@
+name: Test nuovi feed (manuale)
+
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: "Numero di item di esempio da stampare per feed"
+        required: false
+        default: "5"
+
+permissions:
+  contents: read
+
+jobs:
+  test-feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Esegui test feed
+        env:
+          SAMPLES: ${{ github.event.inputs.samples }}
+        run: python3 tests/test_new_feeds.py
+
+      - name: Salva report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: feed-test-report
+          path: feed-test-report.json
+          if-no-files-found: ignore
