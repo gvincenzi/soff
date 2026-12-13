@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T07:40:02Z",
-  "count": 339,
+  "generated_at": "2026-12-13T12:39:13Z",
+  "count": 340,
   "sources": [
     "CercoLavoro",
     "Gazzetta Ufficiale S4",
@@ -12,6 +12,20 @@
     "inPA"
   ],
   "offers": [
+    {
+      "id": "inpa_9f4aecb1b4304187b35e588d0bfa1b27",
+      "title": "COMUNE DI DALMINE- CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E DETERMINATO, PER LA DURATA DI 33 MESI, DI ISTRUTTORE AMMINISTRATIVO SERVIZI DEMO…",
+      "organization": "Comune di Dalmine",
+      "location": "Lombardia",
+      "remote": false,
+      "category": "Pubblica Amministrazione",
+      "published_at": "2026-12-13",
+      "expires_at": "2026-12-28",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f4aecb1b4304187b35e588d0bfa1b27",
+      "source_name": "inPA",
+      "source_type": "API",
+      "summary": "Concorso pubblico per soli esami per la copertura di n. 1 posto, a tempo pieno e determinato, per la durata di 33 mesi, di ISTRUTTORE AMMINISTRATIVO SERVIZI DEMOGRAFICI (Anagrafe, Stato Civile, Elettorale, Statistica, Leva, Polizia mortuar…"
+    },
     {
       "id": "rss_4c8620302373",
       "title": "AGENZIA REGIONALE PER IL LAVORO - Piacenza",
@@ -2631,20 +2645,6 @@
       "summary": "Assistenza specialistica veterinaria di base ed avanzata per la gestione degli animali dal punto di vista chirurgico ed anestesiologico nell’ambito degli studi sperimentali sui grossi animali condotti presso l’Unità di Chirurgia della Sezi…"
     },
     {
-      "id": "inpa_109e86777acc4786a0d9cd07ad305705",
-      "title": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI 1 POSTO AREA DEI FUNZIONARI ED ELEVATE QUALIFICAZIONI, PROFILO PROFESSIONALE DI FUNZIONARI…",
-      "organization": "Unione dei Comuni Terre dell'Olio e del Sagrantino",
-      "location": "Umbria",
-      "remote": false,
-      "category": "Pubblica Amministrazione",
-      "published_at": "2026-12-11",
-      "expires_at": "2027-01-11",
-      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=109e86777acc4786a0d9cd07ad305705",
-      "source_name": "inPA",
-      "source_type": "API",
-      "summary": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI 1 POSTO AREA DEI FUNZIONARI ED ELEVATE QUALIFICAZIONI, PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO DA ASSEGNARE AL COMUNE DI BEVAGNA, CON LE R…"
-    },
-    {
       "id": "rss_d8184737f0a9",
       "title": "Je dessine mon Europe verte: concorso di fumetto giovani 15-25 anni. In palio viaggio in Europa",
       "organization": "Scambieuropei",
@@ -2867,6 +2867,20 @@
       "source_name": "We Work Remotely",
       "source_type": "RSS",
       "summary": "Headquarters: Remote - US About the Job: Partners are becoming a core part of how LaunchDarkly goes to market. We're looking for a Global Partner Program Director to design, launch, and scale a world-class partner program that supports eve…"
+    },
+    {
+      "id": "remotive_1680495",
+      "title": "Remote Office Assistant",
+      "organization": "Coalition Technologies",
+      "location": "Worldwide",
+      "remote": true,
+      "category": "Lavoro Remoto / Tech",
+      "published_at": "2026-12-11",
+      "expires_at": "",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "source_name": "Remotive",
+      "source_type": "API",
+      "summary": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someo…"
     },
     {
       "id": "rss_1edc99f218c7",
