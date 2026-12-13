@@ -440,6 +440,8 @@ const SOURCE_DETAILS = {
   'Scambieuropei': 'Opportunità di formazione, tirocini, volontariato europeo, concorsi e borse di studio.',
   'We Work Remotely': 'Offerte di lavoro da remoto aperte a candidati in Europa o Worldwide.',
   'IProgrammatori.it': 'Offerte di lavoro in ambito IT, sviluppo software e consulenza digitale in Italia.',
+  'Emeis Italia': 'Posizioni aperte in ambito sanitario, socio-assistenziale e gestionale presso le strutture Emeis in Italia.',
+  'RomaLavora': 'Annunci di lavoro nel territorio di Roma e provincia.',
 };
 
 function buildOfferDrawerContent(offer) {

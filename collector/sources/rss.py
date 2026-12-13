@@ -1,3 +1,4 @@
+import re
 import xml.etree.ElementTree as ET
 from .utils import clean_text, fetch_text, make_id, normalize_date, today_iso
 
@@ -59,6 +60,20 @@ RSS_SOURCES = [
         "location": "Italia",
         "remote": False,
     },
+    {
+        "name": "Emeis Italia",
+        "url": "https://www.carriere.emeisitalia.it/handlers/offerRss.ashx?LCID=1040",
+        "category": "Lavoro",
+        "location": "Italia",
+        "remote": False,
+    },
+    {
+        "name": "RomaLavora",
+        "url": "https://www.romalavora.com/rss/all/",
+        "category": "Lavoro",
+        "location": "Roma",
+        "remote": False,
+    },
 ]
 
 TRAINING_KEYWORDS = (
@@ -100,6 +115,54 @@ def _detect_category(default_cat: str, title: str) -> str:
             return "Formazione"
     return default_cat
 
+def _enrich_source_fields(
+    source_name: str,
+    title: str,
+    description: str,
+    default_location: str,
+    default_org: str,
+) -> tuple[str, str, str, str]:
+    """Restituisce (title, organization, location, summary) ripuliti per fonti specifiche."""
+    desc_clean = clean_text(description, max_len=1000)
+
+    if source_name == "Emeis Italia":
+        clean_title = re.sub(r"^\d{4}-\d+\s*-\s*", "", title)
+        clean_title = re.sub(r"\s+M/F\b", "", clean_title, flags=re.IGNORECASE).strip(" -")
+        loc = default_location
+        m_loc = re.search(
+            r"(?:di|a|presso|sede\s+di|RSA\s+di)\s+([A-ZÀ-Ú][a-zà-ú]+(?:\s+[A-ZÀ-Ú][a-zà-ú]+)?\s*\([A-Z]{2}\))",
+            desc_clean,
+        )
+        if m_loc:
+            loc = m_loc.group(1)
+        summary_src = desc_clean
+        if "Descrizione dell'incarico :" in desc_clean:
+            summary_src = desc_clean.split("Descrizione dell'incarico :", 1)[1].strip()
+        return clean_title or title, "Emeis Italia", loc, clean_text(summary_src, max_len=240)
+
+    if source_name == "RomaLavora":
+        org = default_org
+        loc = default_location
+        clean_title = title
+        m = re.match(
+            r"^(.+?)\s*\((?:Full-time|Part-time|Stage|Tirocinio|Freelance|A progetto|Determinato|Indeterminato|Apprendistato)[^)]*\)\s*,\s*(.+)$",
+            title,
+            re.IGNORECASE,
+        )
+        if m:
+            clean_title = m.group(1).strip()
+            rest = m.group(2).strip()
+            if "," in rest:
+                parts = [p.strip() for p in rest.rsplit(",", 1)]
+                if len(parts) == 2 and parts[0] and len(parts[1]) <= 35:
+                    org, loc = parts[0], parts[1]
+                else:
+                    org = rest
+            else:
+                org = rest
+        return clean_title, org, loc, clean_text(desc_clean, max_len=240)
+
+    return title, default_org, default_location, clean_text(desc_clean, max_len=240)
 
 def _parse_feed_items(xml_text: str) -> list[dict]:
     root = ET.fromstring(xml_text)
@@ -117,6 +180,20 @@ def _parse_feed_items(xml_text: str) -> list[dict]:
         })
 
     if items:
+        return items
+
+    rss1_ns = "{http://purl.org/rss/1.0/}"
+    rdf_items = root.findall(f".//{rss1_ns}item")
+    if rdf_items:
+        for item in rdf_items:
+            items.append({
+                "title": item.findtext(f"{rss1_ns}title") or "",
+                "link": item.findtext(f"{rss1_ns}link") or "",
+                "date": item.findtext(f"{dc_ns}date") or item.findtext(f"{rss1_ns}pubDate") or "",
+                "description": item.findtext(f"{rss1_ns}description") or "",
+                "region": "",
+                "creator": item.findtext(f"{dc_ns}creator") or "",
+            })
         return items
 
     ns = {"atom": "http://www.w3.org/2005/Atom"}
@@ -167,9 +244,12 @@ def collect_rss() -> list[dict]:
                 if not _is_wwr_valid_for_italy(title, item.get("region", ""), item["description"]):
                     continue
 
+            default_org = clean_text(item.get("creator"), max_len=100) or src["name"]
+            title, org, location, summary = _enrich_source_fields(
+                src["name"], title, item["description"], src["location"], default_org
+            )
+            
             category = _detect_category(src["category"], title)
-
-            org = clean_text(item.get("creator"), max_len=100) or src["name"]
             is_remote = src["remote"] or any(
                 k in f"{title} {item['description']}".lower()
                 for k in ("full remote", "full-remote", "100% remoto", "totalmente da remoto")
@@ -179,7 +259,7 @@ def collect_rss() -> list[dict]:
                 "id": make_id("rss", link),
                 "title": title,
                 "organization": org,
-                "location": src["location"],
+                "location": location,
                 "remote": is_remote,
                 "category": category,
                 "published_at": normalize_date(item["date"]) or today,
@@ -187,7 +267,8 @@ def collect_rss() -> list[dict]:
                 "url": link,
                 "source_name": src["name"],
                 "source_type": "RSS",
-                "summary": clean_text(item["description"], max_len=240),
+                "summary": summary,
             })
+
             
     return offers
