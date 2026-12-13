@@ -52,6 +52,13 @@ RSS_SOURCES = [
         "location": "Remoto (EU / Worldwide)",
         "remote": True,
     },
+    {
+        "name": "IProgrammatori.it",
+        "url": "https://www.iprogrammatori.it/rss/offerte-di-lavoro.xml",
+        "category": "Lavoro",
+        "location": "Italia",
+        "remote": False,
+    },
 ]
 
 TRAINING_KEYWORDS = (
@@ -98,6 +105,7 @@ def _parse_feed_items(xml_text: str) -> list[dict]:
     root = ET.fromstring(xml_text)
     items = []
 
+    dc_ns = "{http://purl.org/dc/elements/1.1/}"
     for item in root.findall(".//item"):
         items.append({
             "title": item.findtext("title") or "",
@@ -105,6 +113,7 @@ def _parse_feed_items(xml_text: str) -> list[dict]:
             "date": item.findtext("pubDate") or "",
             "description": item.findtext("description") or "",
             "region": item.findtext("region") or "",
+            "creator": item.findtext(f"{dc_ns}creator") or "",
         })
 
     if items:
@@ -160,12 +169,18 @@ def collect_rss() -> list[dict]:
 
             category = _detect_category(src["category"], title)
 
+            org = clean_text(item.get("creator"), max_len=100) or src["name"]
+            is_remote = src["remote"] or any(
+                k in f"{title} {item['description']}".lower()
+                for k in ("full remote", "full-remote", "100% remoto", "totalmente da remoto")
+            )
+
             offers.append({
                 "id": make_id("rss", link),
                 "title": title,
-                "organization": src["name"],
+                "organization": org,
                 "location": src["location"],
-                "remote": src["remote"],
+                "remote": is_remote,
                 "category": category,
                 "published_at": normalize_date(item["date"]) or today,
                 "expires_at": "",
@@ -174,5 +189,5 @@ def collect_rss() -> list[dict]:
                 "source_type": "RSS",
                 "summary": clean_text(item["description"], max_len=240),
             })
-
+            
     return offers

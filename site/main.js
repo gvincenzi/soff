@@ -439,6 +439,7 @@ const SOURCE_DETAILS = {
   'LavoroPerTe Emilia-Romagna': 'Feed ufficiale delle offerte dei Centri per l’Impiego della Regione Emilia-Romagna.',
   'Scambieuropei': 'Opportunità di formazione, tirocini, volontariato europeo, concorsi e borse di studio.',
   'We Work Remotely': 'Offerte di lavoro da remoto aperte a candidati in Europa o Worldwide.',
+  'IProgrammatori.it': 'Offerte di lavoro in ambito IT, sviluppo software e consulenza digitale in Italia.',
 };
 
 function buildOfferDrawerContent(offer) {
