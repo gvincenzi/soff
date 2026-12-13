@@ -22,10 +22,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Verifica presenza script
+        run: |
+          echo "Branch: $GITHUB_REF_NAME - Commit: $GITHUB_SHA"
+          test -f collector/sources/test_new_feeds.py || { echo "::error::collector/sources/test_new_feeds.py non trovato su questo branch"; exit 1; }
+
       - name: Esegui test feed
         env:
           SAMPLES: ${{ github.event.inputs.samples }}
-        run: python3 tests/test_new_feeds.py
+        run: python3 collector/sources/test_new_feeds.py
 
       - name: Salva report
         if: always()
