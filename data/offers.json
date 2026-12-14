@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:17:11Z",
+  "generated_at": "2026-12-14T13:22:42Z",
   "count": 658,
   "sources": [
     "CercoLavoro",
@@ -70,6 +70,20 @@
       "source_name": "inPA",
       "source_type": "API",
       "summary": "https://servizi.comune.ortacesus.su.it/zf/index.php/bandi-di-concorso/index/dettaglio/bando/12"
+    },
+    {
+      "id": "inpa_a5a4f2da8b9e4429ae56fcd6c968d649",
+      "title": "AVVISO DI SELEZIONE PUBBLICA, PER SOLO COLLOQUIO, PER L’ASSUNZIONE A TEMPO PIENO E DETERMINATO DI N. 1 COLLABORATORE TECNICO PROFESSIONALE - AREA DEI PROFESSIONISTI DELLA SALUTE E…",
+      "organization": "Istituto Zooprofilattico Sperimentale dell'Umbria e delle Marche Togo Rosati",
+      "location": "Umbria",
+      "remote": false,
+      "category": "Pubblica Amministrazione",
+      "published_at": "2026-12-14",
+      "expires_at": "2027-01-13",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a5a4f2da8b9e4429ae56fcd6c968d649",
+      "source_name": "inPA",
+      "source_type": "API",
+      "summary": "In esecuzione della Deliberazione del Direttore Generale n. 629 del 09.12.2026 è indetta una selezione pubblica per solo colloquio per l’assunzione a tempo pieno e determinato di n. 1 Collaboratore Tecnico Professionale - area dei professi…"
     },
     {
       "id": "inpa_92a9ca11a6f5410c8e5e63c2a2035014",
@@ -702,18 +716,18 @@
       "summary": "Interpello per la copertura di n. 1 posto a tempo pieno e indeterminato di Funzionario amministrativo-contabile presso il Comune di Borgo Val di Taro."
     },
     {
-      "id": "inpa_ab99cc22ad004823aad29ec5a586c9b7",
-      "title": "Università di Pisa - selezione pubblica, per esami, per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area dei Collaboratori, settore tecnico…",
-      "organization": "Universita' di Pisa",
-      "location": "Toscana",
+      "id": "rss_86ed2416fd1d",
+      "title": "AGENZIA REGIONALE PER IL LAVORO - Boretto",
+      "organization": "LavoroPerTe Emilia-Romagna",
+      "location": "Emilia-Romagna",
       "remote": false,
-      "category": "Pubblica Amministrazione",
+      "category": "Lavoro",
       "published_at": "2026-12-14",
-      "expires_at": "2027-01-14",
-      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab99cc22ad004823aad29ec5a586c9b7",
-      "source_name": "inPA",
-      "source_type": "API",
-      "summary": "Selezione pubblica, per esami, per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area dei Collaboratori, settore tecnico, scientifico, tecnologico, informatico e dei servizi generali per le esigenze de…"
+      "expires_at": "",
+      "url": "https://lavoroperte.regione.emilia-romagna.it/offerte-lavoro/reggio-emilia/collaboratore-domestico-boretto/529935",
+      "source_name": "LavoroPerTe Emilia-Romagna",
+      "source_type": "RSS",
+      "summary": "DECRETO FLUSSI ART. 9, CO. 5, DPCM 02/10/2025: collaboratore/trice domestico/a - DECRETO FLUSSI ART. 9, CO. 5, DPCM 02/10/2025:Privato a Boretto(Re) cerca un/a collaboratore/trice domestico/a. Le attività che svolgerà sono le seguenti: Pul…"
     },
     {
       "id": "rss_ac539dfc70be",
@@ -840,20 +854,6 @@
       "source_name": "LavoroPerTe Emilia-Romagna",
       "source_type": "RSS",
       "summary": "MAGAZZINIERE CARRELLISTA - Azienda leader nel settore dell'imballaggio ortofrutticolo ricerca Magazziniere – Carrellista. La risorsa si occuperà principalmente di: - Movimentazione e stoccaggio delle merci tramite carrello e... - Lavoro di…"
-    },
-    {
-      "id": "rss_6638e5adf863",
-      "title": "Infia srl - Bertinoro",
-      "organization": "LavoroPerTe Emilia-Romagna",
-      "location": "Emilia-Romagna",
-      "remote": false,
-      "category": "Lavoro",
-      "published_at": "2026-12-14",
-      "expires_at": "",
-      "url": "https://lavoroperte.regione.emilia-romagna.it/offerte-lavoro/forli-e-cesena/operaio-gomma-plastica-bertinoro/529884",
-      "source_name": "LavoroPerTe Emilia-Romagna",
-      "source_type": "RSS",
-      "summary": "OPERATORE/OPERATRICE DI MACCHINE E IMPIANTI DI PRODUZIONE - Azienda leader nel settore dell'imballaggio ortofrutticolo ricerca OPERATORI/OPERATRICI DI MACCHINE E IMPIANTI. Le risorse saranno inserite all'interno di una squadra nel reparto…"
     },
     {
       "id": "rss_b77b018e68e8",
