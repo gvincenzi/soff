@@ -868,6 +868,10 @@ function openDrawer(type) {
   } else if (type === 'sources') {
     drawerTitle.textContent = 'Sorgenti aperte';
     drawerBody.appendChild(buildSourcesDrawerContent());
+  } else if (type === 'tips') {
+    drawerTitle.textContent = "Consigli per l'uso";
+    const tpl = document.getElementById('tpl-drawer-tips');
+    drawerBody.appendChild(tpl.content.cloneNode(true));
   }
 
   drawerBackdrop.hidden = false;

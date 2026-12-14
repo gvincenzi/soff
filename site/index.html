@@ -75,6 +75,7 @@
         <button class="nav-btn" type="button" data-drawer="project">Progetto</button>
         <button class="nav-btn" type="button" data-drawer="sources">Sorgenti</button>
         <button class="nav-btn" type="button" data-drawer="license">Open Source</button>
+        <button class="nav-btn" type="button" data-drawer="tips">Consigli</button>
         <div class="share-wrap">
           <button id="share-trigger" class="share-trigger" type="button" aria-expanded="false" aria-haspopup="menu" aria-label="Condividi SOFF">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -381,6 +382,54 @@
       <p class="drawer-note">
         I singoli annunci restano soggetti ai termini e alle licenze delle rispettive fonti originali (es. Pubblica Amministrazione, Gazzetta Ufficiale, portali terzi).
       </p>
+    </div>
+  </template>
+
+  <template id="tpl-drawer-tips">
+    <div class="drawer-section">
+      <span class="drawer-kicker">Guida rapida</span>
+      <h3>Due sezioni per restare orientati</h3>
+      <p>
+        SOFF raccoglie in automatico opportunità e aggiornamenti da fonti aperte italiane ed europee, senza pubblicità né registrazione.
+      </p>
+      <ul class="drawer-list">
+        <li><strong>Offerte e Concorsi:</strong> annunci di lavoro, bandi della Pubblica Amministrazione (inPA, Gazzetta Ufficiale), posizioni da remoto e percorsi di formazione.</li>
+        <li><strong>Notizie sul lavoro:</strong> aggiornamenti da enti (INPS, INAIL, ISTAT, Ministero del Lavoro), mondo scuola e normativa economica.</li>
+        <li><strong>Barra in basso:</strong> segnala a rotazione le notizie delle ultime 24 ore; puoi cliccarci per leggerle subito o nasconderla con la <code>×</code>.</li>
+      </ul>
+    </div>
+
+    <div class="drawer-section">
+      <span class="drawer-kicker">Ricerca intelligente</span>
+      <h3>Salva o condividi i tuoi filtri</h3>
+      <p>
+        La casella <strong>Cerca</strong> guarda contemporaneamente nel titolo, nell'ente, nel luogo e nella descrizione (es. prova <code>infermiere</code>, <code>Roma</code>, <code>Python</code> o <code>master</code>).
+      </p>
+      <ul class="drawer-list">
+        <li><strong>Trucco per tornare subito ai tuoi risultati:</strong> ogni volta che imposti una ricerca, una categoria, una fonte o <em>Solo remoto</em>, l'indirizzo web nella barra del browser si aggiorna da solo.</li>
+        <li><strong>Salva nei preferiti:</strong> aggiungi la pagina filtrata ai segnalibri del browser per riaprire ogni giorno esattamente le offerte che ti interessano.</li>
+      </ul>
+    </div>
+
+    <div class="drawer-section">
+      <span class="drawer-kicker">Leggere le schede</span>
+      <h3>Badge, scadenze e candidatura</h3>
+      <ul class="drawer-list">
+        <li><strong>Scade oggi / Scade tra Xg:</strong> evidenzia i bandi pubblici in chiusura entro i prossimi 7 giorni.</li>
+        <li><strong>Remoto:</strong> indica posizioni lavorabili da casa (per le fonti estere vengono mostrate solo quelle accessibili dall'Italia o Worldwide).</li>
+        <li><strong>Ultime 24 ore:</strong> segnala le notizie pubblicate oggi o ieri.</li>
+        <li><strong>Come candidarsi:</strong> clicca su una scheda per aprire il riepilogo veloce qui a lato, poi usa il bottone magenta per andare sul portale originale dove inviare la domanda.</li>
+      </ul>
+    </div>
+
+    <div class="drawer-section">
+      <span class="drawer-kicker">Sempre con te</span>
+      <h3>Aggiornamenti, RSS e App su telefono</h3>
+      <ul class="drawer-list">
+        <li><strong>Frequenza:</strong> la bacheca si aggiorna automaticamente due volte al giorno (mattina e sera) e rimuove in automatico i bandi scaduti.</li>
+        <li><strong>Usala come App:</strong> da smartphone puoi toccare <em>"Aggiungi alla schermata Home"</em> dal menu del browser per avere l'icona SOFF sempre a portata di mano.</li>
+        <li><strong>Lettore RSS:</strong> se usi un aggregatore di feed, puoi seguire le nuove offerte in uscita tramite il file <code>feed.xml</code> nel footer.</li>
+      </ul>
     </div>
   </template>
 
