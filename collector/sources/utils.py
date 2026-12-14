@@ -40,6 +40,13 @@ def clean_text(raw: str | None, max_len: int = 240) -> str:
     return text
 
 
+ITALIAN_MONTHS = {
+    "gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4,
+    "maggio": 5, "giugno": 6, "luglio": 7, "agosto": 8,
+    "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12,
+}
+
+
 def normalize_date(raw: str | None) -> str:
     if not raw:
         return ""
@@ -49,6 +56,35 @@ def normalize_date(raw: str | None) -> str:
     m = re.match(r"^(\d{4}-\d{2}-\d{2})", s)
     if m:
         return m.group(1)
+
+    # Formato italiano numerico (DD/MM/YYYY o DD-MM-YYYY, es. INPS / INAIL)
+    m_it = re.match(r"^(\d{2})[/\-](\d{2})[/\-](\d{4})", s)
+    if m_it:
+        d, mo, y = int(m_it.group(1)), int(m_it.group(2)), int(m_it.group(3))
+        if 1 <= mo <= 12 and 1 <= d <= 31:
+            return f"{y:04d}-{mo:02d}-{d:02d}"
+
+    # Formato discorsivo italiano (es. "Lunedì, dicembre 14, 2026 - 11:03" o "14 dicembre 2026")
+    s_low = s.lower()
+    m_word_mdy = re.search(
+        r"\b(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+(\d{1,2}),?\s+(\d{4})\b",
+        s_low,
+    )
+    if m_word_mdy:
+        mo = ITALIAN_MONTHS[m_word_mdy.group(1)]
+        d = int(m_word_mdy.group(2))
+        y = int(m_word_mdy.group(3))
+        return f"{y:04d}-{mo:02d}-{d:02d}"
+
+    m_word_dmy = re.search(
+        r"\b(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+(\d{4})\b",
+        s_low,
+    )
+    if m_word_dmy:
+        d = int(m_word_dmy.group(1))
+        mo = ITALIAN_MONTHS[m_word_dmy.group(2)]
+        y = int(m_word_dmy.group(3))
+        return f"{y:04d}-{mo:02d}-{d:02d}"
 
     # RFC 2822 (tipico dei feed RSS)
     try:

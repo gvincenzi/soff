@@ -5,6 +5,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 from sources.inpa import collect_inpa
+from sources.news import collect_news
 from sources.remote_apis import collect_jobicy, collect_remotive
 from sources.rss import collect_rss
 
@@ -32,6 +33,27 @@ def deduplicate_and_filter(offers: list[dict], max_age_days: int = 45) -> list[d
 
     cleaned.sort(key=lambda x: x.get("published_at", ""), reverse=True)
     return cleaned
+
+
+def deduplicate_news(items: list[dict], max_age_days: int = 14, limit: int = 120) -> list[dict]:
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=max_age_days)).strftime("%Y-%m-%d")
+    seen_urls = set()
+    cleaned = []
+
+    for item in items:
+        url = item.get("url", "").strip()
+        if not url or url in seen_urls:
+            continue
+
+        pub_date = item.get("published_at", "")
+        if pub_date and pub_date < cutoff:
+            continue
+
+        seen_urls.add(url)
+        cleaned.append(item)
+
+    cleaned.sort(key=lambda x: x.get("published_at", ""), reverse=True)
+    return cleaned[:limit]
 
 
 def write_rss_feed(offers: list[dict], output_path: Path, limit: int = 50):
@@ -81,9 +103,10 @@ def main():
 
     final_offers = deduplicate_and_filter(all_offers)
     sources_present = sorted({o["source_name"] for o in final_offers})
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     payload = {
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated_at": now_iso,
         "count": len(final_offers),
         "sources": sources_present,
         "offers": final_offers,
@@ -95,7 +118,27 @@ def main():
     feed_path = DATA_DIR / "feed.xml"
     write_rss_feed(final_offers, feed_path)
 
-    print(f"\nSalvati {len(final_offers)} annunci totali in {offers_path} e {feed_path}")
+    # Raccolta notizie sul mondo del lavoro
+    raw_news = []
+    try:
+        raw_news = collect_news()
+        print(f"[OK] Notizie Lavoro: {len(raw_news)} articoli raccolti")
+    except Exception as e:
+        print(f"[ERR] Notizie Lavoro: {e}")
+
+    final_news = deduplicate_news(raw_news)
+    news_sources = sorted({n["source_name"] for n in final_news})
+    news_payload = {
+        "generated_at": now_iso,
+        "count": len(final_news),
+        "sources": news_sources,
+        "news": final_news,
+    }
+
+    news_path = DATA_DIR / "news.json"
+    news_path.write_text(json.dumps(news_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print(f"\nSalvati {len(final_offers)} annunci e {len(final_news)} notizie in {DATA_DIR}")
 
 
 if __name__ == "__main__":

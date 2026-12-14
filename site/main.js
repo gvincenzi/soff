@@ -4,6 +4,7 @@ const qInput = document.getElementById('filter-q');
 const catSelect = document.getElementById('filter-category');
 const srcSelect = document.getElementById('filter-source');
 const remoteCheck = document.getElementById('filter-remote');
+const remoteFilterWrap = document.getElementById('remote-filter-wrap');
 const chipsWrap = document.getElementById('source-chips');
 const counterEl = document.getElementById('results-counter');
 const updatedEl = document.getElementById('last-updated');
@@ -17,15 +18,39 @@ const statTotalEl = document.getElementById('stat-total');
 const statSourcesEl = document.getElementById('stat-sources');
 const statRemoteEl = document.getElementById('stat-remote');
 
+const tabOffersBtn = document.getElementById('tab-offers');
+const tabNewsBtn = document.getElementById('tab-news');
+const tabCountOffersEl = document.getElementById('tab-count-offers');
+const tabCountNewsEl = document.getElementById('tab-count-news');
+
+const breakingBar = document.getElementById('breaking-bar');
+const breakingBadge = document.getElementById('breaking-badge');
+const breakingItemBtn = document.getElementById('breaking-item-btn');
+const breakingSourceEl = document.getElementById('breaking-source');
+const breakingTitleEl = document.getElementById('breaking-title');
+const breakingToNewsBtn = document.getElementById('breaking-to-news');
+const breakingCloseBtn = document.getElementById('breaking-close');
+
 let allOffers = [];
-let filteredOffers = [];
+let allNews = [];
+let filteredItems = [];
+let activeTab = 'offers';
 let visibleLimit = PAGE_SIZE;
 let debounceTimer = null;
-let activeOfferId = null;
+let activeItemId = null;
+let activeItemType = null;
+let breakingPool = [];
+let breakingIdx = 0;
+let breakingTimer = null;
 
-function getOfferShareUrl(offerId) {
+function getItemShareUrl(type, id) {
   const url = new URL(window.location.pathname, window.location.origin);
-  url.searchParams.set('offer', offerId);
+  if (type === 'news') {
+    url.searchParams.set('tab', 'news');
+    url.searchParams.set('news', id);
+  } else {
+    url.searchParams.set('offer', id);
+  }
   return url.toString();
 }
 
@@ -41,23 +66,14 @@ function buildShareIconSvg() {
   svg.setAttribute('stroke-linejoin', 'round');
   svg.setAttribute('aria-hidden', 'true');
 
-  const circles = [
-    ['18', '5', '3'],
-    ['6', '12', '3'],
-    ['18', '19', '3'],
-  ];
-  for (const [cx, cy, r] of circles) {
+  for (const [cx, cy, r] of [['18', '5', '3'], ['6', '12', '3'], ['18', '19', '3']]) {
     const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
     c.setAttribute('cx', cx);
     c.setAttribute('cy', cy);
     c.setAttribute('r', r);
     svg.appendChild(c);
   }
-  const lines = [
-    ['8.59', '13.51', '15.42', '17.49'],
-    ['15.41', '6.51', '8.59', '10.49'],
-  ];
-  for (const [x1, y1, x2, y2] of lines) {
+  for (const [x1, y1, x2, y2] of [['8.59', '13.51', '15.42', '17.49'], ['15.41', '6.51', '8.59', '10.49']]) {
     const l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
     l.setAttribute('x1', x1);
     l.setAttribute('y1', y1);
@@ -68,11 +84,12 @@ function buildShareIconSvg() {
   return svg;
 }
 
-async function shareSingleOffer(offer, btnEl, labelEl) {
-  const shareUrl = getOfferShareUrl(offer.id);
+async function shareSingleItem(item, type, btnEl, labelEl) {
+  const shareUrl = getItemShareUrl(type, item.id);
+  const sub = type === 'news' ? (item.source_name || 'SOFF') : (item.organization || 'SOFF');
   const shareData = {
-    title: offer.title || 'Offerta su SOFF',
-    text: `${offer.title} — ${offer.organization || 'SOFF'}`,
+    title: item.title || 'Contenuto su SOFF',
+    text: `${item.title} — ${sub}`,
     url: shareUrl,
   };
 
@@ -95,7 +112,7 @@ async function shareSingleOffer(offer, btnEl, labelEl) {
       btnEl.classList.remove('is-copied');
     }, 1800);
   } catch {
-    window.prompt('Copia questo link per condividere l’offerta:', shareUrl);
+    window.prompt('Copia questo link per condividere:', shareUrl);
   }
 }
 
@@ -119,8 +136,16 @@ function daysUntil(dateStr) {
   if (!dateStr) return null;
   const target = new Date(`${dateStr}T23:59:59`);
   if (Number.isNaN(target.getTime())) return null;
-  const diffMs = target.getTime() - Date.now();
-  return Math.ceil(diffMs / (1000 * 60 * 60 * 24));
+  return Math.ceil((target.getTime() - Date.now()) / (1000 * 60 * 60 * 24));
+}
+
+function isWithin24Hours(dateStr) {
+  if (!dateStr) return false;
+  const now = new Date();
+  const todayStr = now.toISOString().slice(0, 10);
+  const yesterday = new Date(now.getTime() - 86400000);
+  const yesterdayStr = yesterday.toISOString().slice(0, 10);
+  return dateStr >= yesterdayStr && dateStr <= todayStr;
 }
 
 function buildFlowArrowSvg() {
@@ -141,20 +166,20 @@ function buildFlowArrowSvg() {
   return svg;
 }
 
-function renderCard(offer) {
+function renderOfferCard(offer) {
   const card = createEl('article', 'offer-card');
 
   if (offer.id) {
     card.tabIndex = 0;
     card.addEventListener('click', (e) => {
       if (e.target.closest('a, button')) return;
-      openOfferDrawer(offer.id);
+      openItemDrawer('offer', offer.id);
     });
     card.addEventListener('keydown', (e) => {
       if (e.target !== card) return;
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        openOfferDrawer(offer.id);
+        openItemDrawer('offer', offer.id);
       }
     });
   }
@@ -198,8 +223,7 @@ function renderCard(offer) {
   }
   actions.appendChild(createEl('div', 'offer-dates', dateText));
 
-    const actionsGroup = createEl('div', 'offer-actions-group');
-
+  const actionsGroup = createEl('div', 'offer-actions-group');
   if (offer.id) {
     const shareBtn = createEl('button', 'btn-share-card');
     shareBtn.type = 'button';
@@ -207,7 +231,7 @@ function renderCard(offer) {
     shareBtn.appendChild(buildShareIconSvg());
     const shareLbl = createEl('span', '', 'Condividi');
     shareBtn.appendChild(shareLbl);
-    shareBtn.addEventListener('click', () => shareSingleOffer(offer, shareBtn, shareLbl));
+    shareBtn.addEventListener('click', () => shareSingleItem(offer, 'offer', shareBtn, shareLbl));
     actionsGroup.appendChild(shareBtn);
   }
 
@@ -225,7 +249,74 @@ function renderCard(offer) {
   return card;
 }
 
-function populateSelect(selectEl, values) {
+function renderNewsCard(article) {
+  const card = createEl('article', 'offer-card');
+
+  if (article.id) {
+    card.tabIndex = 0;
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('a, button')) return;
+      openItemDrawer('news', article.id);
+    });
+    card.addEventListener('keydown', (e) => {
+      if (e.target !== card) return;
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openItemDrawer('news', article.id);
+      }
+    });
+  }
+
+  const badges = createEl('div', 'offer-badges');
+  badges.appendChild(createEl('span', 'badge badge-source', article.source_name || 'Fonte'));
+  badges.appendChild(createEl('span', 'badge', article.category || 'Notizie'));
+  if (isWithin24Hours(article.published_at)) {
+    badges.appendChild(createEl('span', 'badge badge-urgent', 'Ultime 24 ore'));
+  }
+  card.appendChild(badges);
+
+  card.appendChild(createEl('h2', 'offer-title', article.title || 'Senza titolo'));
+
+  if (article.summary) {
+    card.appendChild(createEl('p', 'offer-summary', article.summary));
+  }
+
+  const actions = createEl('div', 'offer-actions');
+  actions.appendChild(createEl('div', 'offer-dates', `Pubblicato: ${article.published_at || 'N/D'}`));
+
+  const actionsGroup = createEl('div', 'offer-actions-group');
+  if (article.id) {
+    const shareBtn = createEl('button', 'btn-share-card');
+    shareBtn.type = 'button';
+    shareBtn.setAttribute('aria-label', `Condividi ${article.title || 'notizia'}`);
+    shareBtn.appendChild(buildShareIconSvg());
+    const shareLbl = createEl('span', '', 'Condividi');
+    shareBtn.appendChild(shareLbl);
+    shareBtn.addEventListener('click', () => shareSingleItem(article, 'news', shareBtn, shareLbl));
+    actionsGroup.appendChild(shareBtn);
+  }
+
+  if (isSafeHttpUrl(article.url)) {
+    const link = createEl('a', 'btn-flow', "Leggi l'articolo");
+    link.href = article.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.appendChild(buildFlowArrowSvg());
+    actionsGroup.appendChild(link);
+  }
+
+  actions.appendChild(actionsGroup);
+  card.appendChild(actions);
+  return card;
+}
+
+function populateSelect(selectEl, defaultLabel, values) {
+  selectEl.innerHTML = '';
+  const def = document.createElement('option');
+  def.value = '';
+  def.textContent = defaultLabel;
+  selectEl.appendChild(def);
+
   for (const val of values) {
     const opt = document.createElement('option');
     opt.value = val;
@@ -248,14 +339,14 @@ function renderSourceChips(sources) {
     btn.dataset.source = src;
     chipsWrap.appendChild(btn);
   }
-
-  chipsWrap.addEventListener('click', (e) => {
-    const btn = e.target.closest('.chip');
-    if (!btn) return;
-    srcSelect.value = btn.dataset.source || '';
-    applyFilters(true);
-  });
 }
+
+chipsWrap.addEventListener('click', (e) => {
+  const btn = e.target.closest('.chip');
+  if (!btn) return;
+  srcSelect.value = btn.dataset.source || '';
+  applyFilters(true);
+});
 
 function syncActiveChip() {
   const current = srcSelect.value;
@@ -264,13 +355,48 @@ function syncActiveChip() {
   }
 }
 
+function refreshFilterControls() {
+  const dataset = activeTab === 'news' ? allNews : allOffers;
+  const categories = [...new Set(dataset.map((o) => o.category).filter(Boolean))].sort();
+  const sources = [...new Set(dataset.map((o) => o.source_name).filter(Boolean))].sort();
+
+  populateSelect(catSelect, 'Tutte le categorie', categories);
+  populateSelect(srcSelect, 'Tutte le fonti', sources);
+  renderSourceChips(sources);
+
+  remoteFilterWrap.hidden = activeTab === 'news';
+  document.querySelector('.filters-panel').classList.toggle('is-news-mode', activeTab === 'news');
+  if (activeTab === 'news') {
+    remoteCheck.checked = false;
+  }
+}
+
+function setActiveTab(nextTab, resetFilters = true) {
+  activeTab = nextTab === 'news' ? 'news' : 'offers';
+
+  tabOffersBtn.classList.toggle('is-active', activeTab === 'offers');
+  tabOffersBtn.setAttribute('aria-selected', String(activeTab === 'offers'));
+  tabNewsBtn.classList.toggle('is-active', activeTab === 'news');
+  tabNewsBtn.setAttribute('aria-selected', String(activeTab === 'news'));
+
+  if (resetFilters) {
+    qInput.value = '';
+    remoteCheck.checked = false;
+  }
+  refreshFilterControls();
+  applyFilters(true);
+}
+
 function syncUrlParams() {
   const params = new URLSearchParams();
+  if (activeTab === 'news') params.set('tab', 'news');
   if (qInput.value.trim()) params.set('q', qInput.value.trim());
   if (catSelect.value) params.set('category', catSelect.value);
   if (srcSelect.value) params.set('source', srcSelect.value);
-  if (remoteCheck.checked) params.set('remote', '1');
-  if (activeOfferId) params.set('offer', activeOfferId);
+  if (activeTab === 'offers' && remoteCheck.checked) params.set('remote', '1');
+  if (activeItemId) {
+    params.set(activeItemType === 'news' ? 'news' : 'offer', activeItemId);
+  }
 
   const query = params.toString();
   const nextUrl = query ? `${window.location.pathname}?${query}` : window.location.pathname;
@@ -279,21 +405,35 @@ function syncUrlParams() {
 
 function restoreUrlParams() {
   const params = new URLSearchParams(window.location.search);
+  const tabParam = params.get('tab');
+  const newsParam = params.get('news');
+  if (tabParam === 'news' || newsParam) {
+    activeTab = 'news';
+    tabOffersBtn.classList.remove('is-active');
+    tabOffersBtn.setAttribute('aria-selected', 'false');
+    tabNewsBtn.classList.add('is-active');
+    tabNewsBtn.setAttribute('aria-selected', 'true');
+  }
+
+  refreshFilterControls();
+
   if (params.get('q')) qInput.value = params.get('q');
   if (params.get('category')) catSelect.value = params.get('category');
   if (params.get('source')) srcSelect.value = params.get('source');
-  if (params.get('remote') === '1') remoteCheck.checked = true;
+  if (activeTab === 'offers' && params.get('remote') === '1') remoteCheck.checked = true;
 }
 
 function renderList() {
   listEl.innerHTML = '';
-  const slice = filteredOffers.slice(0, visibleLimit);
-  counterEl.textContent = `Trovate ${filteredOffers.length} offerte (visualizzate ${slice.length} di ${allOffers.length})`;
+  const totalInTab = activeTab === 'news' ? allNews.length : allOffers.length;
+  const noun = activeTab === 'news' ? 'notizie' : 'offerte';
+  const slice = filteredItems.slice(0, visibleLimit);
+  counterEl.textContent = `Trovate ${filteredItems.length} ${noun} (visualizzate ${slice.length} di ${totalInTab})`;
 
-  if (filteredOffers.length === 0) {
+  if (filteredItems.length === 0) {
     loadMoreWrap.hidden = true;
     const empty = createEl('div', 'empty-state');
-    empty.appendChild(createEl('p', '', 'Nessuna offerta corrisponde ai filtri selezionati.'));
+    empty.appendChild(createEl('p', '', `Nessun risultato corrisponde ai filtri selezionati.`));
     const resetBtn = createEl('button', 'btn-outline', 'Azzera filtri');
     resetBtn.type = 'button';
     resetBtn.addEventListener('click', () => {
@@ -309,15 +449,15 @@ function renderList() {
   }
 
   const fragment = document.createDocumentFragment();
-  for (const offer of slice) {
-    fragment.appendChild(renderCard(offer));
+  for (const item of slice) {
+    fragment.appendChild(activeTab === 'news' ? renderNewsCard(item) : renderOfferCard(item));
   }
   listEl.appendChild(fragment);
 
-  const remaining = filteredOffers.length - slice.length;
+  const remaining = filteredItems.length - slice.length;
   loadMoreWrap.hidden = remaining <= 0;
   if (remaining > 0) {
-    loadMoreBtn.textContent = `Mostra altre offerte (${remaining} rimanenti)`;
+    loadMoreBtn.textContent = `Mostra altre ${noun} (${remaining} rimanenti)`;
   }
 }
 
@@ -327,13 +467,14 @@ function applyFilters(resetLimit = true) {
   const q = qInput.value.trim().toLowerCase();
   const cat = catSelect.value;
   const src = srcSelect.value;
-  const onlyRemote = remoteCheck.checked;
+  const onlyRemote = activeTab === 'offers' && remoteCheck.checked;
+  const dataset = activeTab === 'news' ? allNews : allOffers;
 
-  filteredOffers = allOffers.filter((offer) => {
-    if (q && !offer._searchBlob.includes(q)) return false;
-    if (cat && offer.category !== cat) return false;
-    if (src && offer.source_name !== src) return false;
-    if (onlyRemote && !offer.remote) return false;
+  filteredItems = dataset.filter((item) => {
+    if (q && !item._searchBlob.includes(q)) return false;
+    if (cat && item.category !== cat) return false;
+    if (src && item.source_name !== src) return false;
+    if (onlyRemote && !item.remote) return false;
     return true;
   });
 
@@ -342,47 +483,113 @@ function applyFilters(resetLimit = true) {
   renderList();
 }
 
+/* ---------------- Breaking News Bar ---------------- */
+function updateBreakingDisplay() {
+  if (breakingPool.length === 0) return;
+  const item = breakingPool[breakingIdx % breakingPool.length];
+  breakingSourceEl.textContent = `${item.source_name}:`;
+  breakingTitleEl.textContent = item.title || '';
+  breakingItemBtn.onclick = () => openItemDrawer('news', item.id);
+}
+
+function initBreakingBar() {
+  if (sessionStorage.getItem('soff-breaking-closed') === '1' || allNews.length === 0) {
+    return;
+  }
+
+  const fresh24h = allNews.filter((n) => isWithin24Hours(n.published_at));
+  if (fresh24h.length > 0) {
+    breakingPool = fresh24h.slice(0, 8);
+    breakingBadge.textContent = 'Ultime 24 ore';
+  } else {
+    breakingPool = allNews.slice(0, 5);
+    breakingBadge.textContent = 'Dal lavoro';
+  }
+
+  breakingIdx = 0;
+  updateBreakingDisplay();
+  breakingBar.hidden = false;
+  document.body.classList.add('has-breaking-bar');
+
+  if (breakingPool.length > 1) {
+    breakingTimer = setInterval(() => {
+      breakingIdx = (breakingIdx + 1) % breakingPool.length;
+      updateBreakingDisplay();
+    }, 6000);
+  }
+}
+
+if (breakingCloseBtn) {
+  breakingCloseBtn.addEventListener('click', () => {
+    breakingBar.hidden = true;
+    document.body.classList.remove('has-breaking-bar');
+    sessionStorage.setItem('soff-breaking-closed', '1');
+    if (breakingTimer) clearInterval(breakingTimer);
+  });
+}
+
+if (breakingToNewsBtn) {
+  breakingToNewsBtn.addEventListener('click', () => {
+    setActiveTab('news', true);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
 async function init() {
   try {
-    const resp = await fetch('./data/offers.json');
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const payload = await resp.json();
+    const [offersResp, newsResp] = await Promise.all([
+      fetch('./data/offers.json'),
+      fetch('./data/news.json').catch(() => null),
+    ]);
 
-    allOffers = (payload.offers || []).map((o) => ({
+    if (!offersResp.ok) throw new Error(`HTTP ${offersResp.status}`);
+    const offersPayload = await offersResp.json();
+
+    allOffers = (offersPayload.offers || []).map((o) => ({
       ...o,
       _searchBlob: `${o.title || ''} ${o.organization || ''} ${o.location || ''} ${o.summary || ''}`.toLowerCase(),
     }));
 
-    const generatedAt = (payload.generated_at || '').replace('T', ' ').replace('Z', ' UTC');
+    if (newsResp && newsResp.ok) {
+      const newsPayload = await newsResp.json();
+      allNews = (newsPayload.news || []).map((n) => ({
+        ...n,
+        _searchBlob: `${n.title || ''} ${n.source_name || ''} ${n.category || ''} ${n.summary || ''}`.toLowerCase(),
+      }));
+    }
+
+    const generatedAt = (offersPayload.generated_at || '').replace('T', ' ').replace('Z', ' UTC');
     if (generatedAt) {
       updatedEl.textContent = `Aggiornato: ${generatedAt}`;
     }
 
-    const categories = [...new Set(allOffers.map((o) => o.category).filter(Boolean))].sort();
-    const sources = [...new Set(allOffers.map((o) => o.source_name).filter(Boolean))].sort();
+    const offerSources = [...new Set(allOffers.map((o) => o.source_name).filter(Boolean))];
     const remoteCount = allOffers.filter((o) => o.remote).length;
 
     statTotalEl.textContent = String(allOffers.length);
-    statSourcesEl.textContent = String(sources.length);
+    statSourcesEl.textContent = String(offerSources.length);
     statRemoteEl.textContent = String(remoteCount);
 
-    populateSelect(catSelect, categories);
-    populateSelect(srcSelect, sources);
-    renderSourceChips(sources);
-
-    const initialOfferId = new URLSearchParams(window.location.search).get('offer');
-
-    if (initialOfferId) {
-      openOfferDrawer(initialOfferId);
-    }
+    tabCountOffersEl.textContent = String(allOffers.length);
+    tabCountNewsEl.textContent = String(allNews.length);
 
     restoreUrlParams();
     applyFilters(true);
+    initBreakingBar();
+
+    const params = new URLSearchParams(window.location.search);
+    const initialOfferId = params.get('offer');
+    const initialNewsId = params.get('news');
+    if (initialNewsId) {
+      openItemDrawer('news', initialNewsId);
+    } else if (initialOfferId) {
+      openItemDrawer('offer', initialOfferId);
+    }
   } catch (err) {
     counterEl.textContent = 'Errore nel caricamento';
     listEl.innerHTML = '';
     const errBox = createEl('div', 'empty-state');
-    errBox.appendChild(createEl('p', '', 'Impossibile caricare il dataset delle offerte in questo momento.'));
+    errBox.appendChild(createEl('p', '', 'Impossibile caricare il dataset in questo momento.'));
     listEl.appendChild(errBox);
     console.error(err);
   }
@@ -403,6 +610,13 @@ window.addEventListener('scroll', () => {
 
 scrollTopBtn.addEventListener('click', () => {
   window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+tabOffersBtn.addEventListener('click', () => {
+  if (activeTab !== 'offers') setActiveTab('offers', true);
+});
+tabNewsBtn.addEventListener('click', () => {
+  if (activeTab !== 'news') setActiveTab('news', true);
 });
 
 qInput.addEventListener('input', () => {
@@ -439,58 +653,79 @@ const SOURCE_DETAILS = {
   'IProgrammatori.it': 'Offerte di lavoro in ambito IT, sviluppo software e consulenza digitale in Italia.',
   'Emeis Italia': 'Posizioni aperte in ambito sanitario, socio-assistenziale e gestionale presso le strutture Emeis in Italia.',
   'RomaLavora': 'Annunci di lavoro nel territorio di Roma e provincia.',
+  'ANSA Economia': 'Notizie economiche e sul mercato del lavoro italiano filtrate per pertinenza.',
+  'Il Sole 24 Ore': 'Approfondimenti su lavoro, contratti e normativa economica.',
+  'Ministero del Lavoro': 'Comunicati e notizie ufficiali del Ministero del Lavoro e delle Politiche Sociali.',
+  'INPS News': 'Novità su previdenza, congedi, ammortizzatori sociali e bonus.',
+  'INAIL News': 'Notizie su sicurezza sul lavoro, prevenzione e bandi per le imprese.',
+  'ISTAT Lavoro': 'Dati statistici ufficiali su occupazione, retribuzioni e mercato del lavoro.',
+  'Orizzonte Scuola': 'Notizie e bandi su concorsi docenti/ATA, abilitazioni e mondo scuola.',
+  'Tecnica della Scuola': 'Aggiornamenti normativi e concorsuali su scuola, formazione e PNRR.',
 };
 
-function buildOfferDrawerContent(offer) {
+function buildItemDrawerContent(item, type) {
   const wrap = createEl('div', 'drawer-section');
 
   const badges = createEl('div', 'drawer-offer-badges');
-  badges.appendChild(createEl('span', 'badge badge-source', offer.source_name || 'Fonte'));
-  badges.appendChild(createEl('span', 'badge', offer.category || 'Altro'));
-  if (offer.remote) {
-    badges.appendChild(createEl('span', 'badge badge-remote', 'Remoto'));
-  }
-  const remainingDays = daysUntil(offer.expires_at);
-  if (remainingDays !== null && remainingDays >= 0 && remainingDays <= 7) {
-    const label = remainingDays === 0 ? 'Scade oggi' : `Scade tra ${remainingDays}g`;
-    badges.appendChild(createEl('span', 'badge badge-urgent', label));
+  badges.appendChild(createEl('span', 'badge badge-source', item.source_name || 'Fonte'));
+  badges.appendChild(createEl('span', 'badge', item.category || 'Altro'));
+
+  if (type === 'offer') {
+    if (item.remote) {
+      badges.appendChild(createEl('span', 'badge badge-remote', 'Remoto'));
+    }
+    const remainingDays = daysUntil(item.expires_at);
+    if (remainingDays !== null && remainingDays >= 0 && remainingDays <= 7) {
+      const label = remainingDays === 0 ? 'Scade oggi' : `Scade tra ${remainingDays}g`;
+      badges.appendChild(createEl('span', 'badge badge-urgent', label));
+    }
+  } else if (isWithin24Hours(item.published_at)) {
+    badges.appendChild(createEl('span', 'badge badge-urgent', 'Ultime 24 ore'));
   }
   wrap.appendChild(badges);
 
-  wrap.appendChild(createEl('h3', '', offer.title || 'Senza titolo'));
+  wrap.appendChild(createEl('h3', '', item.title || 'Senza titolo'));
 
   const meta = createEl('div', 'drawer-offer-meta');
-  const orgLine = createEl('div');
-  orgLine.appendChild(createEl('strong', '', 'Ente: '));
-  orgLine.appendChild(document.createTextNode(offer.organization || 'N/D'));
-  meta.appendChild(orgLine);
+  if (type === 'offer') {
+    const orgLine = createEl('div');
+    orgLine.appendChild(createEl('strong', '', 'Ente: '));
+    orgLine.appendChild(document.createTextNode(item.organization || 'N/D'));
+    meta.appendChild(orgLine);
 
-  const locLine = createEl('div');
-  locLine.appendChild(createEl('strong', '', 'Luogo: '));
-  locLine.appendChild(document.createTextNode(offer.location || 'Italia'));
-  meta.appendChild(locLine);
+    const locLine = createEl('div');
+    locLine.appendChild(createEl('strong', '', 'Luogo: '));
+    locLine.appendChild(document.createTextNode(item.location || 'Italia'));
+    meta.appendChild(locLine);
+  } else {
+    const srcLine = createEl('div');
+    srcLine.appendChild(createEl('strong', '', 'Fonte: '));
+    srcLine.appendChild(document.createTextNode(item.source_name || 'N/D'));
+    meta.appendChild(srcLine);
+  }
 
   const pubLine = createEl('div');
   pubLine.appendChild(createEl('strong', '', 'Pubblicato: '));
-  pubLine.appendChild(document.createTextNode(offer.published_at || 'N/D'));
+  pubLine.appendChild(document.createTextNode(item.published_at || 'N/D'));
   meta.appendChild(pubLine);
 
-  if (offer.expires_at) {
+  if (type === 'offer' && item.expires_at) {
     const expLine = createEl('div');
     expLine.appendChild(createEl('strong', '', 'Scadenza: '));
-    expLine.appendChild(document.createTextNode(offer.expires_at));
+    expLine.appendChild(document.createTextNode(item.expires_at));
     meta.appendChild(expLine);
   }
   wrap.appendChild(meta);
 
-  if (offer.summary) {
-    wrap.appendChild(createEl('p', '', offer.summary));
+  if (item.summary) {
+    wrap.appendChild(createEl('p', '', item.summary));
   }
 
   const actions = createEl('div', 'drawer-offer-actions');
-  if (isSafeHttpUrl(offer.url)) {
-    const link = createEl('a', 'btn-flow', "Vai all'annuncio originale");
-    link.href = offer.url;
+  if (isSafeHttpUrl(item.url)) {
+    const linkLabel = type === 'news' ? "Leggi l'articolo originale" : "Vai all'annuncio originale";
+    const link = createEl('a', 'btn-flow', linkLabel);
+    link.href = item.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.appendChild(buildFlowArrowSvg());
@@ -500,41 +735,44 @@ function buildOfferDrawerContent(offer) {
   const shareBtn = createEl('button', 'btn-share-card');
   shareBtn.type = 'button';
   shareBtn.appendChild(buildShareIconSvg());
-  const shareLbl = createEl('span', '', 'Condividi offerta');
+  const shareLbl = createEl('span', '', type === 'news' ? 'Condividi notizia' : 'Condividi offerta');
   shareBtn.appendChild(shareLbl);
-  shareBtn.addEventListener('click', () => shareSingleOffer(offer, shareBtn, shareLbl));
+  shareBtn.addEventListener('click', () => shareSingleItem(item, type, shareBtn, shareLbl));
   actions.appendChild(shareBtn);
 
   wrap.appendChild(actions);
   return wrap;
 }
 
-function openOfferDrawer(offerId) {
+function openItemDrawer(type, itemId) {
   drawerEl.classList.add('is-offer');
   lastFocusedEl = document.activeElement;
   drawerBody.innerHTML = '';
 
-  const offer = allOffers.find((o) => o.id === offerId);
-  if (offer) {
-    activeOfferId = offer.id;
+  const dataset = type === 'news' ? allNews : allOffers;
+  const item = dataset.find((o) => o.id === itemId);
+  if (item) {
+    activeItemId = item.id;
+    activeItemType = type;
     syncUrlParams();
-    drawerTitle.textContent = 'Dettaglio offerta';
-    drawerBody.appendChild(buildOfferDrawerContent(offer));
+    drawerTitle.textContent = type === 'news' ? 'Dettaglio notizia' : 'Dettaglio offerta';
+    drawerBody.appendChild(buildItemDrawerContent(item, type));
   } else {
-    activeOfferId = null;
+    activeItemId = null;
+    activeItemType = null;
     syncUrlParams();
-    drawerTitle.textContent = 'Offerta non disponibile';
+    drawerTitle.textContent = 'Contenuto non disponibile';
     const wrap = createEl('div', 'drawer-section');
     wrap.appendChild(createEl('span', 'drawer-kicker', 'Archivio aggiornato'));
-    wrap.appendChild(createEl('h3', '', 'Questa offerta è scaduta o non è più attiva'));
+    wrap.appendChild(createEl('h3', '', 'Questo contenuto è scaduto o non è più attivo'));
     wrap.appendChild(
       createEl(
         'p',
         '',
-        'Il link che hai aperto si riferisce a un annuncio che ha superato la data di scadenza o è stato rimosso dalla fonte originale.'
+        'Il link che hai aperto si riferisce a un contenuto che ha superato la data di validità o è stato rimosso dalla fonte originale.'
       )
     );
-    const exploreBtn = createEl('button', 'btn-outline', 'Esplora le offerte attive');
+    const exploreBtn = createEl('button', 'btn-outline', 'Torna alla bacheca');
     exploreBtn.type = 'button';
     exploreBtn.addEventListener('click', closeDrawer);
     wrap.appendChild(exploreBtn);
@@ -555,54 +793,62 @@ function openOfferDrawer(offerId) {
 function buildSourcesDrawerContent() {
   const wrap = createEl('div', 'drawer-section');
   wrap.appendChild(createEl('span', 'drawer-kicker', 'Pipeline automatica'));
-  const h3 = createEl('h3', '', 'Fonti attive oggi');
-  wrap.appendChild(h3);
-
-  const intro = createEl(
-    'p',
-    '',
-    'Le offerte sono raccolte due volte al giorno da GitHub Actions, ripulite dai duplicati e pubblicate senza alcun database.'
+  wrap.appendChild(createEl('h3', '', 'Fonti attive oggi'));
+  wrap.appendChild(
+    createEl(
+      'p',
+      '',
+      'Offerte e notizie sono raccolte due volte al giorno da GitHub Actions, ripulite dai duplicati e pubblicate senza alcun database.'
+    )
   );
-  wrap.appendChild(intro);
 
-  const counts = {};
-  const types = {};
-  for (const offer of allOffers) {
-    const name = offer.source_name || 'Altro';
-    counts[name] = (counts[name] || 0) + 1;
-    types[name] = offer.source_type || 'API';
-  }
+  const renderGroup = (title, dataset, typeLabel, targetTab) => {
+    const h4 = createEl('h3', '', title);
+    h4.style.marginTop = '12px';
+    wrap.appendChild(h4);
 
-  const list = createEl('div', 'drawer-links');
-  const names = Object.keys(counts).sort();
-
-  if (names.length === 0) {
-    list.appendChild(createEl('p', 'drawer-note', 'Nessuna sorgente ancora caricata.'));
-  } else {
-    for (const name of names) {
-      const item = createEl('div', 'source-item');
-      const top = createEl('div', 'source-item-top');
-      top.appendChild(createEl('span', 'source-item-name', `${name} · ${types[name]}`));
-      top.appendChild(createEl('span', 'source-item-count', `${counts[name]} offerte`));
-      item.appendChild(top);
-
-      if (SOURCE_DETAILS[name]) {
-        item.appendChild(createEl('p', 'source-item-desc', SOURCE_DETAILS[name]));
-      }
-
-      const filterBtn = createEl('button', 'source-filter-btn', 'Mostra in bacheca →');
-      filterBtn.type = 'button';
-      filterBtn.addEventListener('click', () => {
-        srcSelect.value = name;
-        applyFilters(true);
-        closeDrawer();
-      });
-      item.appendChild(filterBtn);
-      list.appendChild(item);
+    const counts = {};
+    const types = {};
+    for (const item of dataset) {
+      const name = item.source_name || 'Altro';
+      counts[name] = (counts[name] || 0) + 1;
+      types[name] = item.source_type || typeLabel;
     }
-  }
 
-  wrap.appendChild(list);
+    const list = createEl('div', 'drawer-links');
+    const names = Object.keys(counts).sort();
+
+    if (names.length === 0) {
+      list.appendChild(createEl('p', 'drawer-note', 'Nessuna sorgente ancora caricata.'));
+    } else {
+      for (const name of names) {
+        const item = createEl('div', 'source-item');
+        const top = createEl('div', 'source-item-top');
+        top.appendChild(createEl('span', 'source-item-name', `${name} · ${types[name]}`));
+        top.appendChild(createEl('span', 'source-item-count', `${counts[name]} ${targetTab === 'news' ? 'notizie' : 'offerte'}`));
+        item.appendChild(top);
+
+        if (SOURCE_DETAILS[name]) {
+          item.appendChild(createEl('p', 'source-item-desc', SOURCE_DETAILS[name]));
+        }
+
+        const filterBtn = createEl('button', 'source-filter-btn', 'Mostra in bacheca →');
+        filterBtn.type = 'button';
+        filterBtn.addEventListener('click', () => {
+          setActiveTab(targetTab, true);
+          srcSelect.value = name;
+          applyFilters(true);
+          closeDrawer();
+        });
+        item.appendChild(filterBtn);
+        list.appendChild(item);
+      }
+    }
+    wrap.appendChild(list);
+  };
+
+  renderGroup('Offerte, concorsi e formazione', allOffers, 'API/RSS', 'offers');
+  renderGroup('Notizie sul mondo del lavoro', allNews, 'RSS', 'news');
   return wrap;
 }
 
@@ -636,8 +882,9 @@ function openDrawer(type) {
 }
 
 function closeDrawer() {
-  if (activeOfferId) {
-    activeOfferId = null;
+  if (activeItemId) {
+    activeItemId = null;
+    activeItemType = null;
     syncUrlParams();
   }
   drawerBackdrop.classList.remove('is-open');

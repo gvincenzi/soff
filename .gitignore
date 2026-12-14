@@ -1,0 +1,27 @@
+# Dati copiati o creati in locale per testare site/
+site/data/
+
+# Report generato dallo script di test dei feed
+feed-test-report.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Variabili d'ambiente locali
+.env
+.env.local
+
+# Editor e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File di sistema (macOS / Windows)
+.DS_Store
+Thumbs.db

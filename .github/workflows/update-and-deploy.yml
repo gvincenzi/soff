@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "SOFF Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/offers.json data/feed.xml
+          git add data/offers.json data/news.json data/feed.xml
           if git diff --staged --quiet; then
             echo "Nessuna modifica ai dati."
           else
@@ -51,7 +51,7 @@ jobs:
       - name: Prepara pacchetto statico per GitHub Pages
         run: |
           mkdir -p site/data
-          cp data/offers.json data/feed.xml site/data/
+          cp data/offers.json data/news.json data/feed.xml site/data/
 
       - name: Carica artifact per GitHub Pages
         uses: actions/upload-pages-artifact@v3
