@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T08:45:15Z",
-  "count": 112,
+  "generated_at": "2026-12-16T12:38:10Z",
+  "count": 120,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -13,13 +13,130 @@
   ],
   "news": [
     {
+      "id": "news_dcede895521e",
+      "title": "Emendamento governo alla manovra, si dimezza maxi-deduzione per le lavoratrici madri",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/emendamento-governo-alla-manovra-si-dimezza-maxi-deduzione-per-le-lavoratrici-madri_a8174202-9692-45bf-ac83-34498ad4844a.html",
+      "summary": "Passa dal 180 al 140%, si recuperano 279,6 milioni"
+    },
+    {
+      "id": "news_b0c8db1b9cd0",
+      "title": "L'Ue estende alla siderurgia le norme su aiuti di Stato per i salvataggi",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lue-estende-alla-siderurgia-le-norme-su-aiuti-di-stato-per-i-salvataggi_80e4f7fd-e582-4678-88dd-b9709c734622.html",
+      "summary": "Ribera: 'proteggiamo i posti di lavoro e un'industria strategica'"
+    },
+    {
+      "id": "news_d37ba99a400f",
+      "title": "Sviluppo sostenibile, il Nord rallenta, Sud recupera solo in parte",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/sviluppo-sostenibile-il-nord-rallenta-sud-recupera-solo-in-parte_c440aa78-0a0f-4d6d-a7ca-c39f69999be7.html",
+      "summary": "ASviS, Italia dopo il Pnrr rischia la stagnazione"
+    },
+    {
+      "id": "news_cc1b26bad83a",
+      "title": "Sono 142.000 i lavoratori irregolari in agricoltura, 5,8 miliardi in valore",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/sono-132.000-i-lavoratori-irregolari-in-agricoltura-58-miliardi-in-valore_15f1cae0-e616-41f3-86ce-095be0db6211.html",
+      "summary": "Flai Cgil, grave è la condizione delle lavoratrici agricole, 5.400 euro lordi annui"
+    },
+    {
+      "id": "news_0b308d436d84",
+      "title": "Euronext lancia il Digital Register, una vetrina dedicata alle emissioni digitali",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/euronext-lancia-il-digital-register-una-vetrina-dedicata-alle-emissioni-digitali_cb965f0e-16d0-4918-bc6b-e372b36302a3.html",
+      "summary": "Informazioni più accessibili, interfaccia Api trasferisce informazioni da Dlt a sito web"
+    },
+    {
+      "id": "news_a4108de6c9b1",
+      "title": "Imprese e sindacati firmano l'accordo su rappresentanza e contratti",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/imprese-e-sindacati-firmano-laccordo-su-rappresentanza-e-contratti_723eeca7-532b-41f8-8a44-81e74a01df22.html",
+      "summary": "Al via le nuove regole sul recupero dei salari, i rinnovi e il peso delle sigle"
+    },
+    {
+      "id": "news_bbe13bd3564c",
+      "title": "Inps chiede 700 milioni a Deliveroo, contributi fattorini omessi",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/inps-chiede-700-milioni-a-deliveroo-contributi-fattorini-omessi_44bd0315-ebac-4c80-8e7a-97190695a008.html",
+      "summary": "Azienda respinge la richiesta: 'Irragionevole e non conforme alla normativa italiana'"
+    },
+    {
+      "id": "news_72709738883d",
+      "title": "Uilp, con nuove rivalutazioni pensioni benefici irrisori, da 4 a 7,8 euro al mese",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/uilp-con-nuove-rivalutazioni-pensioni-benefici-irrisori-da-4-a-78-euro-al-mese_218e0483-7a2a-41ab-84ca-808c728b1d25.html",
+      "summary": "'L'emendamento del governo alla manovra non è assolutamente sufficiente'"
+    },
+    {
+      "id": "news_ea49026c1998",
+      "title": "Inps, nei primi 10 mesi del 2026 erogati 16,7 miliardi per assegno unico",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/inps-nei-primi-10-mesi-del-2026-erogati-167-miliardi-per_60f2ba07-0bd1-40a4-8848-cc55509b3ec0.html",
+      "summary": "6,2 milioni di nuclei per 9,8 milioni di figli con almeno un assegno"
+    },
+    {
       "id": "news_f84475bb34a6",
       "title": "L'Inps chiede 700 milioni a Deliveroo per l'omissione di contributi ai fattorini",
       "source_name": "ANSA Economia",
       "category": "Mercato del Lavoro",
       "published_at": "2026-12-16",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/linps-chiede-700-milioni-a-deliveroo-per-lomissione-di-contributi-ai-fattorini_b2c05a3d-6fff-46da-9f8b-43064773990b.html",
-      "summary": "La piattaforma di consegna di cibo a domicilio fattura 240 milioni e si avvale di circa 33mila ciclofattorini"
+      "summary": "La piattaforma di consegna:' La valutazione dell'Inps non è conforme alla normativa italiana'"
+    },
+    {
+      "id": "news_0ca2fc335ede",
+      "title": "In agricoltura irregolare 1 lavoratore su 3, sottratti a fisco e previdenza 833 milioni l’anno",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ilsole24ore.com/art/in-agricoltura-irregolare-1-lavoratore-3-sottratti-fisco-e-previdenza-833-milioni-l-anno-AJJtOpnC",
+      "summary": "Oltre 500mila lavoratori “sommersi”, irregolare circa uno su tre per valore aggiunto di oltre 5,8 miliardi. Sono i numeri dell’VIII Rapporto dell’Osservatorio Placido Rizzotto della Flai Cgil sulla diffusione del..."
+    },
+    {
+      "id": "news_64235d7834e1",
+      "title": "Salari e rappresentanza: cosa prevede l’Accordo quadro tra imprese e sindacati",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ilsole24ore.com/art/salari-e-rappresentanza-cosa-prevede-l-accordo-quadro-imprese-e-sindacati-AJsU4GnC",
+      "summary": "Confindustria, con le principali associazioni datoriali, Cgil, Cisl e Uil prevedono verifiche periodiche per adeguare i minimi salariali all’inflazione, indennità per i contratti scaduti e nuove regole per misurare la rappresentatività sin…"
+    },
+    {
+      "id": "news_092e5ae7cb98",
+      "title": "Affiancare giovani e senior per trasferire il know-how",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ilsole24ore.com/art/affiancare-giovani-e-senior-trasferire-know-how-AJZSMnnC",
+      "summary": "Carenza dei giovani e allungamento della vita lavorativa, alla luce delle rivoluzioni in atto nei settori produttivi, a cominciare da quella digitale, pongono alle imprese una grande sfida, quella del..."
+    },
+    {
+      "id": "news_2104f94b5d05",
+      "title": "A Milano cambia l’occupazione: più contratti brevi e meno dirigenti",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-16",
+      "url": "https://www.ilsole24ore.com/art/a-milano-cambia-l-occupazione-piu-contratti-brevi-e-meno-dirigenti-AJPg3JnC",
+      "summary": "Il 2026 è l’anno in cui anche Milano comincia a mostrare segnali di fatica nel mercato del lavoro: crescono soprattutto i contratti di breve o brevissima durata e alcuni settori,..."
     },
     {
       "id": "news_337d89c0d53e",
@@ -31,6 +148,15 @@
       "summary": "Asìa Napoli, l’azienda controllata dal Comune che gestisce i servizi di raccolta e smaltimento dei rifiuti urbani scommette sull’alta formazione: 1.400 operatori ecologici si ritroveranno nelle prossime settimane tra i..."
     },
     {
+      "id": "news_d6a785696241",
+      "title": "Arriva il documentario Rai “NIL - Carabinieri del Lavoro”",
+      "source_name": "Ministero del Lavoro",
+      "category": "Istituzioni & Normativa",
+      "published_at": "2026-12-16",
+      "url": "https://www.lavoro.gov.it/notizie/pagine/arriva-il-documentario-rai-nil-carabinieri-del-lavoro",
+      "summary": ""
+    },
+    {
       "id": "news_37f20a41ab51",
       "title": "Visit PNRR-Lavoro: pubblicata la graduatoria degli idonei",
       "source_name": "INPS News",
@@ -40,94 +166,265 @@
       "summary": ""
     },
     {
-      "id": "news_e8397f4ea1c3",
-      "title": "Prof attaccata sui social risponde agli haters: “Avete ragione. Sono una privilegiata perché posso insegnare agli studenti che avere un’opinione è un diritto, ma avere rispetto do…",
+      "id": "news_27d136390b59",
+      "title": "Donna partorisce davanti a scuola aiutata da collaboratrice scolastica e dai genitori. La piccola sta bene",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/prof-attaccata-sui-social-risponde-agli-haters-avete-ragione-sono-una-privilegiata-perche-posso-insegnare-agli-studenti-che-avere-unopinione-e-un-diritto-ma-avere-rispetto-dovrebbe-esser/",
-      "summary": "Il post è diventato virale e la risposta è arrivata in video."
+      "url": "https://www.orizzontescuola.it/donna-partorisce-davanti-a-scuola-aiutata-da-collaboratrice-scolastica-e-dai-genitori-la-piccola-sta-bene/",
+      "summary": "Una bambina è venuta alla luce questa mattina, in pochi minuti e in ottime condizioni di salute, nel cortile antistante la scuola dell'infanzia 'Mario Rocca' di Bologna."
     },
     {
-      "id": "news_eb9729d66a97",
-      "title": "Italiano, Valditara: 1.000 docenti specializzati e 90 milioni ai centri per gli adulti. “L’italiano è non soltanto la lingua della cultura, ma anche la lingua delle opportunità”",
+      "id": "news_33fe7f3a19f4",
+      "title": "Anno di formazione e prova docenti neoassunti 2026/27: 50 ore obbligatorie, laboratori, tutor e test finale. Da metà gennaio il bilancio delle competenze su INDIRE. NOTA",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/italiano-valditara-1-000-docenti-specializzati-e-90-milioni-ai-centri-per-gli-adulti-litaliano-e-non-soltanto-la-lingua-della-cultura-ma-anche-la-lingua-delle-opportunita/",
-      "summary": "Il ministro dell'Istruzione e del Merito, Giuseppe Valditara, ha portato la lingua italiana davanti alla rete diplomatica riunita alla Farnesina per la XIX Conferenza delle ambasciatrici e degli ambasciatori d'Italia nel mondo. L'articolo…"
+      "url": "https://www.orizzontescuola.it/anno-di-formazione-e-prova-docenti-neoassunti-2026-27-50-ore-obbligatorie-laboratori-tutor-e-test-finale-da-meta-gennaio-il-bilancio-delle-competenze-su-indire-nota/",
+      "summary": "Con la nota del 15 dicembre 2026, il Ministero dell’Istruzione e del Merito fornisce le indicazioni relative alle attività formative per il personale docente in periodo di formazione e prova nell’anno scolastico 2026/2027, compresi gli ins…"
     },
     {
-      "id": "news_30042cc44be7",
-      "title": "Concorso Dirigenti, il Ministero prepara il nuovo bando. Gioca d’anticipo, preparati",
+      "id": "news_a18be55df0a8",
+      "title": "Educazione finanziaria a scuola, dal Mim 2 milioni per il programma Pief: 700 istituti, 60.000 studenti e 230 educatori nel 2026/2027",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/concorso-dirigenti-il-ministero-prepara-il-nuovo-bando-gioca-danticipo-preparati/",
-      "summary": "Il Ministro dell’Istruzione e del Merito ha comunicato ai sindacati che a breve sarà emanato il nuovo bando di concorso per i dirigenti. Un concorso che è atteso in molte regioni dove le graduatorie del concorso ordinario sono esaurite e i…"
+      "url": "https://www.orizzontescuola.it/educazione-finanziaria-a-scuola-dal-mim-2-milioni-per-il-programma-pief-700-istituti-60-000-studenti-e-230-educatori-nel-2026-2027/",
+      "summary": "Il ministero dell'Istruzione e del Merito ha stanziato due milioni di euro per l'educazione finanziaria a scuola. Li riceve l'Aief, l'Associazione Italiana Educatori Finanziari, per realizzare il Pief - Programma Italia di Educazione Finan…"
     },
     {
-      "id": "news_8ca53c094bb9",
-      "title": "Concorso docenti PNRR3 scuola secondaria: ecco le graduatorie AGGIORNATE con scorrimenti per rinunce e nuovo elenco 30%",
+      "id": "news_f51e21af7186",
+      "title": "Da Maria Montessori a Martina Marangon: un modello pedagogico nato nella scuola italiana che merita di essere esportato in Europa",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/graduatorie-concorso-docenti-pnrr3-scuola-secondaria-inizia-la-pubblicazione-in-aggiornamento/",
-      "summary": "Graduatorie concorso docenti PNRR3, bandito con DDG n. 2939/2025 per la scuola secondaria primo e secondo grado: scorrimenti e integrazioni utili per le immissioni in ruolo dell'anno scolastico 2027/28."
+      "url": "https://www.orizzontescuola.it/da-maria-montessori-a-martina-marangon-un-modello-pedagogico-nato-nella-scuola-italiana-che-merita-di-essere-esportato-in-europa/",
+      "summary": "Da Maria Montessori a Loris Malaguzzi, da John Dewey a Edgar Morin, dalle neuroscienze alle nuove frontiere dell’intelligenza artificiale: il modello pedagogico-didattico della dott.ssa Martina Marangon restituisce centralità all’infanzia,…"
     },
     {
-      "id": "news_2009fabab12d",
-      "title": "Natale a scuola, lavoretti, recite fuori orario e uscite a teatro: quali sono gli obblighi dei docenti? DIRITTO IN CATTEDRA con l’avv. De Martino 16 dicembre ore 15",
+      "id": "news_1abc1c339a97",
+      "title": "Legge di Bilancio, associazioni combattentistiche al Governo: “Ripristinare i fondi”. A rischio anche le attività didattiche nelle scuole",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/natale-a-scuola-lavoretti-recite-fuori-orario-e-uscite-a-teatro-quali-sono-gli-obblighi-dei-docenti-diritto-in-cattedra-con-lavv-de-martino-16-dicembre-ore-15/",
-      "summary": "Lavoretti di Natale, preparazione delle recite, spettacoli teatrali e attività fuori dall'orario di servizio: gli insegnanti della scuola dell'infanzia e primaria sono obbligati a partecipare? Quando spetta un compenso aggiuntivo? Ne parle…"
+      "url": "https://www.orizzontescuola.it/legge-di-bilancio-associazioni-combattentistiche-al-governo-ripristinare-i-fondi-a-rischio-anche-le-attivita-didattiche-nelle-scuole/",
+      "summary": "L’ANPPIA (Associazione nazionale perseguitati politici antifascisti), l’ANED (Associazione nazionale ex deportati) e l’ANVCG (Associazione nazionale vittime civili di guerra) esprimono forte preoccupazione per l’invito al ritiro, da parte…"
     },
     {
-      "id": "news_89d29dfda4a4",
-      "title": "Legge di Bilancio, cancellati i tagli agli organici docenti e ATA. La soddisfazione dei sindacati: “Un risultato significativo dell’azione unitaria”",
+      "id": "news_b41ea93c05ed",
+      "title": "Riforma istituti tecnici, Gilda: “Primi risultati positivi, ma ancora molte criticità”. Chiesta la tutela delle titolarità dei docenti",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/legge-di-bilancio-cancellati-i-tagli-agli-organici-docenti-e-ata-la-soddisfazione-dei-sindacati-un-risultato-significativo-dellazione-unitaria/",
-      "summary": "Arriva una schiarita sul fronte della scuola nella Legge di Bilancio. È stato presentato l'emendamento governativo alla Legge di Bilancio che dispone la cancellazione dei tagli agli organici del personale docente e ATA. L'articolo Legge di…"
+      "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-gilda-primi-risultati-positivi-ma-ancora-molte-criticita-chiesta-la-tutela-delle-titolarita-dei-docenti/",
+      "summary": "È stato presentato martedì 15 dicembre il decreto ministeriale sull’ordinamento dei percorsi di istruzione tecnica, che sarà sottoposto al parere del CSPI. La Gilda degli Insegnanti esprime soddisfazione per il recupero delle ore destinate…"
     },
     {
-      "id": "news_a7ca3a944ab5",
-      "title": "Cristina Sperlari tra i 50 migliori docenti al mondo: “La matematica non è fatta solo di regole, è scoperta e creatività”. Il teorema inventato dai bambini e il sogno di un museo",
+      "id": "news_b7ff32769082",
+      "title": "Reclutamento docenti, UIL Scuola sulla bozza per la prima fascia GPS: estensione ai posti comuni positiva, ma non è un vero canale di reclutamento",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/cristina-sperlari-tra-i-50-migliori-docenti-al-mondo-la-matematica-non-e-fatta-solo-di-regole-e-scoperta-e-creativita-il-teorema-inventato-dai-bambini-e-il-sogno-di-un-museo/",
-      "summary": "Cristina Sperlari, insegnante di matematica della scuola primaria dell’Istituto comprensivo di Uggiate Trevano, in provincia di Como, è tra i 50 finalisti del Global Teacher Prize 2027, il prestigioso riconoscimento internazionale da un mi…"
+      "url": "https://www.orizzontescuola.it/reclutamento-docenti-uil-scuola-sulla-bozza-per-la-prima-fascia-gps-estensione-ai-posti-comuni-positiva-ma-non-e-un-vero-canale-di-reclutamento/",
+      "summary": "Bene l'estensione ai posti comuni, ma così com'è la procedura non è un vero canale di reclutamento. È il giudizio della UIL Scuola sulla bozza di decreto presentata dal ministero dell'Istruzione e del Merito il 16 dicembre 2026, che dal 20…"
     },
     {
-      "id": "news_bb526b67025b",
-      "title": "Linee guida sulle attività negoziali delle istituzioni scolastiche. Procedure negoziate senza bando ed istruzioni per l’uso. Con 43 documenti da scaricare",
+      "id": "news_d95f20dbadc4",
+      "title": "Decreto Cortei è legge: social vietati fino a 15 anni, ma prima serve ok UE. Sui danni causati da minori pagano i genitori con multe fino a 2mila euro. Giro di vite su violenza di…",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/linee-guida-sulle-attivita-negoziali-delle-istituzioni-scolastiche-procedure-negoziate-senza-bando-ed-istruzioni-per-luso-con-43-documenti-da-scaricare/",
-      "summary": "Come gestire le procedure negoziate senza bando nelle istituzioni scolastiche? Quando utilizzare la RdO semplice o la RdO evoluta sul MePA? Quali atti predisporre e quali limiti devono rispettare le scuole non qualificate come stazioni app…"
+      "url": "https://www.orizzontescuola.it/decreto-cortei-e-legge-social-vietati-fino-a-15-anni-sui-danni-causati-da-minori-pagano-i-genitori-con-multe-fino-a-2mila-euro-giro-di-vite-su-violenza-di-piazza-e-criminalita/",
+      "summary": "È legge il decreto su sicurezza pubblica e contrasto alla criminalità minorile (d.l. 190/2026), ribattezzato \"decreto Cortei\". Con 106 voti favorevoli, 62 contrari e un astenuto, l’Aula del Senato ha approvato la questione di fiducia posta…"
     },
     {
-      "id": "news_371108d9d64a",
-      "title": "BeShort Media Education: il 21 gennaio a Milano una mattinata gratuita per le scuole su cinema, social e linguaggi dei media",
+      "id": "news_a203a7e1911c",
+      "title": "Gli adolescenti chiedono all’intelligenza artificiale come affrontare un litigio, cosa scrivere a un amico e quali decisioni prendere. Il rischio di delegare il pensiero",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/beshort-media-education-il-21-gennaio-a-milano-una-mattinata-gratuita-per-le-scuole-su-cinema-social-e-linguaggi-dei-media/",
-      "summary": "Al Cinema CityLife Anteo di Milano torna BeShort, il festival di Giffoni Innovation Hub dedicato al branded entertainment. La mattina è riservata alle scuole secondarie di primo e secondo grado: proiezioni e incontri con creator e professi…"
+      "url": "https://www.orizzontescuola.it/la-scuola-non-e-una-vetrina-meno-eventi-da-fotografare-e-pubblicare-sui-social-piu-tempo-per-insegnare-e-apprendere/",
+      "summary": "Dal divieto in classe all'intelligenza artificiale come compagno di vita: la sfida educativa di una generazione sempre connessa"
     },
     {
-      "id": "news_522afa0e1da0",
-      "title": "(AIDEM) MePA Light nelle scuole: come gestire gli affidamenti diretti sotto i 5.000 euro, tra Agenti AI e adempimenti da non trascurare",
+      "id": "news_87bcc462980f",
+      "title": "“OrizzonteScuola7”, la newsletter settimanale di OrizzonteScuola. Iscriviti gratuitamente",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-16",
-      "url": "https://www.orizzontescuola.it/aidem-mepa-light-nelle-scuole-come-gestire-gli-affidamenti-diretti-sotto-i-5-000-euro-tra-agenti-ai-e-adempimenti-da-non-trascurare/",
-      "summary": "Videolezione e sessione live “L’Esperto Risponde” per Dirigenti scolastici, DSGA e Assistenti amministrativi: come usare MePA Light per gli affidamenti diretti inferiori a 5.000 euro, come sfruttare gli Agenti AI e quali verifiche e respon…"
+      "url": "https://www.orizzontescuola.it/orizzontescuola7-la-newsletter-settimanale-di-orizzontescuola-iscriviti-gratuitamente/",
+      "summary": "Nasce, per gli affezionati lettori della nostra testata, un nuovo servizio. Ogni Venerdì nella tua email potrai ricevere gratuitamente una newsletter con le notizie più importati della settimana. Stanco di ricevere troppe news? Selezioniam…"
+    },
+    {
+      "id": "news_2319b9830adb",
+      "title": "Ex docente di religione condannato per violenza sessuale. “Abusi su sette ragazzi affidati alla sua attività educativa”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/ex-docente-di-religione-condannato-per-violenza-sessuale-abusi-su-sette-ragazzi-affidati-alla-sua-attivita-educativa",
+      "summary": "Quattro anni, cinque mesi e dieci giorni. È la condanna emessa dal Tribunale di Padova nel processo nei confronti di un ex docente di religione, imputato per le accuse di violenza sessuale nei confronti di sette minorenni. A riportare la n…"
+    },
+    {
+      "id": "news_6923cbdca986",
+      "title": "Assunzioni da GPS prima fascia 2027, in arrivo il decreto: ecco come funzionerà la domanda per il ruolo",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/assunzioni-da-gps-prima-fascia-2027-in-arrivo-il-decreto-ecco-come-funzionera-la-domanda-per-il-ruolo",
+      "summary": "Le assunzioni da GPS di prima fascia diventano ordinarie, sia per il posto comune sia per il sostegno. Alle graduatorie provinciali per le supplenze si potrà però ricorrere solo per i posti rimasti vacanti dopo le altre immissioni in ruolo…"
+    },
+    {
+      "id": "news_66a09473cea8",
+      "title": "Studente accoltellato a Urbania, il sindaco visita in ospedale il 14enne",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/studente-accoltellato-a-urbania-il-sindaco-visita-in-ospedale-il-14enne",
+      "summary": "Un completino sportivo e un invito a tornare in campo per ripartire. È il gesto di vicinanza che il sindaco di Urbania ha rivolto al quattordicenne accoltellato a scuola, visitandolo il 15 dicembre nell’ospedale di Ancona in cui è ancora r…"
+    },
+    {
+      "id": "news_bc4e91ebf78c",
+      "title": "Tagli alla scuola, “il Governo li elimina e quindi ammette che lo erano”: l’affondo di Manzi (PD) sulla legge di bilancio 2027",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/tagli-alla-scuola-il-governo-li-elimina-e-quindi-ammette-che-lo-erano-laffondo-di-manzi-pd-sulla-legge-di-bilancio-2027",
+      "summary": "“Con l’emendamento del governo, i tagli agli organici di docenti e personale Ata escono dalla legge di bilancio”. Sono le parole di Irene Manzi, responsabile nazionale scuola del Partito democratico, sugli ultimi sviluppi della Manovra 202…"
+    },
+    {
+      "id": "news_c46863dc41ef",
+      "title": "Ferie e permessi dei docenti il 7 e l’8 gennaio 2027, possono essere negati? I diritti dei docenti e i poteri del Dirigente scolastico",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/ferie-e-permessi-dei-docenti-il-7-e-l8-gennaio-2027-possono-essere-negati-i-diritti-dei-docenti-e-i-poteri-del-dirigente-scolastico",
+      "summary": "Il calendario delle festività natalizie dell’a.s. 2026/2027 potrebbe determinare, nelle scuole in cui le lezioni riprenderanno il 7 gennaio, una concentrazione delle richieste di ferie e permessi da parte del personale docente nelle giorna…"
+    },
+    {
+      "id": "news_249aa390b8a6",
+      "title": "Cambiare scuola 67 volte dalla prima elementare alla terza media: l’esperienza degli “studenti invisibili” figli degli artisti circensi",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/cambiare-scuola-67-volte-dalla-prima-elementare-alla-terza-media-lesperienza-degli-studenti-invisibili-figli-degli-artisti-circensi",
+      "summary": "Cambiano scuola ogni due, tre settimane, trovandosi sempre avanti o indietro con i programmi. Dalla prima elementare alla terza media “cambiano in media 67 scuole”, una possibilità prevista dalla legge, che però “garantisce il trasferiment…"
+    },
+    {
+      "id": "news_78a43ba64cb1",
+      "title": "Riforma tecnici, Gilda: “Ancora molte criticità” su scienze sperimentali e titolarità",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/riforma-tecnici-gilda-ancora-molte-criticita-su-scienze-sperimentali-e-titolarita",
+      "summary": "Un risultato rivendicato, ma con diverse questioni ancora aperte. È il giudizio della Gilda degli Insegnanti sul decreto ministeriale relativo all’ordinamento dei percorsi di istruzione tecnica, presentato il 15 dicembre e ora atteso al pa…"
+    },
+    {
+      "id": "news_845a8f474c55",
+      "title": "Calci durante la recita di Natale, spunta il messaggio di una presunta zia: “Stava solo giocando, è lui che è troppo sensibile”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/calci-durante-la-recita-di-natale-spunta-il-messaggio-di-una-presunta-zia-stava-solo-giocando-e-lui-che-e-troppo-sensibile",
+      "summary": "Un concerto di Natale in una scuola dell’Arkansas, negli Stati Uniti, è diventato un caso internazionale. Il video di un bambino che canta in lacrime mentre una compagna alle sue spalle lo colpisce con dei calci ha alimentato il dibattito…"
+    },
+    {
+      "id": "news_0623322a5e91",
+      "title": "Concorso docenti infanzia e primaria, come sono valutate le abilitazioni",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-infanzia-e-primaria-come-sono-valutate-le-abilitazioni",
+      "summary": "Nelle FAQ relative al concorso per la scuola dell’infanzia e primaria, di cui al D.D.G. 2864/2026, il MIM fornisce due chiarimenti riguardanti la valutazione delle abilitazioni all’insegnamento. Abilitazione per posto comune e concorso sul…"
+    },
+    {
+      "id": "news_6f4df4e0769a",
+      "title": "Concorso docenti scuola secondaria, valido anche il servizio prestato senza titolo",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-scuola-secondaria-valido-anche-il-servizio-prestato-senza-titolo",
+      "summary": "Il servizio di insegnamento prestato senza il prescritto titolo di studio può essere fatto valere ai fini della partecipazione al concorso per la scuola secondaria, purché il titolo sia stato conseguito entro il termine di scadenza per la…"
+    },
+    {
+      "id": "news_aff0c1186b90",
+      "title": "Concorso docenti infanzia e primaria, quali titoli culturali e professionali sono valutabili",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-infanzia-e-primaria-quali-titoli-culturali-e-professionali-sono-valutabili",
+      "summary": "Tra i chiarimenti forniti dal MIM nelle FAQ relative al concorso per la scuola dell’infanzia e primaria, indetto con D.D.G. 10 dicembre 2026, n. 2864, alcuni riguardano la valutazione dei titoli culturali e professionali dichiarati dai can…"
+    },
+    {
+      "id": "news_225a3c556b6b",
+      "title": "Concorso docenti secondaria, come modificare la domanda e chiedere il rimborso dei diritti di segreteria",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-secondaria-come-modificare-la-domanda-e-chiedere-il-rimborso-dei-diritti-di-segreteria",
+      "summary": "Il candidato che ha già inoltrato la domanda di partecipazione al concorso per la scuola secondaria e ha effettuato il relativo pagamento può modificare il numero delle classi di concorso richieste, purché non sia scaduto il termine per la…"
+    },
+    {
+      "id": "news_8b124dd2c425",
+      "title": "Tagli agli organici: il Governo li mette in legge di bilancio, Salvini protesta, il Ministro ne chiede (e ne ottiene) la cancellazione",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/tagli-agli-organici-il-governo-li-mette-in-legge-di-bilancio-salvini-protesta-il-ministro-ne-chiede-e-ne-ottiene-la-cancellazione",
+      "summary": "Commentare la vicenda dei tagli agli organici, prima proposti dal Governo, poi contestati dai sindacati e infine discussi in sede politica e in ultimo cancellati è davvero difficile.Anche perché a non si riesce a comprendere bene la logica…"
+    },
+    {
+      "id": "news_45630ad19545",
+      "title": "Concorso docenti 2027, ecco quando potrebbero svolgersi le prove",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-ecco-quando-potrebbero-svolgersi-le-prove",
+      "summary": "Le prove del concorso docenti 2027 potrebbero svolgersi tra febbraio e, al massimo, marzo. È l’ipotesi avanzata dagli esperti della Tecnica della Scuola, mentre è aperta la fase di presentazione delle domande, con scadenza fissata alle 23.…"
+    },
+    {
+      "id": "news_62cdb9ea0157",
+      "title": "Le notizie principali su docenti e dirigenti: iscriviti alle newsletter della Tecnica della Scuola",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/le-notizie-principali-su-docenti-e-dirigenti-iscriviti-alle-newsletter-della-tecnica-della-scuola",
+      "summary": "Circolari, riforme, scadenze, concorsi, didattica, inclusione, intelligenza artificiale, stipendi, graduatorie. Per chi lavora nella scuola, restare aggiornati è diventato quasi un secondo lavoro. E spesso il problema non è la mancanza di…"
+    },
+    {
+      "id": "news_e0bfd9aafb4b",
+      "title": "Canzoni di Natale per bambini scuola infanzia – SCARICA I TESTI",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/canzoni-di-natale-per-bambini-scuola-infanzia-4",
+      "summary": "Nelle scuole italiane, il periodo natalizio coincide con la preparazione dei canti che tradizionalmente accompagnano saggi e attività di fine anno. Brani come “Bianco Natale”, “Astro del ciel”, “A Natale puoi” e classici internazionali com…"
+    },
+    {
+      "id": "news_cd0b0db31508",
+      "title": "Riforma istituti tecnici, recuperate 330 ore. UIL Scuola: “Ora tutelare gli organici”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/riforma-istituti-tecnici-recuperate-330-ore-uil-scuola-ora-tutelare-gli-organici",
+      "summary": "Più ore agli insegnamenti inseriti nei quadri orari e meno spazio alla quota di curricolo affidata alle scuole. È il punto centrale della bozza di decreto sulla riforma degli istituti tecnici, ora licei tecnologici, discussa il 15 dicembre…"
+    },
+    {
+      "id": "news_f7c559c1f4d2",
+      "title": "Audio docenti contro Meloni, scontro tra Sasso (FN) e Flc Cgil: “Sindacalisti rossi difendono la propaganda”, “No, è tutela contro la gogna”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/audio-docenti-contro-meloni-scontro-tra-sasso-fn-e-flc-cgil-sindacalisti-rossi-difendono-la-propaganda-no-e-tutela-contro-la-gogna",
+      "summary": "Non si placano le polemiche sulle registrazioni dei docenti finite in rete. Dopo l’ultimo caso avvenuto in Puglia, è botta e risposta tra Rossano Sasso, deputato di Futuro Nazionale con Vannacci, e la Flc Cgil, Federazione dei Lavoratori d…"
+    },
+    {
+      "id": "news_99303438e2ba",
+      "title": "Scuola, cancellati i tagli a docenti e Ata: arriva l’emendamento del Governo",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-16",
+      "url": "https://www.tecnicadellascuola.it/scuola-cancellati-i-tagli-a-docenti-e-ata-arriva-lemendamento-del-governo",
+      "summary": "La riduzione degli organici di docenti e personale Ata esce di scena. Con l’emendamento del Governo alla legge di Bilancio, depositato nella giornata del 15 dicembre, viene formalizzata la cancellazione dei tagli prospettati per la scuola.…"
     },
     {
       "id": "news_07ba2207c806",
@@ -173,51 +470,6 @@
       "published_at": "2026-12-15",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/ig-metall-4.000-persone-protestano-contro-i-piani-di-risparmio-della-vv_9f4ef3c4-b491-4d86-adb1-af71987685c1.html",
       "summary": "Volkswagen vuole misure incisive, il sindacato si oppone e chiede aumento salariale"
-    },
-    {
-      "id": "news_c0d0e5328d1f",
-      "title": "La vertenza Stellantis a Palazzo Civico a Torino, presidio davanti al Comune",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/la-vertenza-stellantis-a-palazzo-civico-a-torino-presidio-davanti-al-comune_6e75f461-0064-42f7-a906-2d497ef44584.html",
-      "summary": "In piazza i lavoratori di Mirafiori, di Marelli e dell'indotto"
-    },
-    {
-      "id": "news_fe84a9b71a1d",
-      "title": "Inps, 27,2 milioni lavoratori nel 2025, +0,8%",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/inps-272-milioni-lavoratori-nel-2025-08_82d757cb-d8e3-4d09-a196-68bf27103561.html",
-      "summary": "Compresi autonomi, domestici, gestione separata, operai agricoli e voucher"
-    },
-    {
-      "id": "news_6cb4fbe9659c",
-      "title": "Inps, al via dal 2027 nuovo sistema valutazione disabilità",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/inps-al-via-dal-2027-nuovo-sistema-valutazione-disabilita_9677f92a-bc15-40d4-bd9b-4b2a54765f62.html",
-      "summary": "Su tutto il territorio nazionale dopo avvio sperimentazione riforma nel 2025"
-    },
-    {
-      "id": "news_fb4682aa57ea",
-      "title": "Inapp, più donne occupate, ma il gap con gli uomini oltre i 17 punti",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/inapp-piu-donne-occupate-ma-il-gap-con-gli-uomini-oltre-i-17-punti_90251bc0-d544-43b5-ad4b-64bede3e62f6.html",
-      "summary": "+395mila lavoratrici tra 2019-2025, -7,1 punti il part time involontario"
-    },
-    {
-      "id": "news_0fdb2b0f2874",
-      "title": "Guida autonoma, Fnm prepara un anno di test nel deposito Trenord di Milano Fiorenza",
-      "source_name": "Il Sole 24 Ore",
-      "category": "Economia & Lavoro",
-      "published_at": "2026-12-15",
-      "url": "https://www.ilsole24ore.com/art/guida-autonoma-fnm-prepara-anno-test-deposito-trenord-milano-fiorenza-AJWPl7lC",
-      "summary": "Al via un nuovo progetto di guida autonoma nell’impianto di manutenzione Trenord di Milano Fiorenza. La sperimentazione partirà a gennaio 2027 e prevede dodici mesi di prove per valutare l’impiego..."
     },
     {
       "id": "news_e90a76253167",
@@ -344,177 +596,6 @@
       "published_at": "2026-12-15",
       "url": "https://www.tecnicadellascuola.it/a-scuola-ci-vorrebbe-piu-educazione-finanziaria-valditara-il-problema-e-formare-i-docenti-e-dotarli-di-testi-sui-quali-appoggiarsi",
       "summary": "A scuola ci vuole più educazione finanziaria: a dirlo oggi, 15 dicembre, in una intervista a Milano Finanza, è stato il ministro dell’Istruzione e del Merito Giuseppe Valditara. “L’educazione finanziaria è uno dei pilastri delle nuove line…"
-    },
-    {
-      "id": "news_5231a189594e",
-      "title": "Iscrizioni scuola 2027, ecco come scegliere: il ruolo dell’orientamento tra consiglio orientativo, open day e Piattaforma Unica",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-ecco-come-scegliere-il-ruolo-dellorientamento-tra-consiglio-orientativo-open-day-e-piattaforma-unica",
-      "summary": "Con l’avvicinarsi del periodo delle iscrizioni scolastiche, la scelta dell’istituto superiore rappresenta uno dei passaggi più importanti nella crescita di uno studente. Troppo spesso, però, questa decisione viene presa in fretta, lasciand…"
-    },
-    {
-      "id": "news_611960c584b7",
-      "title": "Grazia Deledda: una destra incapace di celebrare l’Italia delle donne",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/487088-2",
-      "summary": "Il PSI Scuola stigmatizza con fermezza la decisione del Governo di non istituire il Comitato nazionale per le celebrazioni del centenario del Premio Nobel per la Letteratura a Grazia Deledda. Non è un semplice diniego burocratico, ma un se…"
-    },
-    {
-      "id": "news_2e59ca60dfb1",
-      "title": "“Professore, conta i tuoi giorni”, le minacce di una 12enne e un 14enne, al via indagini. Loro non arretrano: “È il nostro pensiero”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/professore-conta-i-tuoi-giorni-le-minacce-di-una-12enne-e-un-14enne-al-via-indagini-loro-non-arretrano-e-il-nostro-pensiero",
-      "summary": "Parole forti, quelle di due studenti, una 12enne e un 14enne di Vasto, rivolte ad un docente. Accanto al nome di quest’ultimo i due hanno scritto “count your days”, “conta i tuoi giorni”, parole che suonano come una minaccia. I riferimenti…"
-    },
-    {
-      "id": "news_042f8acb6dba",
-      "title": "Fmof scuola 2026/2027 e Fis, incontro al Mim: dieci milioni per il personale delle segreterie e quattro per i Dsga. Tutte le cifre",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/fmof-scuola-2026-2027-e-fis-incontro-al-mim-dieci-milioni-per-il-personale-delle-segreterie-e-quattro-per-i-dsga-tutte-le-cifre",
-      "summary": "Nella giornata di oggi, 15 dicembre 2026, si è svolto presso il Ministero dell’Istruzione e del Merito l’incontro di contrattazione collettiva integrativa per la sottoscrizione di due intese: la prima relativa all’integrazione delle risors…"
-    },
-    {
-      "id": "news_581dcd20aeef",
-      "title": "Inclusione scolastica, il MUISS chiede di rivedere la legge 219/2026: “A rischio la qualità dei percorsi educativi”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/inclusione-scolastica-il-muiss-chiede-di-rivedere-la-legge-219-2026-a-rischio-la-qualita-dei-percorsi-educativi",
-      "summary": "Il Movimento Unitario per l’Inclusione Scolastica e Sociale solleva sei criticità sul nuovo provvedimento: dal ruolo del GLO alla formazione dei docenti di sostegno, fino al tetto del 30% per gli alunni stranieri. Chiesto un confronto all’…"
-    },
-    {
-      "id": "news_41dfb73b507c",
-      "title": "Global Teacher Prize 2027, due docenti italiani finalisti. Valditara: “Importante riconoscimento alla qualità della nostra scuola”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/global-teacher-prize-2027-due-docenti-italiani-finalisti-valditara-importante-riconoscimento-alla-qualita-della-nostra-scuola",
-      "summary": "Sono stati selezionati tra i 50 docenti migliori di tutto il mondo, su una platea di oltre cento milioni. E all’inizio del prossimo anno contenderanno ai colleghi dei cinque continenti il Gems Education Global Teacher Prize 2027, il più im…"
-    },
-    {
-      "id": "news_e5b09937b14c",
-      "title": "Riforma Tecnici, Flc Cgil: «Liceizzazione di facciata, didattica nel caos e sicurezza a rischio»",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/riforma-tecnici-flc-cgil-liceizzazione-di-facciata-didattica-nel-caos-e-sicurezza-a-rischio",
-      "summary": "«Una controriforma a costo zero che trasforma gli Istituti Tecnici in “licei tecnologici” solo sulla carta, scaricando il caos organizzativo su scuole e docenti». Così la FLC CGIL boccia lo schema di decreto ministeriale sui nuovi quadri o…"
-    },
-    {
-      "id": "news_49d03defed26",
-      "title": "PNRR, in arrivo la proroga al 18 dicembre per la rendicontazione",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/pnrr-in-arrivo-la-proroga-al-18-dicembre-per-la-rendicontazione",
-      "summary": "I Sindacati sembrano aver strappato una proroga, seppur breve, dei termini per la rendicontazione dei progetti PNRR. Si sta svolgendo, in queste ore, il tavolo permanente relativo al PNRR, in cui le Organizzazioni Sindacali hanno avanzato…"
-    },
-    {
-      "id": "news_ad6a88051e2d",
-      "title": "Giornata contro la violenza sui docenti, Valditara ai media: “Matura con l’emulazione, attenti a non dare troppo risalto”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/giornata-contro-la-violenza-sui-docenti-valditara-ai-media-matura-con-lemulazione-attenti-a-non-dare-troppo-risalto",
-      "summary": "In occasione della Giornata nazionale di educazione e prevenzione contro la violenza nei confronti del personale scolastico, il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, è intervenuto ai microfoni del Tg1. Oltre a ribadire…"
-    },
-    {
-      "id": "news_964e2ffedf37",
-      "title": "“Italia Germania. Pittura e scultura tra Ottocento e Novecento. Da Canova a Kiefer”, il volume che prende spunto dalla mostra a Vicenza",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/italia-germania-pittura-e-scultura-tra-ottocento-e-novecento-da-canova-a-kiefer-il-volume-che-prende-spunto-dalla-mostra-a-vicenza",
-      "summary": "In mostra a Vicenza, alla Basilica Palladiana, “Italia Germania. Pittura e scultura tra Ottocento e Novecento. Da Canova a Kiefer”, dallo scorso 14 novembre al 2 maggio 2027. E per dare maggiore risalto all’evento, Marsilio-Arte pubblica u…"
-    },
-    {
-      "id": "news_b789d7314b76",
-      "title": "Pensione anticipata 64 anni scuola, emendamento in Manovra: requisiti, scadenze e come fare domanda",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/pensione-anticipata-64-anni-scuola",
-      "summary": "Tra i nodi ancora aperti della legge di Bilancio 2027, oltre ai tagli alla scuola c’è anche la possibilità di andare in pensione a 64 anni. Oggi, martedì 15 dicembre, come riporta il Corriere della Sera, sono attesi in commissione Bilancio…"
-    },
-    {
-      "id": "news_36cafea25e94",
-      "title": "Dagli stipendi dei docenti ai casi di attualità, le interviste sulla scuola ai personaggi più influenti della cultura – Rivedi “Logos” dell’autunno 2026",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/dagli-stipendi-dei-docenti-ai-casi-di-attualita-le-interviste-sulla-scuola-ai-personaggi-piu-influenti-della-cultura-rivedi-logos-dellautunno-2026",
-      "summary": "Dalla chiusura di Rai Scuola alle proteste che hanno infiammato le piazze italiane, dagli stipendi dei docenti troppo bassi per contrastare il caro vita alla necessità di aumentare la dotazione di psicologi nelle scuole italiane. E ancora,…"
-    },
-    {
-      "id": "news_aff1a9eb43e3",
-      "title": "Concorso docenti 2027, come compilare la domanda per infanzia e primaria – VIDEO TUTORIAL",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-come-compilare-la-domanda-per-infanzia-e-primaria-video-tutorial",
-      "summary": "Fino alle 23.59 del 30 dicembre è possibile presentare le domande di partecipazione ai concorsi per docenti 2027. I posti sono 7668 per infanzia e primaria e 6200 per la secondaria di primo e secondo grado di posto comune. Al video tutoria…"
-    },
-    {
-      "id": "news_4856a3f7dd95",
-      "title": "Concorso docenti, a chi spetta la riserva dei posti per il servizio civile",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-a-chi-spetta-la-riserva-dei-posti-per-il-servizio-civile",
-      "summary": "Il servizio civile prestato in alternativa alla leva militare obbligatoria non dà diritto alla riserva dei posti prevista per coloro che hanno svolto il Servizio civile nazionale o universale. Lo precisa il MIM nelle FAQ relative al concor…"
-    },
-    {
-      "id": "news_f9c6156cbb54",
-      "title": "Insulti razzisti e frasi a sfondo sessuale sul registro elettronico: “Accesso non autorizzato al profilo di una docente di tecnologia”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/insulti-razzisti-e-frasi-a-sfondo-sessuale-sul-registro-elettronico-accesso-non-autorizzato-al-profilo-di-una-docente-di-tecnologia",
-      "summary": "“Insulti razzisti e frasi a sfondo sessuale”. È quanto sarebbe stato inserito in un registro elettronico di una scuola secondaria di primo grado di Roma, a causa di un “accesso non autorizzato” sui profili consultabili dalle famiglie. A ri…"
-    },
-    {
-      "id": "news_4c197c68f544",
-      "title": "Concorso docenti, quando spetta il punteggio aggiuntivo per l’abilitazione: differenze tra percorsi da 60 e 30 CFU, abilitazioni conseguite all’estero e disposizioni specifiche pe…",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-quando-spetta-il-punteggio-aggiuntivo-per-labilitazione-differenze-tra-percorsi-da-60-e-30-cfu-abilitazioni-conseguite-allestero-e-disposizioni-specifiche-per-gli-itp",
-      "summary": "Numerosi chiarimenti forniti dal MIM nelle FAQ relative al concorso per la scuola secondaria riguardano la valutazione delle abilitazioni all’insegnamento e, in particolare, il riconoscimento del punteggio aggiuntivo previsto dalla tabella…"
-    },
-    {
-      "id": "news_b95c27999ebe",
-      "title": "Concorso docenti, iscrizione con riserva anche per chi frequenta i percorsi abilitanti da 30 CFU: l’abilitazione deve essere conseguita entro il 31 dicembre 2026",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-iscrizione-con-riserva-anche-per-chi-frequenta-i-percorsi-abilitanti-da-30-cfu-labilitazione-deve-essere-conseguita-entro-il-31-dicembre-2026",
-      "summary": "Possono partecipare con riserva al concorso per la scuola secondaria, indetto con D.D.G. n. 2865 del 10 dicembre 2026, anche i candidati che stanno frequentando i percorsi abilitanti abbreviati previsti dall’art. 2-ter del D.Lgs. 59/2017.…"
-    },
-    {
-      "id": "news_02bc9e594bc1",
-      "title": "Concorso docenti secondaria, i chiarimenti sui titoli di accesso per la classe di concorso A-08 e per le classi riferite alla Laurea in Scienze delle religioni",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-secondaria-i-chiarimenti-sui-titoli-di-accesso-per-la-classe-di-concorso-a-08-e-per-le-classi-riferite-alla-laurea-in-scienze-delle-religioni",
-      "summary": "Nelle FAQ relative al concorso per la scuola secondaria, indetto con D.D.G. n. 2865 del 10 dicembre 2026, il MIM fornisce alcuni chiarimenti riguardanti i titoli di studio necessari per accedere a specifiche classi di concorso. Classe di c…"
-    },
-    {
-      "id": "news_2366e087a759",
-      "title": "Accoltellamento a scuola a Urbania, ora i ragazzi chiedono sistemi di sicurezza all’ingresso: “Camminare nei corridoi è stato pauroso”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-15",
-      "url": "https://www.tecnicadellascuola.it/accoltellamento-a-scuola-a-urbania-ora-i-ragazzi-chiedono-sistemi-di-sicurezza-allingresso-camminare-nei-corridoi-e-stato-pauroso",
-      "summary": "A quattro giorni di distanza dall’accoltellamento di Urbania – dove un quindicenne ha ferito un compagno nigeriano di 14 anni e una docente che aveva provato a separarli – la tensione nella scuola dove si è verificato l’episodio resta alta…"
     },
     {
       "id": "news_7fb7b385e09e",
@@ -1010,15 +1091,6 @@
       "published_at": "2026-12-02",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.long-term-care-e-home-care-premium-le-graduatorie-di-dicembre-2026.html",
       "summary": ""
-    },
-    {
-      "id": "news_5c36502dcfde",
-      "title": "Occupati e disoccupati (dati provvisori)- Ottobre 2026",
-      "source_name": "ISTAT Lavoro",
-      "category": "Dati & Statistiche",
-      "published_at": "2026-12-02",
-      "url": "https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026/",
-      "summary": "A ottobre 2026 livello dell’occupazione in aumento (+0,1%). Il tasso di disoccupazione sale al 6,5% (+0,1 p.p.)."
     }
   ]
 }
