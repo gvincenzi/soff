@@ -777,6 +777,8 @@ function openItemDrawer(type, itemId) {
     exploreBtn.addEventListener('click', closeDrawer);
     wrap.appendChild(exploreBtn);
     drawerBody.appendChild(wrap);
+
+    setActiveDrawerBtn(null);
   }
 
   drawerBackdrop.hidden = false;
@@ -852,6 +854,12 @@ function buildSourcesDrawerContent() {
   return wrap;
 }
 
+function setActiveDrawerBtn(type) {
+  for (const btn of document.querySelectorAll('[data-drawer]')) {
+    btn.classList.toggle('is-active', btn.dataset.drawer === type);
+  }
+}
+
 function openDrawer(type) {
   drawerEl.classList.remove('is-offer');
   lastFocusedEl = document.activeElement;
@@ -883,6 +891,8 @@ function openDrawer(type) {
     drawerEl.classList.add('is-open');
     drawerCloseBtn.focus();
   });
+
+  setActiveDrawerBtn(type);
 }
 
 function closeDrawer() {
@@ -894,6 +904,8 @@ function closeDrawer() {
   drawerBackdrop.classList.remove('is-open');
   drawerEl.classList.remove('is-open');
   document.body.style.overflow = '';
+
+  setActiveDrawerBtn(null);
 
   setTimeout(() => {
     drawerBackdrop.hidden = true;

@@ -945,3 +945,25 @@ body.has-breaking-bar .scroll-top {
   grid-template-columns: 2fr 1fr 1fr;
 }
 
+@media (max-width: 720px) {
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+
+  body.has-breaking-bar {
+    padding-bottom: calc(114px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .breaking-bar {
+    bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .scroll-top {
+    right: 14px;
+    bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+  }
+
+  body.has-breaking-bar .scroll-top {
+    bottom: calc(124px + env(safe-area-inset-bottom, 0px));
+  }
+}
