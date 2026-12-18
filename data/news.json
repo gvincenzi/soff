@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:00:49Z",
-  "count": 114,
+  "generated_at": "2026-12-18T14:09:38Z",
+  "count": 112,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -40,22 +40,13 @@
       "summary": "I future Ttf avanzano a 70,3 euro al megawattora"
     },
     {
-      "id": "news_8dce37cf991f",
-      "title": "Pensionati: il cedolino di pensione di gennaio 2027",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
+      "id": "news_d48c6c551802",
+      "title": "10 mestieri richiesti che si imparano nei corsi IeFP, ancora scelti da pochissimi studenti: elettricisti, meccanici e muratori qualificati che le imprese faticano a trovare",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
       "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
-      "summary": ""
-    },
-    {
-      "id": "news_76a9a2d6cdb0",
-      "title": "Contact Center: variazioni di orario per le festività natalizie",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.contact-center-variazioni-di-orario-per-le-festivit-natalizie.html",
-      "summary": ""
+      "url": "https://www.orizzontescuola.it/10-mestieri-richiesti-che-si-imparano-nei-corsi-iefp-ancora-scelti-da-pochissimi-studenti-elettricisti-meccanici-e-muratori-qualificati-che-le-imprese-faticano-a-trovare/",
+      "summary": "Le aziende hanno bisogno di loro, ma i ragazzi che scelgono i corsi dove si imparano sono pochi. In vista delle iscrizioni alle superiori, che riguardano circa mezzo milione di famiglie, Skuola.net ha raccolto in una guida dieci tra i mest…"
     },
     {
       "id": "news_e83d6bd5617b",
@@ -137,15 +128,6 @@
       "published_at": "2026-12-18",
       "url": "https://www.orizzontescuola.it/vincenzo-schettini-e-i-social-internet-cosi-come-labbiamo-conosciuto-sta-lentamente-morendo/",
       "summary": "\"Internet, così come l'abbiamo conosciuto, sta lentamente morendo\". Vincenzo Schettini lo dice guardando in camera, in un video pubblicato sui social."
-    },
-    {
-      "id": "news_e3d93696e765",
-      "title": "Immissioni in ruolo nel 2027 da GPS: requisiti, punteggio e domanda per le assunzioni. Le nostre 10 FAQ",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.orizzontescuola.it/immissioni-in-ruolo-nel-2027-da-gps-requisiti-punteggio-e-domanda-per-le-assunzioni-le-nostre-10-faq/",
-      "summary": "Che posizione bisogna avere in prima fascia GPS per poter partecipare alle assunzioni del 2027/28? Ho XXXX punti e non ho mai insegnato: potrò essere assunto? Quando e come si presenta domanda."
     },
     {
       "id": "news_beb8788b5922",
@@ -400,12 +382,12 @@
       "summary": ""
     },
     {
-      "id": "news_a2e6ee05dc75",
-      "title": "CIV: Ignazio Ganga eletto Presidente",
+      "id": "news_1b503015cd53",
+      "title": "Biblioteca centrale e Archivio storico: chiusura al pubblico",
       "source_name": "INPS News",
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-17",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.civ-ignazio-ganga-eletto-presidente.html",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.biblioteca-centrale-e-archivio-storico-chiusura-al-pubblico.html",
       "summary": ""
     },
     {
@@ -418,12 +400,12 @@
       "summary": ""
     },
     {
-      "id": "news_1b503015cd53",
-      "title": "Biblioteca centrale e Archivio storico: chiusura al pubblico",
+      "id": "news_a2e6ee05dc75",
+      "title": "CIV: Ignazio Ganga eletto Presidente",
       "source_name": "INPS News",
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-17",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.biblioteca-centrale-e-archivio-storico-chiusura-al-pubblico.html",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.civ-ignazio-ganga-eletto-presidente.html",
       "summary": ""
     },
     {
@@ -616,21 +598,21 @@
       "summary": ""
     },
     {
-      "id": "news_d7287decb60b",
-      "title": "Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-16",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-l-osservatorio-con-i-dati-di-ottobre-2026.html",
-      "summary": ""
-    },
-    {
       "id": "news_37f20a41ab51",
       "title": "Visit PNRR-Lavoro: pubblicata la graduatoria degli idonei",
       "source_name": "INPS News",
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-16",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.visit-pnrr-lavoro-pubblicata-la-graduatoria-degli-idonei.html",
+      "summary": ""
+    },
+    {
+      "id": "news_d7287decb60b",
+      "title": "Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-16",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-l-osservatorio-con-i-dati-di-ottobre-2026.html",
       "summary": ""
     },
     {
