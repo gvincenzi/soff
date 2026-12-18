@@ -661,6 +661,7 @@ const SOURCE_DETAILS = {
   'ISTAT Lavoro': 'Dati statistici ufficiali su occupazione, retribuzioni e mercato del lavoro.',
   'Orizzonte Scuola': 'Notizie e bandi su concorsi docenti/ATA, abilitazioni e mondo scuola.',
   'Tecnica della Scuola': 'Aggiornamenti normativi e concorsuali su scuola, formazione e PNRR.',
+  'InfoBandi CSVnet': 'Bandi, finanziamenti e opportunità per il Terzo Settore, il volontariato e i giovani in Italia ed Europa.',
 };
 
 function buildItemDrawerContent(item, type) {

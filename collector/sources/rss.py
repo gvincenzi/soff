@@ -74,6 +74,13 @@ RSS_SOURCES = [
         "location": "Roma",
         "remote": False,
     },
+    {
+        "name": "InfoBandi CSVnet",
+        "url": "https://infobandi.csvnet.it/feed/",
+        "category": "Concorsi & Bandi",
+        "location": "Italia / Europa",
+        "remote": False,
+    },
 ]
 
 TRAINING_KEYWORDS = (
