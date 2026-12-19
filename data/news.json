@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:26:14Z",
+  "generated_at": "2026-12-19T21:32:21Z",
   "count": 110,
   "sources": [
     "ANSA Economia",
@@ -13,13 +13,31 @@
   ],
   "news": [
     {
+      "id": "news_e30d91e00c43",
+      "title": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-19",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
+      "summary": "Risorse per i precari della ricerca, 1 milione per le \"Culle della vita\""
+    },
+    {
+      "id": "news_6058f98d8bab",
+      "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-19",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html",
+      "summary": "Salta la rateizzazione in dieci anni, restano le scadenze originarie"
+    },
+    {
       "id": "news_45bfda401806",
       "title": "Tredicesime a rischio per i lavoratori in appalto dell'ex Ilva, sindacati in allarme",
       "source_name": "ANSA Economia",
       "category": "Mercato del Lavoro",
       "published_at": "2026-12-19",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_85996376-ad51-47b5-9015-f4eb76fc13f4.html",
-      "summary": "Fim, Fiom, Uilm e Usb chiedono il rispetto degli impegni assunti in Prefettura"
+      "summary": "Urso, 'i commissari sono già al lavoro per pagare'"
     },
     {
       "id": "news_beddab6654c5",
@@ -67,94 +85,202 @@
       "summary": ""
     },
     {
-      "id": "news_f84bfe0a53d3",
-      "title": "Recite di Natale nella scuola infanzia: aspettative degli adulti o bisogni dei bambini?",
+      "id": "news_9455c49a324e",
+      "title": "Anno scolastico 2027/28: Natale e Capodanno di sabato. Ponti in primavera, con il 25 aprile e il 2 giugno",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/recite-di-natale-nella-scuola-infanzia-aspettative-degli-adulti-o-bisogni-dei-bambini/",
-      "summary": "Ogni mese di dicembre, nei servizi educativi e nelle scuole dell'infanzia, si riaccende un dibattito ricorrente: organizzare o meno la tradizionale recita di Natale? Su questo tema interviene con una riflessione la dott.ssa Rachele Pallott…"
+      "url": "https://www.orizzontescuola.it/anno-scolastico-2027-28-natale-e-capodanno-di-sabato-ponti-in-primavera-con-il-25-aprile-e-il-2-giugno/",
+      "summary": "Non sarà un anno scolastico particolarmente generoso di ponti il 2027/2028. Diverse festività nazionali cadranno nel fine settimana, mentre altre coincideranno con i periodi di sospensione delle lezioni già tradizionalmente previsti per Na…"
     },
     {
-      "id": "news_cf41b146b9c0",
-      "title": "Quota 64 via libera della commissione Bilancio alla manovra. Domande di cessazione entro fine febbraio",
+      "id": "news_7396f468b1a3",
+      "title": "Graduatorie ATA: come si calcolano i punti di diplomi, lauree, certificazioni e servizi. Le differenze tra terza fascia e 24 mesi",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/quota-64-via-libera-della-commissione-bilancio-alla-manovra-attesa-per-le-domande-di-cessazione-dal-servizio-a-febbraio/",
-      "summary": "Via libera della commissione Bilancio della Camera alla legge di Bilancio 2027. Tra gli emendamenti approvati dalla commissione figura quello relativo a Quota 64, misura che introduce una possibilità di accesso anticipato al trattamento pe…"
+      "url": "https://www.orizzontescuola.it/graduatorie-ata-come-si-calcolano-i-punti-di-diplomi-lauree-certificazioni-e-servizi-le-differenze-tra-terza-fascia-e-24-mesi/",
+      "summary": "La valutazione dei titoli del personale ATA non segue un unico sistema valido per ogni graduatoria. Il D.M. 21 maggio 2024, n. 89, disciplina la terza fascia per il triennio 2024-2027 mediante distinte tabelle allegate. I concorsi provinci…"
     },
     {
-      "id": "news_c78822daa93d",
-      "title": "L’intelligenza artificiale può preparare una verifica in pochi secondi, ma non sa necessariamente cosa valutare. La responsabilità resta del docente",
+      "id": "news_36fb0cefc0b4",
+      "title": "Panini senza prosciutto alla festa di Natale, alcune madri insorgono: per loro è discriminazione verso i bambini cristiani",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/lintelligenza-artificiale-puo-preparare-una-verifica-in-pochi-secondi-ma-non-sa-necessariamente-cosa-valutare-la-responsabilita-resta-del-docente/",
-      "summary": "Una prova può essere lunga, complessa, persino spettacolare, e tuttavia non misurare ciò che dovrebbe. Una rubrica può apparire impeccabile e contenere criteri vaghi. Un testo prodotto in pochi secondi dall’intelligenza artificiale può sem…"
+      "url": "https://www.orizzontescuola.it/panini-senza-prosciutto-alla-festa-di-natale-alcune-madri-insorgono-per-loro-e-discriminazione-verso-i-bambini-cristiani/",
+      "summary": "Una scuola primaria pubblica di Lanzarote, alle Canarie, ha chiesto alle famiglie di mandare i figli alla festa di Natale di martedì 22 dicembre con del cibo da dividere con i compagni."
     },
     {
-      "id": "news_6d1c73526de2",
-      "title": "Vacanze di Natale, i consigli della psicoanalista per trasformarle in un vero momento di riposo per tutta la famiglia",
+      "id": "news_e02ff9b90dcb",
+      "title": "La scuola per diventare pastori: candidature da tutta Italia, prevalgono le donne. A insegnare anche gli allevatori e un docente di lettere",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/vacanze-di-natale-i-consigli-della-psicoanalista-per-trasformarle-in-un-vero-momento-di-riposo-per-tutta-la-famiglia/",
-      "summary": "Qualche ora al giorno senza impegni, bambini liberi di annoiarsi, il telefono lontano dalla tavola. Sono alcuni dei consigli che la psicoanalista Adelia Lucattini, membro ordinario della Società Psicoanalitica Italiana, ha dato in vista de…"
+      "url": "https://www.orizzontescuola.it/la-scuola-per-diventare-pastori-candidature-da-tutta-italia-prevalgono-le-donne-a-insegnare-anche-gli-allevatori-e-un-docente-di-lettere/",
+      "summary": "L’iniziativa, finanziata nell’ambito del PR FSE+ Toscana 2021–2027, Priorità 3 \"Inclusione sociale\", nasce nell’Anno internazionale dei pascoli e dei pastori con l’obiettivo di recuperare gli antichi saperi del territorio, valorizzare le t…"
     },
     {
-      "id": "news_87bcc462980f",
-      "title": "“OrizzonteScuola7”, la newsletter settimanale di OrizzonteScuola. Iscriviti gratuitamente",
+      "id": "news_18d3b9f04201",
+      "title": "Mancano 16mila lavoratori del settore alimentare. “La scuola riscopra il valore dei mestieri artigiani”, l’appello di Confartigianato",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/orizzontescuola7-la-newsletter-settimanale-di-orizzontescuola-iscriviti-gratuitamente/",
-      "summary": "Nasce, per gli affezionati lettori della nostra testata, un nuovo servizio. Ogni Venerdì nella tua email potrai ricevere gratuitamente una newsletter con le notizie più importati della settimana. Stanco di ricevere troppe news? Selezioniam…"
+      "url": "https://www.orizzontescuola.it/mancano-16mila-lavoratori-del-settore-alimentare-la-scuola-riscopra-il-valore-dei-mestieri-artigiani-lappello-di-confartigianato/",
+      "summary": "Rafforzare il legame tra scuola, formazione professionale e imprese per garantire il futuro delle produzioni alimentari italiane. È l’appello lanciato da Confartigianato, che denuncia la crescente difficoltà delle aziende nel reperire pers…"
     },
     {
-      "id": "news_ad6d64a4dd46",
-      "title": "Bocciatura alla scuola media, il TAR la conferma: legittimo il voto contrario della docente che aveva dato la sufficienza all’alunna",
+      "id": "news_73619a99814a",
+      "title": "Il servizio da precario deve essere valutato ai fini della mobilità",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/bocciatura-alla-scuola-media-il-tar-la-conferma-legittimo-il-voto-contrario-della-docente-che-aveva-dato-la-sufficienza-allalunna/",
-      "summary": "Una studentessa di seconda media, sette materie sotto la sufficienza e un consiglio di classe che, a maggioranza, decide di non ammetterla all'anno successivo. Contro quella decisione la madre si è rivolta al tribunale amministrativo, sost…"
+      "url": "https://www.orizzontescuola.it/il-servizio-da-precario-deve-essere-valutato-ai-fini-della-mobilita/",
+      "summary": "Il Tribunale di Ravenna ha accolto il ricorso di un docente riconoscendo che il servizio svolto come docente di sostegno a tempo determinato conta per maturare il vincolo quinquennale necessario al trasferimento su posto comune."
     },
     {
-      "id": "news_453b32169096",
-      "title": "Intelligenza artificiale a scuola, tutelare la libertà di insegnamento e impedire la raccolta di informazioni sulla vita privata dei docenti. Il Ministero richiama lo Statuto dei…",
+      "id": "news_b28f8ab47f6f",
+      "title": "Aggressioni in minicar a Roma, il 16enne lascia la comunità e finisce in carcere minorile per atteggiamenti violenti",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-tutelare-la-liberta-di-insegnamento-e-impedire-la-raccolta-di-informazioni-sulla-vita-privata-dei-docenti-il-ministero-richiama-lo-statuto-dei-lavoratori/",
-      "summary": "Il Ministero dell'Istruzione e del Merito affronta espressamente la questione nell'Allegato tecnico al Decreto ministeriale n. 215 del 6 novembre 2026, dedicato alle misure tecniche e organizzative per un utilizzo consapevole dell'intellig…"
+      "url": "https://www.orizzontescuola.it/aggressioni-in-minicar-a-roma-il-16enne-lascia-la-comunita-e-finisce-in-carcere-minorile-per-atteggiamenti-violenti/",
+      "summary": "Dalla comunità al carcere minorile di Casal del Marmo. È stato trasferito il ragazzo di 16 anni accusato, insieme a un 17enne, delle aggressioni in minicar avvenute a Roma nella notte tra il 4 e il 5 ottobre."
     },
     {
-      "id": "news_4f1897ec94c4",
-      "title": "Crollo di un pannello in una scuola a Empoli, il pm dispone il sequestro dell’edificio: niente lezioni dal 21 al 23 dicembre",
+      "id": "news_f6f6f07fb3e1",
+      "title": "Viaggio d’istruzione, 3 studenti si sentono male in crociera e finiscono in ospedale: ipotesi intossicazione alimentare",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/crollo-di-un-pannello-in-una-scuola-a-empoli-il-pm-dispone-il-sequestro-delledificio-niente-lezioni-dal-21-al-23-dicembre/",
-      "summary": "Resterà chiusa fino alle vacanze invernali la scuola primaria di Empoli dove venerdì mattina, come abbiamo raccontato, si sono staccati alcuni pannelli del controsoffitto, ferendo in modo lieve due insegnanti e un alunno."
+      "url": "https://www.orizzontescuola.it/viaggio-distruzione-3-studenti-si-sentono-male-in-crociera-e-finiscono-in-ospedale-ipotesi-intossicazione-alimentare/",
+      "summary": "Tre studenti delle classi quinte di un liceo della provincia di Lecce hanno dovuto interrompere in anticipo il viaggio d'istruzione, finito per loro in un ospedale spagnolo."
     },
     {
-      "id": "news_e408e3ab6b06",
-      "title": "Istruzione, la Svezia spende il 7,2% del PIL, l’Italia il 4%: terzultima in Europa come nel 2023. Peggio solo Grecia e Irlanda",
+      "id": "news_2fe6dfbe13c1",
+      "title": "Università telematiche, Porta (Pd) presenta un’interrogazione e chiede esami in ambasciate e consolati per gli studenti italiani residenti all’estero",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/istruzione-la-svezia-spende-il-72-del-pil-litalia-il-4-terzultima-in-europa-come-nel-2023-peggio-solo-grecia-e-irlanda/",
-      "summary": "Nel 2024 l'Italia ha speso per l'istruzione 89,2 miliardi di euro: in cifra assoluta è il terzo Paese dell'Unione europea, dopo Germania e Francia. La classifica cambia, però, se si guarda a quanta parte della propria ricchezza, cioè del P…"
+      "url": "https://www.orizzontescuola.it/universita-telematiche-porta-pd-presenta-uninterrogazione-e-chiede-esami-in-ambasciate-e-consolati-per-gli-studenti-italiani-residenti-allestero/",
+      "summary": "Il deputato del Pd Fabio Porta ha presentato un'interrogazione al ministro dell'Università e della Ricerca sugli esami in presenza imposti agli studenti iscritti all'AIRE, l'anagrafe degli italiani residenti all'estero, che frequentano un'…"
     },
     {
-      "id": "news_faa8335ef1a6",
-      "title": "Concorso docenti primaria 2027, il punteggio del servizio è aumentato a 3 punti ma vale solo quello specifico. 5 anni di interpelli “buttati al vento”?",
+      "id": "news_643c2d170415",
+      "title": "“Quello che insegniamo oggi servirà ancora tra dieci anni?”: come dovrebbero cambiare scuola e università per preparare i giovani al futuro",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-19",
-      "url": "https://www.orizzontescuola.it/concorso-docenti-primaria-2027-il-punteggio-del-servizio-e-aumentato-a-3-punti-ma-vale-solo-quello-specifico-5-anni-di-interpelli-buttati-al-vento/",
-      "summary": "Nel Question Time del 12 dicembre 2026 su Orizzonte Scuola, condotto da Andrea Carlino con la partecipazione di Chiara Cozzetto, rappresentante della segreteria nazionale di ANIEF, sono stati approfonditi i temi relativi al nuovo concorso…"
+      "url": "https://www.orizzontescuola.it/quello-che-insegniamo-oggi-servira-ancora-tra-dieci-anni-come-dovrebbero-cambiare-scuola-e-universita-per-preparare-i-giovani-al-futuro/",
+      "summary": "L'accelerazione impressa dalle nuove tecnologie, dall'intelligenza artificiale fino al calcolo quantistico, impone un ripensamento radicale dei modelli formativi tradizionali. È questa la riflessione al centro di un intervento condiviso su…"
+    },
+    {
+      "id": "news_282b402cf210",
+      "title": "A scuola la docente di sostegno ha schiaffeggiato mio figlio autistico di 9 anni, adesso non vuole più tornare in classe: la madre va dai carabinieri",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/a-scuola-la-docente-di-sostegno-ha-schiaffeggiato-mio-figlio-autistico-di-9-anni-adesso-non-vuole-piu-tornare-in-classe-la-madre-va-dai-carabinieri",
+      "summary": "Schiaffeggiato sul sedere, sul palmo di una mano e sul viso: sono gravissime le accuse di una madre nei confronti di una maestra di sostegno, supplente, che alcuni giorni fa avrebbe colpito il figlio di nove anni, frequentante la classe te…"
+    },
+    {
+      "id": "news_71bd63e7010e",
+      "title": "Docenti neo immessi in ruolo 2026/2027: anno di formazione e prova, le indicazioni operative previste dalla nota ministeriale",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/docenti-neo-immessi-in-ruolo-2026-2027-anno-di-formazione-e-prova-le-indicazioni-operative-previste-dalla-nota-ministeriale",
+      "summary": "Con la nota n° 219837 del 15 dicembre 2026 sono state emanate delle direttive volte a regolamentare il percorso di formazione e prova dei neoassunti nell’anno scolastico 2026/2027. Fermo restando che il documento conferma l’impianto regola…"
+    },
+    {
+      "id": "news_247ad8419041",
+      "title": "Immissioni in ruolo docenti inseriti in prima fascia GPS e relativi elenchi aggiuntivi dall’anno scolastico 2027/2028: procedura prevista",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/immissioni-in-ruolo-docenti-inseriti-in-prima-fascia-gps-e-relativi-elenchi-aggiuntivi-dallanno-scolastico-2027-2028-procedura-prevista",
+      "summary": "A partire dall’anno scolastico 2027/2028, le assunzioni dalla prima fascia GPS e dai relativi elenchi aggiuntivi diventeranno un canale ordinario di reclutamento, non più limitato ai posti di sostegno, ma esteso anche a quelli comuni di og…"
+    },
+    {
+      "id": "news_ddc497f385b7",
+      "title": "Crollo di pannelli in una scuola di Empoli, l’autorità giudiziaria dispone il sequestro dell’istituto: vacanze di Natale anticipate",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/crollo-di-pannelli-in-una-scuola-di-empoli-lautorita-giudiziaria-dispone-il-sequestro-dellistituto-vacanze-di-natale-anticipate",
+      "summary": "È stata sequestrata la scuola elementare Colombo di Ponzano, vicino Empoli, dopo il crollo di due pannelli del controsoffitto avvenuto nella mattina del 18 dicembre, che ha portato al ferimento di due insegnanti e di un alunno. Lo ha reso…"
+    },
+    {
+      "id": "news_707f7faeae89",
+      "title": "Alunni indisciplinati, maestra esasperata gli tappa la bocca col nastro adesivo: licenziata, dovrà risarcire le famiglie, rischia di perdere l’abilitazione",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/alunni-indisciplinati-maestra-esasperata-gli-tappa-la-bocca-col-nastro-adesivo-licenziata-dovra-risarcire-le-famiglie-rischia-di-perdere-labilitazione",
+      "summary": "Il burnout tra i docenti è una condizione psicologica difficile, un disagio interiore, che a volte, se non affrontata, può produrre effetti pericolosi. A scatenare le forme di sofferenza spesso sono gli alunni. Al punto che l’insegnante ar…"
+    },
+    {
+      "id": "news_c367f930b724",
+      "title": "Libertà d’insegnamento: chi decide che cosa e con quali libri si insegna?",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/liberta-dinsegnamento-chi-decide-che-cosa-e-con-quali-libri-si-insegna",
+      "summary": "Chi decide con quali libri si insegna? A porre al centro dell’attenzione la questione è stato il manuale di storia Trame del tempo 3 (Laterza), pensato per le classi quinte delle superiori, contenente pagine di storia dedicate al governo M…"
+    },
+    {
+      "id": "news_8b693c6b3a26",
+      "title": "Docente di Battipaglia cade dalle scale della scuola e muore dopo due giorni in ospedale: la Procura apre un’inchiesta",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/docente-di-battipaglia-cade-dalle-scale-della-scuola-e-muore-dopo-due-giorni-in-ospedale-la-procura-apre-uninchiesta",
+      "summary": "Non ce l’ha fatta l’insegnante di 62 anni che aveva battuto la testa durante una caduta nelle scale della scuola a Battipaglia, in provincia di Salerno. Dopo due giorni di agonia, è morta all’ospedale Ruggi d’Aragona di Salerno. L’episodio…"
+    },
+    {
+      "id": "news_65ee3f770549",
+      "title": "Milleproroghe, Fracassi (Flc Cgil): con rinvio su profili ATA, il Governo tradisce il contratto",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/milleproroghe-fracassi-flc-cgil-con-rinvio-su-profili-ata-il-governo-tradisce-il-contratto",
+      "summary": "“Il nuovo rinvio contenuto nella bozza del Decreto Milleproroghe rappresenta un atto inaccettabile che certifica l’incapacità del Governo e del Ministro Valditara di dare seguito a un accordo sottoscritto. L’esecutivo intende, infatti, far…"
+    },
+    {
+      "id": "news_891ddea8d358",
+      "title": "Arabo a scuola, Gilda Abruzzo: “Critiche di Sasso lesive della dignità della scuola. Caso usato come cassa di risonanza elettorale”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/arabo-a-scuola-gilda-abruzzo-critiche-di-sasso-lesive-della-dignita-della-scuola-caso-usato-come-cassa-di-risonanza-elettorale",
+      "summary": "Nuova polemica negli ultimi giorni che ha riguardato la scuola, con l’inserimento della politica. L’iniziativa, denominata ‘Habibi, si parte! Arabo A1 tra di noi’ in una scuola di Avezzano aveva scatenato la reazione del vannacciano Rossan…"
+    },
+    {
+      "id": "news_6d5b142d0fd7",
+      "title": "Concorso infanzia e primaria, come modificare la domanda e chiedere il rimborso del versamento",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/concorso-infanzia-e-primaria-come-modificare-la-domanda-e-chiedere-il-rimborso-del-versamento",
+      "summary": "I candidati che hanno già inoltrato la domanda di partecipazione al concorso per la scuola dell’infanzia e primaria ed effettuato il relativo versamento possono modificare il numero delle tipologie di posto richieste, purché non sia scadut…"
+    },
+    {
+      "id": "news_a5729aafed13",
+      "title": "Permesso retribuito non concesso al prof. Il motivo dell’assenza tornare a casa per le vacanze con il treno",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/permesso-retribuito-non-concesso-al-prof-il-motivo-dellassenza-tornare-a-casa-per-le-vacanze-con-il-treno",
+      "summary": "Di questi tempi, per molti docenti del sud che insegnano al nord, trovare il posto disponibile sul treno per il rientro a casa per le vacanze natalizie non è cosa semplice. Eppure al prof X è capitata l’occasione di trovre un posto disponi…"
+    },
+    {
+      "id": "news_aca0a06c3673",
+      "title": "Valditara farà la fine di Renzi e Azzolina: alle elezioni politiche verrà punito assieme al centrodestra. La profezia del vannacciano Sasso",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-19",
+      "url": "https://www.tecnicadellascuola.it/valditara-fara-la-fine-di-renzi-e-azzolina-alle-elezioni-politiche-verra-punito-assieme-al-centrodestra-la-profezia-del-vannacciano-sasso",
+      "summary": "“Siamo pronti alla mobilitazione generale del mondo scuola: la scuola in passato ha punito elettoralmente Renzi, poi venne il turno di Azzolina. Il centrodestra e Valditara inizino a preoccuparsi”. A sostenerlo, sabato 19 dicembre, è Rossa…"
     },
     {
       "id": "news_e60af6894c4a",
@@ -301,15 +427,6 @@
       "summary": "Che cosa significa, oggi, essere un docente competente? La professionalità insegnante ha subito una trasformazione profonda, che non riguarda solo l’adozione di strumenti digitali, ma investe la stessa concezione del ruolo educativo. Proge…"
     },
     {
-      "id": "news_41ff993fc749",
-      "title": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-18",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
-      "summary": "Dubbi sul ritorno alla cassa positiva nel 2027. Sindacati, 'intervenga Meloni'"
-    },
-    {
       "id": "news_12b53375639a",
       "title": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
       "source_name": "Il Sole 24 Ore",
@@ -427,114 +544,6 @@
       "summary": "In risposta alle dichiarazioni del Ministro dell’istruzione e del merito Valditara sulla presenza di topi al liceo Plinio Seniore di Roma, la Rete degli Studenti Medi del Lazio respinge al mittente l’accusa di propaganda e richiama il Gove…"
     },
     {
-      "id": "news_0eee6ff10090",
-      "title": "TikTok multata per 1,91 miliardi dalla Commissione europea: ha favorito l’uso eccessivo e compulsivo, specie dei minori",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/tiktok-multata-per-191-miliardi-dalla-commissione-europea-ha-favorito-luso-eccessivo-e-compulsivo-specie-dei-minori",
-      "summary": "Una sanzione salatissima da 1,91 miliardi di euro. È quanto ha inflitto la Commissione europea a TikTok. Il motivo? Aver favorito un uso compulsivo ed eccessivo dell’app per via di alcune funzionalità come lo scorrimento infinito, la ripro…"
-    },
-    {
-      "id": "news_c1098e8316a0",
-      "title": "Riforma disabilità dal 1° gennaio 2027, i docenti faranno parte dell’Uvm. Anief a Valditara: le ore in più vanno riconosciute",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/riforma-disabilita-dal-1-gennaio-2027-i-docenti-faranno-parte-delluvm-anief-a-valditara-le-ore-in-piu-vanno-riconosciute",
-      "summary": "Non solo nuovo Pei: si parla da mesi della cosiddetta “riforma della disabilità” che dovrebbe partire dal 1° gennaio 2027. Il sindacato Anief, a meno di un mese dall’entrata in vigore, ha sollevato alcune problematiche. Tra le novità, si r…"
-    },
-    {
-      "id": "news_5c1bef0e211c",
-      "title": "Educazione stradale, quando c’è lascia il segno: giovani sempre più consapevoli",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/educazione-stradale-quando-ce-lascia-il-segno-giovani-sempre-piu-consapevoli",
-      "summary": "Smartphone, velocità e stanchezza eccessiva alla guida: aumentano lentamente ma costantemente i giovani che dicono no a questi comportamenti a rischio. Infatti, oltre 1 conducente su 2 afferma di evitare di utilizzare il telefono senza aus…"
-    },
-    {
-      "id": "news_a4a6ec143efd",
-      "title": "Centri di ascolto nelle scuole siciliane, pronto decreto: il progetto",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/centri-di-ascolto-nelle-scuole-siciliane-pronto-decreto-il-progetto",
-      "summary": "L’Assessorato regionale dell’Istruzione e della Formazione professionale della Regione Siciliana ha promosso un piano straordinario di interventi per la prevenzione delle dipendenze giovanili e il contrasto alla dispersione scolastica. A c…"
-    },
-    {
-      "id": "news_34e6f412f061",
-      "title": "Docente si sente male in classe e muore: era ucraino, la scuola si mobilita per rintracciare la famiglia",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/docente-si-sente-male-in-classe-e-muore-era-ucraino-la-scuola-si-mobilita-per-rintracciare-la-famiglia",
-      "summary": "Una vera e propria tragedia ha colpito una scuola di Torino: un docente di 35 anni lo scorso mercoledì 16 dicembre è morto in classe. Per il professore e pittore, originario dell’Ucraina in Italia dall’epoca di Chernobyl, è stato fatale un…"
-    },
-    {
-      "id": "news_6e54113153a8",
-      "title": "L’anno che verrà: cosa desiderano i docenti per il 2027? – SONDAGGIO",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/lanno-che-verra-cosa-desiderano-i-docenti-per-il-2027-sondaggio",
-      "summary": "A fine anno è sempre tempo di bilanci, ma anche di desideri. Anche nella scuola, dove sono innumerevoli le necessità da colmare. E se per una volta i docenti potessero scrivere la propria letterina di Natale, senza limitarsi a chiedere una…"
-    },
-    {
-      "id": "news_ec78f7538c8e",
-      "title": "Recita di Natale, rissa tra quattro mamme: una viene trasportata in ospedale a causa di ferite ed escoriazioni",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/recita-di-natale-rissa-tra-quattro-mamme-una-viene-trasportata-in-ospedale-a-causa-di-ferite-ed-escoriazioni",
-      "summary": "Mentre il video di una recita scolastica di Natale in Arkansas, negli Stati Uniti, ha fatto il giro del mondo, con le immagini di un bambino, ripreso in lacrime mentre si è esibito insieme ai compagni mentre una compagnetta dietro di lui l…"
-    },
-    {
-      "id": "news_5d8b08232a45",
-      "title": "Open Day a scuola, Raimo: “Docenti volontari e alunni testimonial, vanno aboliti. Sono pubblicità che tolgono tempo e soldi alla didattica”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/open-day-a-scuola-raimo-docenti-volontari-e-alunni-testimonial-vanno-aboliti-sono-pubblicita-che-tolgono-tempo-e-soldi-alla-didattica",
-      "summary": "Siamo a dicembre, l’ultimo mese prima che si aprano le iscrizioni al nuovo anno scolastico, tradizionalmente a gennaio. Le scuole sono in fermento e ognuna sta organizzando giornate di open day per “attirare” nuovi iscritti o comunque per…"
-    },
-    {
-      "id": "news_d8f2568a8cce",
-      "title": "Gite scolastiche, a volte non serve andare lontano: il Parco dei Miti di Zafferana Etnea e l’esperienza sulla storia della Sicilia",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/gite-scolastiche-a-volte-non-serve-andare-lontano-il-parco-dei-miti-di-zafferana-etnea-e-lesperienza-sulla-storia-della-sicilia",
-      "summary": "Le gite scolastiche non si organizzano dall’oggi al domani, soprattutto quando si vuole offrire agli studenti un’esperienza che abbia davvero un valore didattico. Aspettare l’ultimo momento significa spesso dover rinunciare alle mete più i…"
-    },
-    {
-      "id": "news_9a499fda85a3",
-      "title": "Bambino bullizzato durante la recita, Bruzzone: mancata risposta di docenti e genitori, il loro compito è interrompere la violenza",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/bambino-bullizzato-durante-la-recita",
-      "summary": "Un concerto scolastico di Natale in Arkansas, negli Stati Uniti, si è trasformato in un caso che ha fatto il giro del mondo. Protagonista involontario è un bambino, ripreso in lacrime mentre si esibiva insieme ai compagni per la recita nat…"
-    },
-    {
-      "id": "news_5ff569568ba1",
-      "title": "Docente posta foto di Antonelli a testa in giù, è assente per malattia. La sua ds: “La scuola è estranea, sono opinioni individuali”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/docente-posta-foto-di-antonelli-a-testa-in-giu-e-assente-per-malattia-la-sua-ds-la-scuola-e-estranea-sono-opinioni-individuali",
-      "summary": "La polemica, con ancora al centro un insegnante, è servita: si è alzato un vero e proprio polverone attorno ad un insegnante per ciò che ha pubblicato sui social, ovvero una foto del campione del mondo di Formula1 2026 Kimi Antonelli a tes…"
-    },
-    {
-      "id": "news_beb8788b5922",
-      "title": "Feriti due insegnanti e un alunno in una scuola primaria a causa del crollo di alcuni pannelli dal soffitto",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-18",
-      "url": "https://www.tecnicadellascuola.it/feriti-due-insegnanti-e-un-alunno-in-una-scuola-primaria-a-causa-del-crollo-di-alcuni-pannelli-dal-soffitto",
-      "summary": "Momenti di paura, questa mattina in una scuola primaria di Empoli, nella zona di Ponzano, dove alcuni pannelli sono caduti dal soffitto durante le lezioni. Nel crollo sono rimasti feriti in modo lieve due insegnanti e un alunno, mentre sul…"
-    },
-    {
       "id": "news_dd2322c8d4ed",
       "title": "Mps, mille euro in più nel bonus dei 16.500 bancari: arriverà a 2.500 euro",
       "source_name": "Il Sole 24 Ore",
@@ -542,15 +551,6 @@
       "published_at": "2026-12-17",
       "url": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC",
       "summary": "Accordo con i sindacati sul premio di risultato che quest’anno è stato aumentato e sarà uguale per tutti, a parità di orario"
-    },
-    {
-      "id": "news_0e9f8ef846d5",
-      "title": "Partecipazione lavoratori nell’impresa, in Sicilia bollino alle aziende che la prevedono",
-      "source_name": "Il Sole 24 Ore",
-      "category": "Economia & Lavoro",
-      "published_at": "2026-12-17",
-      "url": "https://www.ilsole24ore.com/art/partecipazione-lavoratori-scelte-d-impresa-sicilia-bollino-aziende-che-prevedono-AJLcO6oC",
-      "summary": "Un’attestazione volontaria per le imprese che promuovono la partecipazione dei lavoratori, una commissione tecnica regionale con sindacati e organizzazioni datoriali e un albo pubblico delle aziende che ottengono il riconoscimento...."
     },
     {
       "id": "news_27ba86b053a2",
