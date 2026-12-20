@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:36:46Z",
-  "count": 645,
+  "generated_at": "2026-12-20T21:49:17Z",
+  "count": 642,
   "sources": [
     "CercoLavoro",
     "Emeis Italia",
@@ -85,6 +85,48 @@
       "source_name": "inPA",
       "source_type": "API",
       "summary": "Città metropolitana di Milano indice una selezione interna riservata ai/alle dipendenti di ruolo dell’Ente , mediante progressione verticale per il passaggio da Operatore/Operatrice Esperto/a tecnico/a a Istruttore/Istruttrice tecnico - Ar…"
+    },
+    {
+      "id": "inpa_d81956f2692e4d639af9e1740614f954",
+      "title": "ASVI SARDEGNA: Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Funzionario Tecnico Veterinario, catego…",
+      "organization": "Agenzia per lo sviluppo e la valorizzazione ippica - ASVI Sardegna",
+      "location": "Sardegna",
+      "remote": false,
+      "category": "Pubblica Amministrazione",
+      "published_at": "2026-12-20",
+      "expires_at": "2026-12-31",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d81956f2692e4d639af9e1740614f954",
+      "source_name": "inPA",
+      "source_type": "API",
+      "summary": "L’Agenzia Regionale ASVI Sardegna indice un concorso pubblico, per titoli ed esami, finalizzato all’assunzione a tempo pieno e determinato, per la durata di 12 mesi, eventualmente prorogabili, di n. 1 unità di personale con profilo profess…"
+    },
+    {
+      "id": "inpa_6cedf028f1ea4e81aa1d78be8355886f",
+      "title": "ASVI SARDEGNA: Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Istruttore Tecnico Equestre - Addestrat…",
+      "organization": "Agenzia per lo sviluppo e la valorizzazione ippica - ASVI Sardegna",
+      "location": "Sardegna",
+      "remote": false,
+      "category": "Pubblica Amministrazione",
+      "published_at": "2026-12-20",
+      "expires_at": "2026-12-31",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6cedf028f1ea4e81aa1d78be8355886f",
+      "source_name": "inPA",
+      "source_type": "API",
+      "summary": "L’Agenzia Regionale ASVI Sardegna indice un concorso pubblico, per titoli ed esami, finalizzato all’assunzione a tempo pieno e determinato, per la durata di 12 mesi, eventualmente prorogabili, di n. 1 unità di personale con profilo profess…"
+    },
+    {
+      "id": "inpa_afa67c3bdb2d487f8fa442ceeb1acb6c",
+      "title": "Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Artiere Ippico, categoria B. Progetto SarciGen L.R. 7/…",
+      "organization": "Agenzia per lo sviluppo e la valorizzazione ippica - ASVI Sardegna",
+      "location": "Sardegna",
+      "remote": false,
+      "category": "Pubblica Amministrazione",
+      "published_at": "2026-12-20",
+      "expires_at": "2026-12-31",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=afa67c3bdb2d487f8fa442ceeb1acb6c",
+      "source_name": "inPA",
+      "source_type": "API",
+      "summary": "L’Agenzia ASVI Sardegna indice un concorso pubblico, per titoli ed esami, finalizzato all’assunzione a tempo pieno e determinato, per la durata di 12 mesi, eventualmente prorogabili, di n. 1 unità di personale con profilo professionale di…"
     },
     {
       "id": "rss_a32cebae121a",
@@ -1627,6 +1669,34 @@
       "summary": "Il tuo ruolo Come Regulatory Affair Specialist presso Capgemini Engineering sarai responsabile del supporto alla compliance regolatoria del sito e della gestione degli aggiornamenti normativi, del supporto tecnico regolatorio nelle attivit…"
     },
     {
+      "id": "rss_0bbda23b76ee",
+      "title": "garden3d: Motion Designer",
+      "organization": "We Work Remotely",
+      "location": "Remoto (EU / Worldwide)",
+      "remote": true,
+      "category": "Lavoro Remoto / Tech",
+      "published_at": "2026-12-20",
+      "expires_at": "",
+      "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source_name": "We Work Remotely",
+      "source_type": "RSS",
+      "summary": "Headquarters: New York City URL: https://garden3d.net/ We are hiring a contract Motion Designer for the garden3d creative collective, to animate everything we ship, from product UIs to case study films. Original job posting link About gard…"
+    },
+    {
+      "id": "jobicy_170195",
+      "title": "Senior Engineering Manager",
+      "organization": "FirstPrinciples",
+      "location": "Anywhere",
+      "remote": true,
+      "category": "Lavoro Remoto / Tech",
+      "published_at": "2026-12-20",
+      "expires_at": "",
+      "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+      "source_name": "Jobicy",
+      "source_type": "API",
+      "summary": "About FirstPrinciples At FirstPrinciples, we're building Theo, the AI platform for R&D teams. By bringing together an organization's data, the world's research, and their choice of AI models and tools, we're creating a unified platform des…"
+    },
+    {
       "id": "jobicy_170170",
       "title": "Senior Data Scientist / ML Engineer",
       "organization": "Cloudbeds",
@@ -1667,62 +1737,6 @@
       "source_name": "Jobicy",
       "source_type": "API",
       "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of busine…"
-    },
-    {
-      "id": "jobicy_170135",
-      "title": "Principal Software Architect",
-      "organization": "Testlio",
-      "location": "EMEA, USA",
-      "remote": true,
-      "category": "Lavoro Remoto / Tech",
-      "published_at": "2026-12-20",
-      "expires_at": "",
-      "url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
-      "source_name": "Jobicy",
-      "source_type": "API",
-      "summary": "Location: This is a 100% remote role open to candidates based in the eastern half of the United States, the UK, or the EMEA region. About the job Testlio's fully managed crowdsourced testing platform, powered by our proprietary intelligenc…"
-    },
-    {
-      "id": "jobicy_170134",
-      "title": "Manager of Mid-Market Customer Success - EMEA",
-      "organization": "Ashby",
-      "location": "Europe",
-      "remote": true,
-      "category": "Lavoro Remoto / Tech",
-      "published_at": "2026-12-20",
-      "expires_at": "",
-      "url": "https://jobicy.com/jobs/170134-manager-of-mid-market-customer-success-emea",
-      "source_name": "Jobicy",
-      "source_type": "API",
-      "summary": "Hi, I’m Denise — Head of Mid-Market Customer Success at Ashby. One of our core principles is “Care Deeply About Our Customers,” and we hire people who are energized by helping customers succeed and delivering high-quality experiences. That…"
-    },
-    {
-      "id": "jobicy_170131",
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "organization": "Elevenlabs",
-      "location": "Europe, USA",
-      "remote": true,
-      "category": "Lavoro Remoto / Tech",
-      "published_at": "2026-12-20",
-      "expires_at": "",
-      "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
-      "source_name": "Jobicy",
-      "source_type": "API",
-      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of busine…"
-    },
-    {
-      "id": "jobicy_170126",
-      "title": "Performance Marketing Specialist (12-month Contract)",
-      "organization": "ShopFully",
-      "location": "Italy",
-      "remote": true,
-      "category": "Lavoro Remoto / Tech",
-      "published_at": "2026-12-20",
-      "expires_at": "",
-      "url": "https://jobicy.com/jobs/170126-performance-marketing-specialist-12-month-contract",
-      "source_name": "Jobicy",
-      "source_type": "API",
-      "summary": "We are the platform turning browsing into shopping. We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping…"
     },
     {
       "id": "inpa_259c436e17354a6dbb95d12fad465bfd",
@@ -2258,7 +2272,7 @@
     },
     {
       "id": "inpa_2b2d2155941e4eb28bf34f5dc89fc12a",
-      "title": "CONCORSO PER N. 1 ISTRUTTORE AREA DEGLI ISTRUTTORI DA ASSEGNARE ALL'UFFICIO DEMOGRAFICO",
+      "title": "COMUNE DI LONATE CEPPINO CONCORSO PER N. 1 ISTRUTTORE AREA DEGLI ISTRUTTORI DA ASSEGNARE ALL'UFFICIO DEMOGRAFICO",
       "organization": "Comune di Lonate Ceppino",
       "location": "Lombardia",
       "remote": false,
@@ -2268,7 +2282,7 @@
       "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2b2d2155941e4eb28bf34f5dc89fc12a",
       "source_name": "inPA",
       "source_type": "API",
-      "summary": "CONCORSO PER ESAMI PER L'ASSUNZIONE, A TEMPO PIENO ED INDETERMINATO, DI N. 1 ISTRUTTORE AREA DEGLI ISTRUTTORI DA ASSEGNARE ALL'UFFICIO DEMOGRAFICO - APPROVAZIONE SCHEMA DI BANDO"
+      "summary": "COMUNE DI LONATE CEPPINO CONCORSO PER ESAMI PER L'ASSUNZIONE, A TEMPO PIENO ED INDETERMINATO, DI N. 1 ISTRUTTORE AREA DEGLI ISTRUTTORI DA ASSEGNARE ALL'UFFICIO DEMOGRAFICO"
     },
     {
       "id": "inpa_14415f441499465f8e5a88dc62323510",
@@ -2367,48 +2381,6 @@
       "source_name": "inPA",
       "source_type": "API",
       "summary": "SELEZIONE PUBBLICA PER TITOLI ED EVENTUALE COLLOQUIO ERASMUS + (CODICE SEL 22/2026)"
-    },
-    {
-      "id": "inpa_a7a61f8b26084b0bab60041d8772c2e0",
-      "title": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N.4 POSTI DI AGENTE DI POLIZIA LOCALE, AREA DEGLI ISTRUTTORI CON RISERVA DI N.1 POSTO PER I VOLONTARI…",
-      "organization": "Comune di Corsico",
-      "location": "Lombardia",
-      "remote": false,
-      "category": "Pubblica Amministrazione",
-      "published_at": "2026-12-18",
-      "expires_at": "2027-01-18",
-      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a7a61f8b26084b0bab60041d8772c2e0",
-      "source_name": "inPA",
-      "source_type": "API",
-      "summary": "COMUNE DI CORSICO - CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N.4 POSTI DI AGENTE DI POLIZIA LOCALE, AREA DEGLI ISTRUTTORI CON RISERVA DI N.1 POSTO PER I VOLONTARI DELLE FF.AA."
-    },
-    {
-      "id": "inpa_2bdff429e5f848048d77cc66e1095912",
-      "title": "CAMERA DI COMMERCIO DI TORINO_AVVISO DI SELEZIONE PUBBLICA PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO NELL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICA…",
-      "organization": "Camera di Commercio, Industria, Artigianato e Agricoltura di Torino",
-      "location": "Piemonte",
-      "remote": false,
-      "category": "Pubblica Amministrazione",
-      "published_at": "2026-12-18",
-      "expires_at": "2027-01-18",
-      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2bdff429e5f848048d77cc66e1095912",
-      "source_name": "inPA",
-      "source_type": "API",
-      "summary": "AVVISO DI SELEZIONE PUBBLICA PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO NELL'AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE, PROFILO PROFESSIONALE FUNZIONARIO SERVIZI ORGANIZZATIVI DI SUPPORTO, PROFILO DI COM…"
-    },
-    {
-      "id": "inpa_ae1c39005a7b4484b3b3b05f84f3b3c4",
-      "title": "COMUNE DI ACIREALE - BANDO PER LA STABILIZZAZIONE DI N. 1 FUNZIONARIO ASSISTENTE SOCIALE A TEMPO INDETERMINATO E PIENO RISERVATO AL PERSONALE A TEMPO DETERMINATO IN SERVIZIO PRESS…",
-      "organization": "Comune di Acireale",
-      "location": "Sicilia",
-      "remote": false,
-      "category": "Pubblica Amministrazione",
-      "published_at": "2026-12-18",
-      "expires_at": "2026-12-31",
-      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ae1c39005a7b4484b3b3b05f84f3b3c4",
-      "source_name": "inPA",
-      "source_type": "API",
-      "summary": "COMUNE DI ACIREALE - BANDO PER LA STABILIZZAZIONE DI N. 1 FUNZIONARIO ASSISTENTE SOCIALE A TEMPO INDETERMINATO E PIENO RISERVATO AL PERSONALE A TEMPO DETERMINATO IN SERVIZIO PRESSO IL DSS14"
     },
     {
       "id": "rss_5042816296a3",
@@ -6497,20 +6469,6 @@
       "source_name": "We Work Remotely",
       "source_type": "RSS",
       "summary": "Headquarters: US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious…"
-    },
-    {
-      "id": "rss_2349c7f07248",
-      "title": "Pinterest: Staff Motion Designer, Design Innovation",
-      "organization": "We Work Remotely",
-      "location": "Remoto (EU / Worldwide)",
-      "remote": true,
-      "category": "Lavoro Remoto / Tech",
-      "published_at": "2026-12-08",
-      "expires_at": "",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "source_name": "We Work Remotely",
-      "source_type": "RSS",
-      "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest,…"
     },
     {
       "id": "remotive_2086540",
