@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:59:48Z",
-  "count": 117,
+  "generated_at": "2026-12-22T00:53:08Z",
+  "count": 112,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -12,6 +12,15 @@
     "Tecnica della Scuola"
   ],
   "news": [
+    {
+      "id": "news_6923df28d95e",
+      "title": "Porti: 22 assunzioni a tempo indeterminato a Trieste e Monfalcone",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-21",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/porti-22-assunzioni-a-tempo-indeterminato-a-trieste-e-monfalcone_ec643106-62e0-4254-8c9d-14955c43f9b8.html",
+      "summary": "Al 15/12 Alpt a quota 50.500 giornate (+6,3%). Consalvo, \"continueremo a investire\""
+    },
     {
       "id": "news_2be72dfe083c",
       "title": "Ex Ilva, sindacati 'riorganizzare turni Cornigliano per risparmiare su costi energia'",
@@ -139,6 +148,60 @@
       "summary": "Online i metadati dal 2021 al 2026"
     },
     {
+      "id": "news_1671c7317f6d",
+      "title": "Caro biglietti per Natale, la protesta degli studenti fuori sede a Termini: “Il diritto a tornare a casa non è tutelato”",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-21",
+      "url": "https://www.orizzontescuola.it/caro-biglietti-per-natale-la-protesta-degli-studenti-fuori-sede-a-termini-il-diritto-a-tornare-a-casa-non-e-tutelato/",
+      "summary": "Puntuale come ogni vigilia di Natale, il rientro verso casa si trasforma in un salasso per migliaia di studenti e lavoratori fuori sede. A riaccendere i riflettori su un’emergenza strutturale sono stati i collettivi universitari Udu (Union…"
+    },
+    {
+      "id": "news_eb7987436e6b",
+      "title": "Manovra 2027, via libera della Camera: salvati quasi 7mila posti per docenti e ATA, buono paritarie 1500 euro fino al 2029, fondo per acquisto strumenti musicali nei conservatori",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-21",
+      "url": "https://www.orizzontescuola.it/manovra-2027-via-libera-della-camera-salvati-quasi-7mila-posti-buono-paritarie-1500-euro-fino-al-2029-piu-fondi-al-benessere-psicologico-fondo-per-acquisto-strumenti-musicali-nei-conservatori/",
+      "summary": "Via libera, da parte della Camera dei Deputati, al disegno di legge sulla Manovra 2027. C'è l'ok alla fiducia sull'articolo 1 del provvedimento. I voti favorevoli sono stati 216, quelli contrari 134, quattro astenuti. Il voto finale, da pa…"
+    },
+    {
+      "id": "news_0ce80f5fff50",
+      "title": "“Rispettare gli altri senza rinunciare a far rispettare se stessi”: come educare i bambini a riconoscere i limiti altrui e i propri",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-21",
+      "url": "https://www.orizzontescuola.it/rispettare-gli-altri-senza-rinunciare-a-far-rispettare-se-stessi-come-educare-i-bambini-a-riconoscere-i-limiti-altrui-e-i-propri/",
+      "summary": "Insegnare ai più piccoli a rispettare gli altri è un obiettivo educativo condiviso, ma da solo rischia di essere incompleto. A sottolinearlo è la pedagogista Marika Gigliarano, che pone un interrogativo per genitori e docenti: “Stiamo inse…"
+    },
+    {
+      "id": "news_25082341ef1d",
+      "title": "Concorso scuola 2027, a cosa fare attenzione per la compilazione della domanda. QUESTION TIME con Varengo (Cisl Scuola) LIVE Martedì 22 dicembre alle 14:30",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-21",
+      "url": "https://www.orizzontescuola.it/concorso-scuola-2027-a-cosa-fare-attenzione-per-la-compilazione-della-domanda-question-time-con-varengo-cisl-scuola-live-martedi-22-dicembre-alle-1430/",
+      "summary": "I bandi del concorso scuola 2027 sono su inPA dall'11 dicembre scorso, con domande fino alle 23:59 del 30 dicembre, ma la partita che la Cisl Scuola aveva aperto al Ministero resta sul tavolo."
+    },
+    {
+      "id": "news_52e5bd6c1f8d",
+      "title": "Privacy a scuola, inviato ai genitori il verbale di scrutinio con voti e dati sulla salute degli altri alunni: sanzione di 6mila euro del Garante",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-21",
+      "url": "https://www.orizzontescuola.it/privacy-a-scuola-inviato-ai-genitori-il-verbale-di-scrutinio-con-voti-e-dati-sulla-salute-degli-altri-alunni-sanzione-di-6mila-euro-del-garante/",
+      "summary": "Una scuola ha trasmesso ai genitori di uno studente, in risposta a una richiesta di accesso agli atti, il verbale integrale dello scrutinio, contenente voti, crediti scolastici, giudizi e informazioni relative ai disturbi specifici dell’ap…"
+    },
+    {
+      "id": "news_1e27317f783b",
+      "title": "Mattarella: giovani “ben preparati dal nostro sistema di istruzione” vanno all’estero per necessità, servono interventi contro “un autentico impoverimento dell’Italia”",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-21",
+      "url": "https://www.orizzontescuola.it/mattarella-giovani-ben-preparati-dal-nostro-sistema-di-istruzione-vanno-allestero-per-necessita-servono-interventi-contro-un-autentico-impoverimento-dellitalia/",
+      "summary": "Nell'Italia di oggi gli over 65 sono il 25,2% della popolazione, mentre i ragazzi sotto i 14 anni sono appena l'11,6%: meno della metà. Sono dati Istat, e Sergio Mattarella li ha citati lunedì 21 dicembre al Quirinale, durante la cerimonia…"
+    },
+    {
       "id": "news_bea253063369",
       "title": "Quali professioni scegliere dopo il diploma? I lavori destinati a crescere maggiormente entro il 2032. Informatica, sicurezza, matematica ed energie rinnovabili",
       "source_name": "Orizzonte Scuola",
@@ -175,58 +238,31 @@
       "summary": "Trenta milioni di euro l'anno, a partire dal 2027, per la diagnosi, la cura e l'abilitazione delle persone con disturbi dello spettro autistico e per l'assistenza alle loro famiglie."
     },
     {
-      "id": "news_1102d87f510b",
-      "title": "17enne entra a scuola e aggredisce 2 alunni e un genitore: bloccato dai presenti e arrestato. La polizia indaga per tentato omicidio",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_93071442e64d",
+      "title": "Scuole paritarie sempre più sponsorizzate dal Governo, la Manovra porta altri 20 milioni per garantire fino al 2029 il bonus da 1.500 euro a studente: sindacati indignati",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-21",
-      "url": "https://www.orizzontescuola.it/17enne-entra-a-scuola-e-aggredisce-2-alunni-e-un-genitore-bloccato-dai-presenti-e-arrestato-la-polizia-indaga-per-tentato-omicidio/",
-      "summary": "Oggi, lunedì 21 dicembre, intorno alle 11.30 un ragazzo di 17 anni è entrato in una scuola di Mühlhausen, in Turingia, e si è scagliato contro alcune delle persone che si trovavano lì: le ha colpite con un oggetto appuntito e ha usato anch…"
+      "url": "https://www.tecnicadellascuola.it/scuole-paritarie-sempre-piu-sponsorizzate-dal-governo-dalla-manovra-altri-20-milioni-per-garantire-fino-al-2029-bonus-1-500-euro-a-studente-sindacati-indignati",
+      "summary": "La fine del 2026 ha prodotto dei cambiamenti importanti per il mondo scolastico. Prima, il decreto Scuola ha portato nelle prime classe degli istituti il tetto del 30% di alunni non parlanti l’italiano. In questi giorni, invece, la Legge d…"
     },
     {
-      "id": "news_790929ebb0f2",
-      "title": "“La nostra scuola punisce invece di gratificare”, l’appello della scrittrice su Instagram: “Basta solo penna rossa, impariamo a usare quella verde per celebrare le vittorie”",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_b34482851685",
+      "title": "Il D.Lgs. 62/2024 a regime dal 1° gennaio 2027: profili giuridici e ricadute sull’inclusione scolastica",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-21",
-      "url": "https://www.orizzontescuola.it/la-nostra-scuola-punisce-invece-di-gratificare-lappello-della-docente-su-instagram-basta-solo-penna-rossa-impariamo-a-usare-quella-verde-per-celebrare-le-vittorie/",
-      "summary": "È davvero arrivata l’ora di mandare in pensione il nostro modo di valutare gli studenti? A riaccendere la questione, nei giorni scorsi, è stata Aurora Dozio, scrittrice e content creator, con un video pubblicato su Instagram in cui si chie…"
+      "url": "https://www.tecnicadellascuola.it/il-d-lgs-62-2024-a-regime-dal-1-gennaio-2027-profili-giuridici-e-ricadute-sullinclusione-scolastica",
+      "summary": "Dal 1° gennaio 2027, conclusa la fase sperimentale avviata nel biennio 2025-2026, entra a regime sull’intero territorio nazionale il Decreto Legislativo 62/2024, che introduce importanti novità in materia di disabilità. Recependo il modell…"
     },
     {
-      "id": "news_f766fe138300",
-      "title": "Concorso docenti 2027, numerosi posti per la A023 ma organici instabili",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_7da618c8b5b6",
+      "title": "Tetto del 30% per alunni stranieri: nessuna indicazione concreta arriva dalla circolare sulle iscrizioni. Le scuole dovranno fare come potranno",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-21",
-      "url": "https://www.orizzontescuola.it/concorso-docenti-2027-numerosi-posti-per-la-a023-ma-organici-instabili/",
-      "summary": "La consistenza degli organici della classe di concorso A023, Italiano per discenti di lingua straniera, è soggetta a variazioni da un anno scolastico all'altro. Una situazione che, secondo il sindacato Gilda degli Insegnanti, richiederebbe…"
-    },
-    {
-      "id": "news_c1f15201751e",
-      "title": "Psicologo a scuola: Firenze approva la risoluzione per renderlo una figura stabile",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-21",
-      "url": "https://www.orizzontescuola.it/psicologo-a-scuola-firenze-approva-la-risoluzione-per-renderlo-una-figura-stabile/",
-      "summary": "Mentre i dati sul malessere adolescenziale in Toscana e in Italia segnano un'impennata preoccupante — tra aumento dei ricoveri psichiatrici al Meyer e richieste di aiuto rimaste inascoltate — la scuola non può più limitarsi a sportelli tem…"
-    },
-    {
-      "id": "news_d36cce0b9046",
-      "title": "Manovra 2027, stop allo stipendio sui conti cointestati: ok in commissione all’emendamento Bonetti",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-21",
-      "url": "https://www.orizzontescuola.it/manovra-2027-stop-allo-stipendio-sui-conti-cointestati-ok-in-commissione-allemendamento-bonetti/",
-      "summary": "Via libera della Commissione Bilancio della Camera all'emendamento alla Manovra 2027 sui conti cointestati. Il testo è stato riformulato partendo da una proposta di Elena Bonetti (Azione) e poi firmato da più gruppi, di maggioranza e di op…"
-    },
-    {
-      "id": "news_113ebc218222",
-      "title": "Premi nazionali eTwinning 2026, 10 progetti premiati: a docenti e scuole un voucher per il materiale didattico",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-21",
-      "url": "https://www.orizzontescuola.it/premi-nazionali-etwinning-2026-10-progetti-premiati-a-docenti-e-scuole-un-voucher-per-il-materiale-didattico/",
-      "summary": "Venerdì 18 dicembre, a Roma, sono stati consegnati i Premi nazionali eTwinning 2026. La cerimonia si è tenuta allo Spazio Europa – Europa Experience David Sassoli, all'interno di un evento organizzato dall'Agenzia nazionale Erasmus+ INDIRE…"
+      "url": "https://www.tecnicadellascuola.it/tetto-del-30-per-alunni-stranieri-nessuna-indicazione-concreta-arriva-dalla-circolare-sulliscrizioni-le-scuole-dovranno-fare-come-potranno",
+      "summary": "La circolare sulle iscrizioni degli alunni per il 2027/28 è stata illustrata nella mattinata del 21 dicembre alle organizzazioni sindacali.La novità più importante, sulla quale tutti si aspettavano adeguati chiarimenti, è quella del tetto…"
     },
     {
       "id": "news_2f572bba41f2",
@@ -472,33 +508,6 @@
       "summary": "Assegnare o no i compiti per le vacanze? Con l’arrivo della pausa natalizia torna una delle discussioni più sentite nel mondo della scuola. Da un lato c’è l’esigenza di consolidare quanto appreso in classe, dall’altro il diritto al riposo.…"
     },
     {
-      "id": "news_d93a7042873e",
-      "title": "Manovra 2027, oggi alle 20 il voto di fiducia: stop ai tagli agli organici, pensioni quota 64 e molto altro",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-21",
-      "url": "https://www.tecnicadellascuola.it/manovra-2027-oggi-alle-20-il-voto-di-fiducia-stop-ai-tagli-agli-organici-pensioni-quota-64-e-molto-altro",
-      "summary": "Organici salvi e una nuova via d’uscita verso la pensione: sono le principali novità per la scuola nella legge di Bilancio 2027, arrivata alla fase decisiva alla Camera. Il Governo ha posto la questione di fiducia sul testo, che dovrà poi…"
-    },
-    {
-      "id": "news_db0663881247",
-      "title": "Precari della scuola, a Natale il ritorno a casa diventa un lusso tra stipendi in ritardo e voli sempre più costosi",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-21",
-      "url": "https://www.tecnicadellascuola.it/precari-della-scuola-a-natale-il-ritorno-a-casa-diventa-un-lusso-tra-stipendi-in-ritardo-e-voli-sempre-piu-costosi",
-      "summary": "Per molti docenti e Ata precari il Natale lontano da casa rischia di diventare una scelta obbligata, tra stipendi in ritardo e viaggi sempre più costosi. A raccontarlo è un’analisi di Domani che raccoglie testimonianze di lavoratori della…"
-    },
-    {
-      "id": "news_09979c19246d",
-      "title": "Corsi gratuiti innovazione didattica e inclusione di genere, ultimi posti disponibili per il STEM-TECH",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-21",
-      "url": "https://www.tecnicadellascuola.it/corsi-gratuiti-innovazione-didattica-e-inclusione-di-genere-ultimi-posti-disponibili-per-il-stem-tech",
-      "summary": "Formazione e sperimentazione didattica innovativa per i docenti delle secondarie di primo e secondo grado per una Scuola sempre più inclusiva, che valorizzi studenti e soprattutto studentesse, superando pregiudizi, barriere culturali e di…"
-    },
-    {
       "id": "news_a0ec0dff4a5a",
       "title": "Insediato il nuovo Consiglio di indirizzo e vigilanza Inail",
       "source_name": "Ministero del Lavoro",
@@ -506,15 +515,6 @@
       "published_at": "2026-12-19",
       "url": "https://www.lavoro.gov.it/notizie/pagine/insediato-il-nuovo-consiglio-di-indirizzo-e-vigilanza-inail",
       "summary": ""
-    },
-    {
-      "id": "news_12b53375639a",
-      "title": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
-      "source_name": "Il Sole 24 Ore",
-      "category": "Economia & Lavoro",
-      "published_at": "2026-12-18",
-      "url": "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-AJ25CYqC",
-      "summary": "La piattaforma è già online come punto di riferimento informativo. Dalla fine di gennaio 2027 sarà possibile registrarsi e presentare le richieste di rimborso per i viaggi effettuati dal 1° gennaio 2027"
     },
     {
       "id": "news_8dce37cf991f",
@@ -1019,51 +1019,6 @@
       "published_at": "2026-12-10",
       "url": "https://www.istat.it/produzione-editoriale/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026/",
       "summary": "Online la pubblicazione web con oltre 100 statistiche per un quadro d’insieme dei diversi aspetti ambientali, economici e sociali dell’Italia"
-    },
-    {
-      "id": "news_73a80fdfc253",
-      "title": "Il Ministro Calderone alla riunione del Consiglio EPSCO",
-      "source_name": "Ministero del Lavoro",
-      "category": "Istituzioni & Normativa",
-      "published_at": "2026-12-07",
-      "url": "https://www.lavoro.gov.it/notizie/pagine/il-ministro-calderone-alla-riunione-del-consiglio-epsco",
-      "summary": ""
-    },
-    {
-      "id": "news_d648228bb68d",
-      "title": "Al via la distribuzione della cartolina dedicata al SIISL",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-07",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.al-via-la-distribuzione-della-cartolina-dedicata-al-siisl.html",
-      "summary": ""
-    },
-    {
-      "id": "news_01fed726b4e3",
-      "title": "Mutui ipotecari: la graduatoria di novembre 2026",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-07",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.mutui-ipotecari-la-graduatoria-di-novembre-2026.html",
-      "summary": ""
-    },
-    {
-      "id": "news_1fe025bb9ac5",
-      "title": "Folgaria, al via lo stage sugli sport invernali per gli assistiti del Centro protesi Inail",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-07",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.folgaria-al-via-lo-stage-sugli-sport-invernali-per-gli-assistiti-del-centro-protesi-inail.html",
-      "summary": "L’iniziativa coinvolge dodici infortunati sul lavoro impegnati nelle discipline dello sci alpino e dello snowboard"
-    },
-    {
-      "id": "news_0cbb4ea6f6a9",
-      "title": "Prevenzione dei rischi psicosociali e promozione della salute mentale negli ambienti di lavoro",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-07",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.prevenzione-dei-rischi-psicosociali-e-promozione-della-salute-mentale-negli-ambienti-di-lavoro.html",
-      "summary": "L’evento è stato promosso dalla Direzione territoriale Inail di Genova e Chiavari con il patrocinio della Città metropolitana di Genova"
     }
   ]
 }
