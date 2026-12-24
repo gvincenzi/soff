@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T14:58:44Z",
-  "count": 104,
+  "generated_at": "2026-12-24T23:08:44Z",
+  "count": 109,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -38,6 +38,132 @@
       "summary": "Chiuse Milano e Francoforte, ferme anche le contrattazioni sui titoli di Stato"
     },
     {
+      "id": "news_e78d3669de03",
+      "title": "INPS Servizi: online l’avviso di selezione per il Direttore Generale",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-servizi-online-l-avviso-di-selezione-per-il-direttore-generale.html",
+      "summary": ""
+    },
+    {
+      "id": "news_ed20f6000673",
+      "title": "Operazioni di conguaglio 2026: le istruzioni",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.operazioni-di-conguaglio-2026-le-istruzioni.html",
+      "summary": ""
+    },
+    {
+      "id": "news_427ddc9ae3f5",
+      "title": "Campagna Solleciti RED 2025: al via la video guida personalizzata",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.campagna-solleciti-red-2025-al-via-la-video-guida-personalizzata.html",
+      "summary": ""
+    },
+    {
+      "id": "news_203b6fe4b6c5",
+      "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html",
+      "summary": ""
+    },
+    {
+      "id": "news_a84ec559ad93",
+      "title": "Edilizia: confermato lo sgravio contributivo dell'11,5%",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.edilizia-confermato-lo-sgravio-contributivo-dell-11-5.html",
+      "summary": ""
+    },
+    {
+      "id": "news_7b4b2ff4379a",
+      "title": "Fondo Integrativo del Servizio Sanitario Nazionale: nuove istruzioni",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.fondo-integrativo-del-servizio-sanitario-nazionale-nuove-istruzioni.html",
+      "summary": ""
+    },
+    {
+      "id": "news_be86833735db",
+      "title": "Settore artigianato: chiarimenti su adesione al FSBA e inquadramento",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.settore-artigianato-chiarimenti-su-adesione-al-fsba-e-inquadramento.html",
+      "summary": ""
+    },
+    {
+      "id": "news_bf81baa641ad",
+      "title": "Basta caldo estremo sui banchi: così il Ministero vuole triplicare i fondi per climatizzare le scuole",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-24",
+      "url": "https://www.orizzontescuola.it/basta-caldo-estremo-sui-banchi-cosi-il-ministero-vuole-triplicare-i-fondi-per-climatizzare-le-scuole/",
+      "summary": "Quattordici miliardi di euro investiti in quattro anni per un totale di circa 14.000 interventi: sono questi i numeri snocciolati dal Ministro dell'Istruzione e del Merito, Giuseppe Valditara, davanti alla platea del Liceo Scientifico Amed…"
+    },
+    {
+      "id": "news_35616afa700d",
+      "title": "Concorso nazionale “Europa, tutta un’altra storia” per gli studenti delle scuole superiori: elaborati entro il 20 febbraio",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-24",
+      "url": "https://www.orizzontescuola.it/concorso-nazionale-europa-tutta-unaltra-storia-per-gli-studenti-delle-scuole-superiori-elaborati-entro-il-20-febbraio/",
+      "summary": "In occasione del 70° anniversario della firma dei Trattati di Roma (1957-2027), il Ministero dell'Istruzione e del Merito promuove, per l'anno scolastico 2026/2027, il concorso nazionale “Europa, tutta un’altra storia – racconta l’Europa d…"
+    },
+    {
+      "id": "news_7df9886d472b",
+      "title": "“Com’è andata a scuola?”. La psicologa suggerisce ai genitori di cambiare domanda per favorire il dialogo con i figli",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-24",
+      "url": "https://www.orizzontescuola.it/come-andata-a-scuola-la-psicologa-suggerisce-ai-genitori-di-cambiare-domanda-per-favorire-il-dialogo-con-i-figli/",
+      "summary": "Il consiglio arriva da Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, intervenuta durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco…"
+    },
+    {
+      "id": "news_d6e6a6c191be",
+      "title": "Carta Docente, nel 2027 verso un aumento di oltre 50 euro grazie al Milleproroghe. Anief: “Bene, ora estenderla anche al personale Ata”. TESTO",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-24",
+      "url": "https://www.orizzontescuola.it/carta-del-docente-nel-2027-verso-un-aumento-di-oltre-50-euro-grazie-al-milleproroghe-anief-bene-ora-estenderla-anche-al-personale-ata-testo/",
+      "summary": "Buone notizie in arrivo per il personale della scuola sul fronte della formazione. Con il decreto Milleproroghe approvato il 22 dicembre dal Consiglio dei ministri (attualmente in attesa della bollinatura e delle valutazioni definitive del…"
+    },
+    {
+      "id": "news_f415ccbd9ddc",
+      "title": "Giocattoli importati, da dove arrivano? L’Europa spende fuori dall’Ue 7,6 miliardi: in testa la Cina, poi Vietnam e Regno Unito",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-24",
+      "url": "https://www.orizzontescuola.it/giocattoli-importati-da-dove-arrivano-leuropa-spende-fuori-dallue-76-miliardi-in-testa-la-cina-poi-vietnam-e-regno-unito/",
+      "summary": "Sotto l'albero, quest'anno, molti giocattoli arrivano da lontano. Nel 2025 l'Unione europea ha importato giocattoli dal resto del mondo per 7,6 miliardi di euro, 300 milioni in più dell'anno prima."
+    },
+    {
+      "id": "news_9fcc8ff43186",
+      "title": "Supplenze docenti 2026, bollettini natalizi da GPS: attenzione alla data della presa di servizio [AGGIORNATO]",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-24",
+      "url": "https://www.orizzontescuola.it/supplenze-docenti-ecco-i-bollettini-nomine-al-31-agosto-o-30-giugno-2027-in-aggiornamento/",
+      "summary": "Supplenze docenti a.s. 2026/27: proseguono i bollettini dalle GPS, anche se i turni sono sempre meno numerosi."
+    },
+    {
+      "id": "news_22bbfe9fbdaf",
+      "title": "Disagio giovanile, al via la Commissione nazionale: da Ammaniti a Oliva passando per Perla, Costarelli, Carimali e Alfieri. Ecco chi sono i componenti",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-24",
+      "url": "https://www.orizzontescuola.it/disagio-giovanile-al-via-la-commissione-nazionale-da-ammaniti-a-oliva-passando-per-costarelli-carimali-e-alfieri-ecco-chi-sono-i-componenti/",
+      "summary": "Un nuovo organismo per affrontare una delle emergenze educative più urgenti del Paese. Con un apposito decreto, il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha istituito la Commissione nazionale per il contrasto del disagi…"
+    },
+    {
       "id": "news_8a717c8bf1b4",
       "title": "Disagio giovanile, al via la commissione nazionale: “Grazie al ministro Valditara per aver scelto la prevenzione e l’ascolto”",
       "source_name": "Orizzonte Scuola",
@@ -48,7 +174,7 @@
     },
     {
       "id": "news_9bbd1d5cab34",
-      "title": "La recita è dei bambini, ma a dare spettacolo (nel modo peggiore) sono i genitori: quando lo spettacolo di Natale diventa una battaglia",
+      "title": "La recita è dei bambini, ma a dare spettacolo (nel modo peggiore) sono i genitori: quando la festa di Natale diventa una battaglia",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-24",
@@ -65,67 +191,49 @@
       "summary": "L’intelligenza artificiale sta entrando sempre più concretamente nel lavoro quotidiano dei docenti, non solo come strumento di ricerca o supporto alla scrittura, ma anche come alleata nella progettazione didattica. Tra gli strumenti più in…"
     },
     {
-      "id": "news_9f7741263063",
-      "title": "Corso online di dizione e fonetica per docenti. Riconosciuto dal Ministero per il tuo E-Portfolio. Solo 50 posti",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_6cf4fca7f712",
+      "title": "Riflettere insieme sui fenomeni migratori: una esperienza di vita",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-24",
-      "url": "https://www.orizzontescuola.it/corso-online-di-dizione-e-fonetica-per-docenti-riconosciuto-dal-ministero-per-il-tuo-e-portfolio-solo-50-posti/",
-      "summary": "La forma che esalta il contenuto: l’insegnante come attore sul palcoscenico scuola La voce è uno dei principali strumenti di lavoro dell’insegnante. Impara a utilizzarla al meglio per catturare l’attenzione degli studenti, rendere le lezio…"
+      "url": "https://www.tecnicadellascuola.it/riflettere-insieme-sui-fenomeni-migratori-una-esperienza-di-vita",
+      "summary": "È stata davvero una preziosa esperienza umana quella vissuta nei giorni scorsi nelle classi seconde della nostra scuola, animata dagli operatori di un’associazione impegnata nell’accoglienza, che hanno guidato gli studenti in un approfondi…"
     },
     {
-      "id": "news_03cfef5e67d3",
-      "title": "Immissioni in ruolo 2027/28, ecco quanti docenti ancora presenti in graduatorie del Piemonte",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_223bad0ac8d9",
+      "title": "Entra pienamente in vigore dal prossimo 1° gennaio il D.Lgs. 62/2024, con il suo “progetto divita”",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-24",
-      "url": "https://www.orizzontescuola.it/immissioni-in-ruolo-2027-28-ecco-quanti-docenti-ancora-presenti-in-graduatorie-del-piemonte/",
-      "summary": "Attività propedeutiche alle operazioni di immissione in ruolo per l’anno scolastico 2027/28, nel rispetto delle indicazioni operative ministeriali e di quelle rmative previste dalle singole procedure di reclutamento in materia di cancellaz…"
+      "url": "https://www.tecnicadellascuola.it/entra-pienamente-in-vigore-dal-prossimo-1-gennaio-il-d-lgs-62-2024-con-il-suo-progetto-divita",
+      "summary": "Ogni volta che una riforma entra a regime, il rischio per chi lavora a scuola è lo stesso: osservare il cambiamento dall’altezza delle circolari, dei modelli da compilare e delle sigle ministeriali, perdendo di vista ciò che accade quando…"
     },
     {
-      "id": "news_799ee81bc0ad",
-      "title": "Concorso docenti 2027 avvio PROVA SCRITTA. Domanda tempi aggiuntivi, rinvio per gravidanza, spazi per allattamento",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_db7a3485cc9b",
+      "title": "Docenti precari, doppio canale da GpS ok ma ci sono anche tutti gli idonei: servono soldi per un piano straordinario di stabilizzazione da 200mila candidati – VIDEO",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-24",
-      "url": "https://www.orizzontescuola.it/concorso-docenti-2027-avvio-prova-scritta-domanda-tempi-aggiuntivi-rinvio-per-gravidanza-spazi-per-allattamento/",
-      "summary": "Ministero ha bandito i concorsi DDG n. 2865/2026 per la scuola secondaria posto comune e DDG n. 2864/2026 per infanzia e primaria, posto comune e sostegno. In attesa di conoscere il numero dei partecipanti e le date in cui si svolgeranno l…"
+      "url": "https://www.tecnicadellascuola.it/docenti-precari-doppio-canale-da-gps-ok-ma-ci-sono-anche-tutti-gli-idonei-sallunghi-la-coperta-e-avvii-un-piano-straordinario-di-stabilizzazione-per-200mila-candidati-video",
+      "summary": "‘La Tecnica della Scuola’ ha incontrato Luigi Sofia, docente precario della scuola secondaria: “In Italia – ha detto ai nostri microfoni nel corso di un presidio della Flc-Cgil davanti a Montecitorio contro la Manovra 2027 – ci sono miglia…"
     },
     {
-      "id": "news_d799bcfbd31b",
-      "title": "Webinar gratuito per chi gestisce la scuola: “Lavorare in team nell’era digitale”",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_7e821b9b157a",
+      "title": "Educare al futuro: la scuola nell’era dell’intelligenza artificiale",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-24",
-      "url": "https://www.orizzontescuola.it/i-webinar-gratuiti-per-chi-gestisce-la-scuola-profili-ata-il-contratto-integrativo-di-istituto-la-gestione-del-patrimonio-e-degli-inventari-lavorare-in-team-nellera-digitale/",
-      "summary": "Lavorare in team nell’era digitale – Webinar gratuito giovedì 18 marzo 2027, dalle 15:00 alle 17:00, dedicato alla gestione delle risorse umane, alla leadership, agli strumenti digitali per la collaborazione, alla gestione dei conflitti e…"
+      "url": "https://www.tecnicadellascuola.it/educare-al-futuro-la-scuola-nellera-dellintelligenza-artificiale",
+      "summary": "Una pagina perfetta, senza una sbavatura sintattica. E davanti a quella pagina, una testa vuota. È il corto circuito che in questo dicembre 2026 — tra aggiornamenti continui degli assistenti artificiali, polemiche sui compiti a casa e l’ec…"
     },
     {
-      "id": "news_4cc427fe5839",
-      "title": "Natale, attenzione ai giocattoli con intelligenza artificiale: possono raccogliere dati e profilare i bambini. I consigli del Garante privacy",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_4ed7a2b48477",
+      "title": "Ho già sostenuto alcuni esami universitari: posso farmeli riconoscere nel percorso abilitante?",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-24",
-      "url": "https://www.orizzontescuola.it/natale-attenzione-ai-giocattoli-con-intelligenza-artificiale-possono-raccogliere-dati-e-profilare-i-bambini-i-consigli-del-garante-privacy/",
-      "summary": "Sotto Natale, il Garante per la protezione dei dati personali richiama l'attenzione dei genitori sui possibili rischi per la privacy dei minori derivanti dall'utilizzo degli smart toys, i giocattoli intelligenti e interattivi, sempre più s…"
-    },
-    {
-      "id": "news_4ddbcd295ee4",
-      "title": "Carolina Benvenga mette in guardia i genitori: “Con i video brevi si distrugge l’attenzione dei bambini. Non basta una piattaforma sicura, serve igiene digitale”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.orizzontescuola.it/carolina-benvenga-mette-in-guardia-i-genitori-con-i-video-brevi-si-distrugge-lattenzione-dei-bambini-non-basta-una-piattaforma-sicura-serve-igiene-digitale/",
-      "summary": "Nel mondo digitale di oggi, l’attenzione dei più piccoli è diventata una merce rara. Tra clip frenetiche, luci intermittenti e video sempre più brevi pensati per catturare l'occhio in pochi secondi, il rischio che i bambini perdano la capa…"
-    },
-    {
-      "id": "news_78cf8661d24e",
-      "title": "Natale, Valditara: “Rischia di essere soltanto la festa dei doni”. Il ministro parla di carità, libertà e centralità della persona",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.orizzontescuola.it/natale-valditara-rischia-di-essere-soltanto-la-festa-dei-doni-il-ministro-parla-di-carita-liberta-e-centralita-della-persona/",
-      "summary": "Il ministro dell'Istruzione e del Merito, Giuseppe Valditara, è tornato sulla circolare che il 7 dicembre invitava le scuole a riflettere sul significato del Natale."
+      "url": "https://www.tecnicadellascuola.it/ho-gia-sostenuto-alcuni-esami-universitari-posso-farmeli-riconoscere-nel-percorso-abilitante",
+      "summary": "Tra le varie domande che i nostri lettori ci fanno sui percorsi abilitanti 60 CFU con titolo di accesso la laurea specifica che consente l’insegnamento in una data classe di concorso, c’è la seguente: “Ho già sostenuto alcuni esami univers…"
     },
     {
       "id": "news_08fb4b86117a",
@@ -308,24 +416,6 @@
       "summary": "Nella stesura della graduatoria definitiva del concorso docenti, la cui procedura è prevista per il 2027, tra i titoli valutabili assumono particolare rilevanza le certificazioni linguistiche rilasciate da enti accreditati, utili per incre…"
     },
     {
-      "id": "news_14076085d85b",
-      "title": "Asta Terna per accumuli, Cip si aggiudica contratti per 1,2 Gw di potenza",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-23",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/asta-terna-per-accumuli-cip-si-aggiudica-contratti-per-12-gw-di-potenza_1df34799-de52-43f5-a2d7-2a32759f0860.html",
-      "summary": "Per dieci progetti a batterie nel Nord Italia"
-    },
-    {
-      "id": "news_894bbb8b35be",
-      "title": "Contratti a termine fino a 24 mesi con causale individuale, arriva la proroga",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-23",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/contratti-a-termine-fino-a-24-mesi-con-causale-individuale-arriva-la-proroga_71fcdb14-ada7-40e3-965d-87b84703721a.html",
-      "summary": "La stessa scadenza resta nei casi previsti dagli accordi collettivi"
-    },
-    {
       "id": "news_56248446e431",
       "title": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
       "source_name": "Il Sole 24 Ore",
@@ -335,21 +425,21 @@
       "summary": "Tra cambiamento climatico e boom dei costi energetici produzione non più sostenibile. Corsa contro il tempo per evitare la chiusura dell’impianto e salvare 200 posti di lavoro"
     },
     {
-      "id": "news_d4ee8d8c3700",
-      "title": "INPS Mobile entra nel vivo: al via la campagna pubblicitaria",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-23",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-mobile-entra-nel-vivo-al-via-la-campagna-pubblicitaria.html",
-      "summary": ""
-    },
-    {
       "id": "news_e7751ed5677a",
       "title": "Osservatorio prestazioni a sostegno della famiglia: dati 2021-2025",
       "source_name": "INPS News",
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-23",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-prestazioni-a-sostegno-della-famiglia-dati-2021-2025.html",
+      "summary": ""
+    },
+    {
+      "id": "news_d4ee8d8c3700",
+      "title": "INPS Mobile entra nel vivo: al via la campagna pubblicitaria",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-23",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-mobile-entra-nel-vivo-al-via-la-campagna-pubblicitaria.html",
       "summary": ""
     },
     {
@@ -398,51 +488,6 @@
       "summary": "Pozzi geotermici per garantire il riscaldamento a scuola. Mentre in tutta Italia si moltiplicano gli episodi di istituti al freddo per guasti alle caldaie o agli impianti – con le famiglie costrette a non mandare i figli a lezione, e chius…"
     },
     {
-      "id": "news_3fd587085018",
-      "title": "Audio docente contro Meloni, sospesa l’alunna che ha registrato. Il padre che lo ha diffuso farà ricorso: “Ha denunciato un fatto gravissimo”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-23",
-      "url": "https://www.tecnicadellascuola.it/audio-docente-contro-meloni-sospesa-lalunna-che-ha-registrato-a-diffonderlo-e-stato-il-padre-i-genitori-faranno-ricorso",
-      "summary": "Continua a far discutere la vicenda relativa alla docente di una scuola pugliese che ha detto la sua in classe sulla politica, criticando l’attuale Governo Meloni. Ci sono importanti novità: come riportato da La Repubblica, l’alunna che ha…"
-    },
-    {
-      "id": "news_07bd1e6a41c3",
-      "title": "Iscrizioni scuola 2027/2028, circolare pubblicata: che istituto scegliere? Il portale Eduscopio aggiornato",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-23",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028-circolare-pubblicata-che-scuola-scegliere-il-portale-eduscopio-aggiornato",
-      "summary": "Ieri, 22 dicembre, è stata pubblicata la circolare sulle iscrizioni 2027/2028: si tratta della Nota prot. n. 222952, con cui il Ministero dell’Istruzione e del Merito ha fornito le indicazioni operative per le iscrizioni alle scuole dell’i…"
-    },
-    {
-      "id": "news_2e67cd429d12",
-      "title": "Ghali: “Professori sottopagati, devono essere valorizzati molto di più”. E svela qual era la materia che odiava",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-23",
-      "url": "https://www.tecnicadellascuola.it/ghali-professori-sottopagati-devono-essere-valorizzati-molto-di-piu-e-svela-qual-era-la-materia-che-odiava",
-      "summary": "La materia che odiava di più era la storia, “perché facevo troppe domande, non mi andava mai bene com’era”. Da piccolo avrebbe voluto fare “il calciatore, il pilota, il dottore”, non il cantante. Quanto ai problemi della scuola, uno dei pr…"
-    },
-    {
-      "id": "news_2efaa4ff9dd6",
-      "title": "Gite scolastiche 2027, cosa proporre alle proprie classi? Il catalogo di Etna Today dedicato alle scuole",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-23",
-      "url": "https://www.tecnicadellascuola.it/gite-scolastiche-2027-cosa-proporre-alle-proprie-classi-il-catalogo-di-etna-today-dedicato-alle-scuole",
-      "summary": "Quante volte un argomento spiegato sui libri rischia di rimanere astratto agli occhi degli studenti? Per rendere davvero coinvolgente l’apprendimento, a volte serve uscire dall’aula e osservare da vicino ciò che si studia: la natura, la sc…"
-    },
-    {
-      "id": "news_17cf610c7eb7",
-      "title": "Accoltellamento a scuola, il 15enne che ha ferito il compagno e la prof. a Urbania trasferito dall’istituto di pena minorile a una comunità",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-23",
-      "url": "https://www.tecnicadellascuola.it/accoltellamento-a-scuola-il-15enne-che-ha-ferito-il-compagno-e-la-prof-a-urbania-trasferito-dallistituto-di-pena-minorile-a-una-comunita",
-      "summary": "Arrivano altri aggiornamenti sull’accoltellamento avvenuto poco meno di due settimane fa in una scuola di Urbania, in provincia di Pesaro e Urbino, nel quale un quindicenne ha colpito un compagno di quattordici anni e una docente cinquanta…"
-    },
-    {
       "id": "news_b3bc48fea1e5",
       "title": "De Matteis: premio di risultato fino a 3170 euro l’anno per ciascun dipendente",
       "source_name": "Il Sole 24 Ore",
@@ -461,15 +506,6 @@
       "summary": "Per venticinque volte quest’anno più di dieci milioni di italiani si sono messi davanti al televisore a guardare la pubblicità. Succedeva nelle cinque sere di Sanremo (programma leader di ascolti..."
     },
     {
-      "id": "news_d3d8065c1b9c",
-      "title": "Versamento contributi previdenziali: modifiche dal 23 dicembre",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-22",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
-      "summary": ""
-    },
-    {
       "id": "news_cd201f0e21d4",
       "title": "Osservatorio mercato del lavoro: i dati aggiornati a settembre 2026",
       "source_name": "INPS News",
@@ -485,6 +521,15 @@
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-22",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
+      "summary": ""
+    },
+    {
+      "id": "news_d3d8065c1b9c",
+      "title": "Versamento contributi previdenziali: modifiche dal 23 dicembre",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-22",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
       "summary": ""
     },
     {
