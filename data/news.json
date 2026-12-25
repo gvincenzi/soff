@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-25T14:57:29Z",
-  "count": 104,
+  "generated_at": "2026-12-25T23:06:09Z",
+  "count": 102,
   "sources": [
-    "ANSA Economia",
     "INAIL News",
     "INPS News",
     "ISTAT Lavoro",
@@ -11,6 +10,87 @@
     "Tecnica della Scuola"
   ],
   "news": [
+    {
+      "id": "news_7e0f734e5ea7",
+      "title": "“Non hai motivo di preoccuparti”, “Devi impegnarti di più”: le frasi da evitare con gli studenti che soffrono di ansia",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/non-hai-motivo-di-preoccuparti-devi-impegnarti-di-piu-le-frasi-da-evitare-con-gli-studenti-che-soffrono-di-ansia/",
+      "summary": "A spiegarlo è stata Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, il format di Orizzonte Scuola condotto da Francesco Bunetto."
+    },
+    {
+      "id": "news_ec0f0423418a",
+      "title": "Assemblee sindacali: Guida giuridico-operativa, con regolamento e 12 documenti da scaricare",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/assemblee-sindacali-guida-giuridico-operativa-con-regolamento-e-12-documenti-da-scaricare/",
+      "summary": "La guida ricostruisce il procedimento di convocazione, comunicazione, partecipazione e gestione delle assemblee sindacali del personale docente e ATA. Non costituisce un nuovo regolamento e non introduce obblighi ulteriori rispetto alle fo…"
+    },
+    {
+      "id": "news_5f266c6792ba",
+      "title": "“Il voto di scrutinio non è una media aritmetica”, il TAR respinge il ricorso dell’alunno e nega il rimborso di oltre 12mila euro",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/il-voto-di-scrutinio-non-e-una-media-aritmetica-il-tar-respinge-il-ricorso-dellalunno-e-nega-il-rimborso-di-oltre-12mila-euro/",
+      "summary": "Un diploma di maturità già in tasca non è bastato a chiudere il conto con il passato scolastico, ma il tentativo di far pagare le rette del liceo paritario allo Stato si è fermato davanti ai giudici."
+    },
+    {
+      "id": "news_fcc235af30c1",
+      "title": "Riforma istituti tecnici, Tecnologie e tecniche di rappresentazione grafica ridotte a un solo anno nel biennio. Le conseguenze per la classe A037",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-tecnologie-e-tecniche-di-rappresentazione-grafica-ridotte-a-un-solo-anno-nel-biennio-le-conseguenze-per-la-classe-a037/",
+      "summary": "È quanto emerso durante la diretta di Orizzonte Scuola del 18 dicembre, dedicata alla riforma degli istituti tecnici, con Patrizia Basilli, rappresentante della Gilda degli Insegnanti."
+    },
+    {
+      "id": "news_cef16ca358aa",
+      "title": "Premi Società Geografica Italiana 2026/27 per scuole primarie, medie e superiori: elaborati scritti, grafici e video. Domande entro il 31 marzo",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/premi-societa-geografica-italiana-2026-27-per-scuole-primarie-medie-e-superiori-elaborati-scritti-grafici-e-video-domande-entro-il-31-marzo/",
+      "summary": "La Società Geografica Italiana promuove, per l'anno scolastico 2026/2027, un concorso a premi rivolto alle classi delle scuole primarie e secondarie di primo e secondo grado."
+    },
+    {
+      "id": "news_1ceb7fe83402",
+      "title": "Sussidi scolastici INPS 2025/26 fino a 1.410 euro per gli orfani dei dipendenti Poste Italiane ed ex IPOST. Domande entro il 30 gennaio",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/sussidi-scolastici-inps-2025-26-fino-a-1-410-euro-per-gli-orfani-dei-dipendenti-poste-italiane-ed-ex-ipost-domande-entro-il-30-gennaio/",
+      "summary": "L'INPS ha pubblicato il bando di concorso per l'assegnazione dei sussidi scolastici della Gestione Postelegrafonici, relativi all'anno scolastico e accademico 2025/2026."
+    },
+    {
+      "id": "news_40013e6c5da0",
+      "title": "Concorso docenti 2027, ecco il bando Secondaria per 6.200 posti: domande dall’11 al 30 dicembre. Requisiti, prove e graduatorie [LO SPECIALE]",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/concorso-docenti-2027-ecco-il-bando-secondaria-per-6-200-posti-domande-dall11-al-30-dicembre-requisiti-prove-e-graduatorie-lo-speciale/",
+      "summary": "Sono 6.200 i posti destinati al nuovo concorso 2027 per docenti della scuola secondaria di primo e secondo grado. Le domande potranno essere presentate dalle ore 14 dell'11 dicembre alle ore 23.59 del 30 dicembre 2026. Il bando è stato pub…"
+    },
+    {
+      "id": "news_a7ff3740f82a",
+      "title": "Concorso docenti 2027, ecco il BANDO Infanzia e Primaria: 7.668 posti, domande dall’11 al 30 dicembre. Requisiti e prove. Dove sono i posti [LO SPECIALE]",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/concorso-docenti-2027-ecco-il-bando-infanzia-e-primaria-7-668-posti-domande-dall11-al-30-dicembre-requisiti-e-prove-dove-sono-i-posti-lo-speciale/",
+      "summary": "Sono 7.668 i posti destinati al nuovo concorso per docenti della scuola dell'infanzia e primaria, su posto comune e di sostegno. Le domande potranno essere presentate dalle ore 14 del giorno 11 dicembre alle ore 23.59 del 30 dicembre 2026.…"
+    },
+    {
+      "id": "news_8ed8f12aa454",
+      "title": "Concorso infanzia e primaria 2027, i laureandi in Scienze della formazione primaria non possono partecipare con riserva",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-25",
+      "url": "https://www.orizzontescuola.it/concorso-infanzia-e-primaria-2027-i-laureandi-in-scienze-della-formazione-primaria-non-possono-partecipare-con-riserva/",
+      "summary": "A chiarirlo è stata Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino."
+    },
     {
       "id": "news_48addd27acb8",
       "title": "Cala la dispersione scolastica ma restano le criticità negli apprendimenti e i divari territoriali e sociali. Il bilancio di fine anno del presidente INVALSI Ricci",
@@ -21,85 +101,31 @@
       "summary": "Il contenimento della dispersione scolastica, il crescente utilizzo dei dati da parte delle scuole e il consolidamento delle collaborazioni con il mondo della ricerca rappresentano alcuni dei segnali positivi emersi nel corso del 2026. Res…"
     },
     {
-      "id": "news_e70620e95a1d",
-      "title": "Alunno ferito in classe da un ombrello aperto da compagno, il Tribunale annulla il risarcimento di quasi 10 mila euro per una notifica sbagliata",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_b4f8c880c3c6",
+      "title": "Ai giovani non possiamo solo dire sì, Valditara: tanti credono che non esistano doveri, anche per gli studenti delle superiori 5 incontri gratis con lo psicologo",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/alunno-ferito-in-classe-da-un-ombrello-aperto-da-compagno-il-tribunale-annulla-il-risarcimento-di-quasi-10-mila-euro-per-una-notifica-sbagliata/",
-      "summary": "Una notifica inviata all'indirizzo sbagliato azzera il risarcimento di 9.765,11 euro per un infortunio avvenuto in classe e rimette l'intera causa al punto di partenza."
+      "url": "https://www.tecnicadellascuola.it/ai-giovani-non-possiamo-solo-dire-si-valditara-tanti-credono-che-non-esistano-doveri-anche-per-gli-studenti-delle-superiori-5-incontri-gratis-con-lo-psicologo",
+      "summary": "In Italia tanti ragazzi sono stati reinseriti nella scuola ma molti si possono ancora recuperare: per farlo c’è bisogno “di una rivoluzione culturale“, perché “scontiamo decenni di politiche che non hanno aiutato i giovani, che hanno fatto…"
     },
     {
-      "id": "news_e79e28fc759d",
-      "title": "A chi appartiene la mia scuola? La “giungla” delle competenze tra Comuni, Province e Ministero. La risposta di Valditara",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_5ed9aa3f96d0",
+      "title": "Quota 64, Fornero scettica: “Si dovrebbe aumentare il numero degli occupati e poi investire nella scuola”",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/a-chi-appartiene-la-mia-scuola-la-giungla-delle-competenze-tra-comuni-province-e-ministero/",
-      "summary": "Il bagno rotto, la grondaia che perde o i grandi lavori di ristrutturazione: Valditara chiarisce la divisione dei compiti tra Stato ed enti locali e lancia la piattaforma \"Edilizia in un Click\"."
+      "url": "https://www.tecnicadellascuola.it/quota-64-fornero",
+      "summary": "Tra gli emendamenti alla legge di Bilancio 2027, oltre allo stop ai tagli alla scuola c’è anche la possibilità di andare in pensione a 64 anni. I requisiti? Come riporta La Repubblica, si tratta di 39 anni di contributi per gli uomini, 38…"
     },
     {
-      "id": "news_0715c7a1b286",
-      "title": "Concorso docenti 2027, arrivano i giochi interattivi per velocizzare la preparazione, allenare la memoria e verificare le conoscenze",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_d1122af6cc90",
+      "title": "Aumenti stipendi docenti gennaio 2027: ultima tranche prevista dal contratto scuola, ecco a quanto ammontano",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/concorso-docenti-2027-arrivano-i-giochi-interattivi-per-velocizzare-la-preparazione-allenare-la-memoria-e-verificare-le-conoscenze/",
-      "summary": "Quiz, memory, sfide con livelli di difficoltà crescente, punteggi e obiettivi da raggiungere. Arrivano i mini-giochi didattici interattivi nei corsi di preparazione al concorso docenti 2027 di Orizzonte Scuola. Un nuovo strumento che affia…"
-    },
-    {
-      "id": "news_65dd83faef1d",
-      "title": "Inclusione e benessere a scuola, 6 risorse gratuite per ripensare l’istituto con l’approccio “whole school”: dalla leadership alla salute mentale",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/inclusione-e-benessere-a-scuola-6-risorse-gratuite-per-ripensare-listituto-con-lapproccio-whole-school-dalla-leadership-alla-salute-mentale/",
-      "summary": "Una scuola dove ogni studente si sente parte della comunità, trattato con equità e al sicuro, e ha l'occasione di imparare e crescere."
-    },
-    {
-      "id": "news_ae5b763ca7e9",
-      "title": "Potenzia le tue competenze informatiche: da esperto di Cyberbullismo all’uso di Workspace di Google, dalle competenze base, al CAD, al coding ed esperto DPO",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/potenzia-le-tue-competenze-informatiche-da-esperto-di-cyberbullismo-alluso-di-workspace-di-google-dalle-competenze-base-al-cad-ed-esperto-dpo/",
-      "summary": "Corso EIPASS Intelligenza Artificiale Introduzione all’IA Il funzionamento dell’IA Applicazioni nella vita quotidiana Etica, implicazioni e futuro dell’IA Coding primaria EIPASS: corso online e certificazione Robotica educativa Coding Prog…"
-    },
-    {
-      "id": "news_3797241b5c62",
-      "title": "Schede didattiche per docenti, la ricerca internazionale entra in classe: giochi di ruolo per la democrazia e strategie per avvicinare gli studenti alla lettura",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/schede-didattiche-per-docenti-la-ricerca-internazionale-entra-in-classe-giochi-di-ruolo-per-la-democrazia-e-strategie-per-avvicinare-gli-studenti-alla-lettura/",
-      "summary": "Idee per la lezione già pronte, costruite sui risultati della ricerca internazionale e scritte per chi sta in classe. Sono gli IEA Teacher Snippets, presentati sulla European School Education Platform: una serie di schede che raccoglie i r…"
-    },
-    {
-      "id": "news_c77a99fdad34",
-      "title": "Erasmus+ scuole: come costruire e gestire il riparto finanziario senza errori. Con 16 documenti da scaricare",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/erasmus-scuole-come-costruire-e-gestire-il-riparto-finanziario-senza-errori-con-16-documenti-da-scaricare/",
-      "summary": "La candidatura Erasmus+ non è soltanto una proposta didattica europea. Per le istituzioni scolastiche è anche un procedimento amministrativo-contabile che richiede programmazione, corretta lettura delle voci di costo, assunzione in bilanci…"
-    },
-    {
-      "id": "news_e9e08f93552c",
-      "title": "Natale e privacy, attenzione alle foto dei bambini sui social: i consigli del Garante per proteggere i minori",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/natale-e-privacy-attenzione-alle-foto-dei-bambini-sui-social-i-consigli-del-garante-per-proteggere-i-minori/",
-      "summary": "L’apertura dei regali sotto l’albero, il pranzo di Natale e le riunioni con parenti e amici sono occasioni per scattare fotografie e realizzare video dei bambini, spesso condivisi sui social network e nelle chat."
-    },
-    {
-      "id": "news_211906734a31",
-      "title": "Supplenze docenti 2026/27: ecco gli interpelli con presa di servizio dal 7 gennaio",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-25",
-      "url": "https://www.orizzontescuola.it/scuole-alla-ricerca-di-docenti-tramite-interpello-ecco-gli-avvisi-in-aggiornamento/",
-      "summary": "Supplenze docenti: gli interpelli dell'anno scolastico 2026/27. Numerose scuola alla ricerca di insegnanti, anche per supplenze al 30 giugno e 31 agosto. L'articolo è aggiornato ogni giorno ma il consiglio è di cliccare anche sul link che…"
+      "url": "https://www.tecnicadellascuola.it/aumenti-stipendi-docenti-gennaio-2027-ultima-tranche-prevista-dal-contratto-scuola-ecco-a-quanto-ammontano",
+      "summary": "Dal 10 agosto sono stati resi visibili gli arretrati per tutti i docenti e Ata relativi al contratto scuola 2025/2027, giunti su NoiPa con un’emissione speciale. Gli aumenti sono stati invece accreditati a fine agosto. Le tempistiche Bisog…"
     },
     {
       "id": "news_669a8b84869a",
@@ -199,24 +225,6 @@
       "published_at": "2026-12-25",
       "url": "https://www.tecnicadellascuola.it/concorso-dirigenti-scolastici-corso-di-preparazione-26-ore-di-formazione-online",
       "summary": "Diventare Dirigente Scolastico è una delle tappe più prestigiose e complesse nella carriera di un docente. Per guidare un’istituzione scolastica non bastano l’entusiasmo e l’esperienza sul campo: occorre una padronanza solida e trasversale…"
-    },
-    {
-      "id": "news_76fa07f39bb3",
-      "title": "Urso incontra Cappellano, impegno per ricollocare i precari di Mirafiori",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-24",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html",
-      "summary": "Mimit, 'nuovo incontro con Stellantis prima del 22 gennaio, focus sul Piano Italia'"
-    },
-    {
-      "id": "news_8a336c9d094f",
-      "title": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-24",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html",
-      "summary": "Solide anche Madrid e Parigi, ferme le contrattazioni sui titoli di Stato"
     },
     {
       "id": "news_e78d3669de03",
@@ -424,33 +432,6 @@
       "published_at": "2026-12-24",
       "url": "https://www.tecnicadellascuola.it/trovato-a-torino-il-corpo-del-docente-palermitano-di-42-anni-scomparso-l8-dicembre",
       "summary": "È stato ritrovato ieri sera nel fiume Dora, a Torino, il corpo di Marco Pantaleone, docente palermitano di 42 anni, scomparso lo scorso 8 dicembre. Di lui si erano perse le tracce l’8 dicembre, giorno dell’ultimo contatto telefonico con la…"
-    },
-    {
-      "id": "news_8018e6b54bb8",
-      "title": "Carta del Docente 2027 pari a 436 euro? L’ipotesi Anief e perché ne sapremo di più nei prossimi giorni",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.tecnicadellascuola.it/carta-del-docente-2027",
-      "summary": "Il 22 dicembre il Decreto Milleproroghe è approdato al Consiglio dei Ministri, che ha preso il via alle ore 17:30. Il Cdm ha approvato il Decreto, come riporta Ansa, insieme alla Nota di variazioni di Bilancio, necessaria per l’approvazion…"
-    },
-    {
-      "id": "news_12cfcaabd8ad",
-      "title": "Manovra finanziaria 2027 approvata alla Camera: ecco quando è previsto il voto finale al Senato",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.tecnicadellascuola.it/manovra-finanziaria-2027-approvata-alla-camera-ecco-quando-e-previsto-il-voto-finale-al-senato",
-      "summary": "Manovra 2027, ci siamo: la Legge di Bilancio per il prossimo anno, com’è noto, deve essere convertita in legge entro il 31 dicembre. Il 21 dicembre è stata votata la fiducia al testo con 216 sì, 134 no e 4 astenuti; il via libera di Montec…"
-    },
-    {
-      "id": "news_222d4cab1dbc",
-      "title": "Crollo del controsoffitto del bagno in un liceo milanese, USB Scuola Lombardia: “Non vogliamo un nuovo anno di rattoppi, rinvii e promesse”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.tecnicadellascuola.it/crollo-del-controsoffitto-del-bagno-in-un-liceo-milanese-usb-scuola-lombardia-non-vogliamo-un-nuovo-anno-di-rattoppi-rinvii-e-promesse",
-      "summary": "Martedì 22 dicembre in una scuola di Milano (Liceo Agnesi) si è verificato il crollo di alcuni pannelli del controsoffitto del bagno. Per fortuna i locali erano chiusi per problemi agli impianti e dunque non ci sono stati feriti. La dirige…"
     },
     {
       "id": "news_56248446e431",
