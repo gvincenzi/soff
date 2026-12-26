@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T14:20:43Z",
-  "count": 94,
+  "generated_at": "2026-12-26T22:11:31Z",
+  "count": 96,
   "sources": [
     "INAIL News",
     "INPS News",
@@ -11,94 +11,121 @@
   ],
   "news": [
     {
-      "id": "news_bea904bc49c8",
-      "title": "La scuola spezzata: perché il divario tra Nord e Sud nasce (davvero) alle medie. Ecco che cosa ci dicono i dati INVALSI",
+      "id": "news_818a774c199f",
+      "title": "Riforma istituti tecnici economici, aumentano le ore di Economia aziendale. Diritto potrebbe invece subire una riduzione",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/la-scuola-spezzata-perche-il-divario-tra-nord-e-sud-nasce-davvero-alle-medie-ecco-che-cosa-ci-dicono-i-dati-invalsi/",
-      "summary": "La povertà delle famiglie? Non basta. La mancanza del tempo pieno? Non c’entra quasi nulla. Il valzer infinito dei supplenti? Un clamoroso autogol, visto che il divario esplode proprio dove i professori di ruolo sono il 94%."
+      "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-economici-aumentano-le-ore-di-economia-aziendale-diritto-potrebbe-invece-subire-una-riduzione/",
+      "summary": "A fornire le indicazioni è stata Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre dedicata alla riforma degli istituti tecnici."
     },
     {
-      "id": "news_093df081fb0c",
-      "title": "Concorso docenti 2027, abilitazione conseguita il 31 dicembre: domanda con riserva e scioglimento dal 4 all’8 gennaio. Pillole di Question Time",
+      "id": "news_505c1fedeb3c",
+      "title": "La noia è madre della creatività: elogio della lentezza nei primi sei anni di vita. Come le neuroscienze smontano i miti della genitorialità moderna",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/concorso-docenti-2027-abilitazione-conseguita-il-31-dicembre-domanda-con-riserva-e-scioglimento-dal-4-all8-gennaio-pillole-di-question-time/",
-      "summary": "Nel Question Time del 12 dicembre 2026 su Orizzonte Scuola, condotto da Andrea Carlino con la partecipazione di Chiara Cozzetto, rappresentante della segreteria nazionale di ANIEF, sono stati approfonditi i temi relativi al nuovo concorso…"
+      "url": "https://www.orizzontescuola.it/la-noia-e-madre-della-creativita-elogio-della-lentezza-nei-primi-sei-anni-di-vita-come-le-neuroscienze-smontano-i-miti-della-genitorialita-moderna/",
+      "summary": "Nell’era delle app \"educative\" per neonati, dei corsi di lingue a tre anni e di un’ansia da prestazione genitoriale sempre più diffusa, la scienza lancia un messaggio in controtendenza: per crescere un bambino equilibrato e intelligente no…"
     },
     {
-      "id": "news_d928201c5b95",
-      "title": "“Insegnare a scuola ormai è più difficile di vincere alla lotteria”, lo sfogo della scrittrice su Instagram: “Tentar non nuoce, se non alle tasche”",
+      "id": "news_e2101392aa7c",
+      "title": "Collaboratori scolastici, aiutare gli alunni a portare lo zaino o a salire le scale rientra nelle mansioni",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/insegnare-a-scuola-ormai-e-piu-difficile-di-vincere-alla-lotteria-lo-sfogo-della-scrittrice-su-instagram-tentar-non-nuoce-se-non-alle-tasche/",
-      "summary": "“Insegnare a scuola ormai è più difficile di vincere alla lotteria”. Con questa frase diretta e amara, Aurora Dozio, scrittrice e content creator, torna a puntare i riflettori sul mondo dell’istruzione attraverso un video su Instagram. L'a…"
+      "url": "https://www.orizzontescuola.it/collaboratori-scolastici-aiutare-gli-alunni-a-portare-lo-zaino-o-a-salire-le-scale-rientra-nelle-mansioni/",
+      "summary": "Le attività di accoglienza e sorveglianza degli alunni affidate ai collaboratori scolastici possono comprendere anche interventi di semplice e occasionale aiuto materiale, come l’assistenza nella salita delle scale o nel trasporto dello za…"
     },
     {
-      "id": "news_9e14b1697652",
-      "title": "Ecco perché contare i giorni sul calendario è il modo sbagliato di misurare la scuola: la rissa infinita sui “tre mesi di vacanza” dei docenti",
+      "id": "news_511c44685749",
+      "title": "Alunna bocciata con una sola insufficienza in matematica e condotta abbassata senza note disciplinari, genitori fanno ricorso, ma il TAR conferma il giudizio dei docenti",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/geografia-di-un-luogo-comune-la-scuola-vista-dal-calendario-venite-voi-in-classe-domani-la-risposta-universale-che-non-spegne-la-polemica/",
-      "summary": "Basta scorrere una manciata di commenti sotto un post polemico sui social per assistere a uno strano fenomeno di globale comunione. Tedesco, francese, olandese, spagnolo, portoghese, inglese, turco, italiano: le lingue cambiano, ma il copi…"
+      "url": "https://www.orizzontescuola.it/alunna-bocciata-con-una-sola-insufficienza-in-matematica-e-condotta-abbassata-senza-note-disciplinari-genitori-fanno-ricorso-ma-il-tar-respinge-e-conferma-il-giudizio-dei-docenti/",
+      "summary": "Una sola insufficienza grave in matematica basta per ripetere l'anno scolastico, anche quando tutte le altre materie risultano sufficienti e la disciplina non caratterizza l'indirizzo di studi. Con la sentenza n. 02463/2026 pubblicata il 1…"
     },
     {
-      "id": "news_f9fafe4c48d7",
-      "title": "Bambine tra baby dance e trap, la stoccata di Carolina Benvenga ai genitori: “Se poi ti chiama la maestra, la colpa non è di tua figlia",
+      "id": "news_0f866d1b19af",
+      "title": "Cosa si impara in una classe davvero inclusiva? La risposta di Ianes: “Più empatia, meno catena di montaggio. La scuola giusta non misura solo le medie, ma chi lascia indietro”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/bambine-tra-baby-dance-e-trap-la-stoccata-di-carolina-benvenga-ai-genitori-se-poi-ti-chiama-la-maestra-la-colpa-non-e-di-tua-figlia/",
-      "summary": "Prima la Baby Dance o La Zanzarita, poi, nel giro di un clic dell'algoritmo o di un tocco sullo schermo, le hit di Anna Pepe. È un cortocircuito sempre più frequente nelle case e nelle auto di molte famiglie italiane: bambine sotto gli ott…"
+      "url": "https://www.orizzontescuola.it/cosa-si-impara-in-una-classe-davvero-inclusiva-la-risposta-di-ianes-piu-empatia-meno-catena-di-montaggio-la-scuola-giusta-non-misura-solo-le-medie-ma-chi-lascia-indietro/",
+      "summary": "Per molto tempo la scuola si è raccontata una storia rassicurante: avendo abolito le classi differenziali e aperto le porte di ogni aula agli alunni con disabilità, il traguardo dell’inclusione poteva considerarsi raggiunto. È una conquist…"
     },
     {
-      "id": "news_1aeb8ee91aaf",
-      "title": "Basta etichette negli scrutini, Galiano smonta il cliché della scuola: “È intelligente ma non si applica è solo la formula più pigra dei consigli di classe”",
+      "id": "news_b6718c112902",
+      "title": "L’indennità di direzione dei DSGA e il trattamento economico degli assistenti amministrativi che sostituiscono il DSGA. Con 3 documenti da scaricare",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/basta-etichette-negli-scrutini-galiano-smonta-il-cliche-della-scuola-e-intelligente-ma-non-si-applica-e-solo-la-formula-piu-pigra-dei-consigli-di-classe/",
-      "summary": "\"È intelligente, ma non si applica\". È la frase più longeva, più trasversale e probabilmente più comoda della scuola. La si ritrova nei verbali degli anni Ottanta, nelle pagelle dei nostri genitori e, puntuale, nei giudizi di fine quadrime…"
+      "url": "https://www.orizzontescuola.it/lindennita-di-direzione-dei-dsga-e-il-trattamento-economico-degli-assistenti-amministrativi-che-sostituiscono-il-dsga-con-3-documenti-da-scaricare/",
+      "summary": "Quanto spetta all’assistente amministrativo che sostituisce il DSGA? Come si calcolano la parte fissa e quella variabile dell’indennità di direzione? Quali sono gli incrementi economici previsti dal 1° gennaio 2027? Chi deve pagare i compe…"
     },
     {
-      "id": "news_4946e35f6dec",
-      "title": "Violenza giovanile, CNDDU: “Non sempre è una richiesta di aiuto, serve responsabilizzare i ragazzi”. Proposta a Valditara una garanzia nazionale educativa dal 2027/28",
+      "id": "news_306eb2241dba",
+      "title": "Ansia durante le interrogazioni, aiutare gli studenti ad autovalutarsi. I piccoli accorgimenti suggeriti dalla psicoterapeuta",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/violenza-giovanile-cnddu-non-sempre-e-una-richiesta-di-aiuto-serve-responsabilizzare-i-ragazzi-proposta-a-valditara-una-garanzia-nazionale-educativa-dal-2027-28/",
-      "summary": "La violenza tra adolescenti non può essere ricondotta esclusivamente al disagio giovanile o alla difficoltà di gestire le emozioni. In alcuni casi, i comportamenti aggressivi rappresentano scelte consapevoli, finalizzate a ottenere riconos…"
+      "url": "https://www.orizzontescuola.it/ansia-durante-le-interrogazioni-aiutare-gli-studenti-ad-autovalutarsi-i-piccoli-accorgimenti-suggeriti-dalla-psicoterapeuta/",
+      "summary": "Ne ha parlato Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, il format di Orizzonte Scuola condotto da Francesco Bunetto."
     },
     {
-      "id": "news_317bf8e8b60d",
-      "title": "Graduatorie ATA terza fascia, ecco i requisiti per profilo",
+      "id": "news_ef36e500703c",
+      "title": "“Nessun algoritmo può amare un libro al posto di un professore”, Recalcati: “L’aula non è un magazzino di nozioni, ma il luogo in cui si accende il desiderio di sapere”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/graduatorie-ata-terza-fascia-ecco-i-requisiti-per-profilo/",
-      "summary": "In attesa del nuovo bando 2027, un riepilogo di tutti i requisiti necessari per iscriversi nelle graduatorie di terza fascia ATA e iniziare a lavorare nelle scuole."
+      "url": "https://www.orizzontescuola.it/nessun-algoritmo-puo-amare-un-libro-al-posto-di-un-professore-recalcati-laula-non-e-un-magazzino-di-nozioni-ma-il-luogo-in-cui-si-accende-il-desiderio-di-sapere/",
+      "summary": "Fate un esperimento mentale molto semplice: pensate a una materia che alle superiori vi sembrava insopportabile e poi chiedetevi se, a distanza di anni, vi ricordiate ancora il capitolo del manuale che stavate studiando. L'articolo “Nessun…"
     },
     {
-      "id": "news_e06d61a6d179",
-      "title": "“Nessuno è riducibile alla propria media aritmetica”, Lancini: “Smettere di chiedere solo quanto hai preso”. L’appello per una scuola capace di ascoltare",
+      "id": "news_3426c0773df4",
+      "title": "Riforma istituti tecnici, nascono i licei tecnologici ma resta la didattica per competenze. Come cambiano i percorsi quinquennali e quadriennali 4+2",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/nessuno-e-riducibile-alla-propria-media-aritmetica-lancini-smettere-di-chiedere-solo-quanto-hai-preso-lappello-per-una-scuola-capace-di-ascoltare/",
-      "summary": "Ci sono adolescenti che non sbattono le porte, non urlano, non fanno scenate in cucina e nemmeno portano a casa note sul registro. Al contrario, spesso sono educati, silenziosi, bravissimi a rispondere «tutto bene» ogni volta che un adulto…"
+      "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-nascono-i-licei-tecnologici-ma-resta-la-didattica-per-competenze-come-cambiano-i-percorsi-quinquennali-e-quadriennali-42/",
+      "summary": "Ne ha parlato Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre , dedicata all'esame delle bozze dei decreti ministeriali sulla riforma degli istituti tecnici. L'articolo…"
     },
     {
-      "id": "news_5d7eca350bba",
-      "title": "Pellai e i regali tech sotto l’albero: “Un telefono a dieci anni non è un giocattolo, è un mondo senza porte”",
+      "id": "news_ce3d942791a7",
+      "title": "“Chiedere aiuto per un ragazzo non è una sconfitta”, Vicari: “Cari docenti non vi si chiede di fare gli psicologi, ma di non voltarvi dall’altra parte”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-26",
-      "url": "https://www.orizzontescuola.it/pellai-e-i-regali-tech-sotto-lalbero-un-telefono-a-dieci-anni-non-e-un-giocattolo-e-un-mondo-senza-porte/",
-      "summary": "Il 26 dicembre, passata l’euforia dei pacchi scartati la sera prima, in moltissime case fa la sua comparsa un silenzio nuovo: non quello della noia o del riposo, ma quello assorto di chi fissa uno schermo luminoso appena tirato fuori dalla…"
+      "url": "https://www.orizzontescuola.it/chiedere-aiuto-per-un-ragazzo-non-e-una-sconfitta-vicari-cari-docenti-non-vi-si-chiede-di-fare-gli-psicologi-ma-di-non-voltarvi-dallaltra-parte/",
+      "summary": "Per chi ci lavora ogni giorno, una scuola ha un’acustica inconfondibile: il vociare nei corridoi all’ingresso, lo stridio delle sedie sul pavimento, il brusio basso durante i compiti in classe, l’esplosione improvvisa delle dieci e mezzo p…"
+    },
+    {
+      "id": "news_660e18944b80",
+      "title": "Nuove Indicazioni Nazionali per i licei in vigore dal 2027? Il Consiglio di Stato ha dato il via libera, Valditara può firmare il regolamento",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-26",
+      "url": "https://www.tecnicadellascuola.it/nuove-indicazioni-nazionali-per-i-licei-in-vigore-dal-2027-il-consiglio-di-stato-ha-dato-il-via-libera-valditara-puo-firmare-il-regolamento",
+      "summary": "Via libera del Consiglio di Stato al regolamento che detta le nuove Indicazioni nazionali per i licei: la decisione è arrivata a fine novembre scorso. Si tratta dei programmi scolastici che dall’anno scolastico 2027/28 entreranno in vigore…"
+    },
+    {
+      "id": "news_a48a60705120",
+      "title": "Scuola, personale Ata trattato malissimo: tanto lavoro extra, i più bassi stipendi della Pa, niente buoni pasto, continui tagli e precarietà – VIDEO intervista a Santoro (Flc-Cgil)",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-26",
+      "url": "https://www.tecnicadellascuola.it/scuola-personale-ata-trattato-malissimo-tanto-lavoro-extra-i-piu-bassi-stipendi-della-pa-niente-buoni-pasto-continui-tagli-e-precarieta-video-intervista-a-santoro-cgil",
+      "summary": "I problemi del personale amministrativo, tecnico e ausiliario della scuola sono innumerevoli. E con gli anni si stanno ampliando. ‘La Tecnica della Scuola’ ne ha parlato con Anna Maria Santoro, storica conoscitrice del personale Ata e resp…"
+    },
+    {
+      "id": "news_b3ef1e086ef9",
+      "title": "Scuole di montagne e dei piccoli paesi: il caso del Piemonte è emblematico ma non unico",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-26",
+      "url": "https://www.tecnicadellascuola.it/scuole-di-montagne-e-dei-piccoli-paesi-il-caso-del-piemonte-e-emblematico-ma-non-unico",
+      "summary": "In Piemonte oltre quattro Comuni montani su dieci non hanno una scuola statale. Sono 192 su 473, pari al 40,6%: una percentuale che supera di oltre il doppio la media nazionale della montagna (19,6%) e rappresenta il dato più alto del Nord…"
     },
     {
       "id": "news_cb0f69af4a42",
@@ -407,33 +434,6 @@
       "summary": ""
     },
     {
-      "id": "news_6cf4fca7f712",
-      "title": "Riflettere insieme sui fenomeni migratori: una esperienza di vita",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.tecnicadellascuola.it/riflettere-insieme-sui-fenomeni-migratori-una-esperienza-di-vita",
-      "summary": "È stata davvero una preziosa esperienza umana quella vissuta nei giorni scorsi nelle classi seconde della nostra scuola, animata dagli operatori di un’associazione impegnata nell’accoglienza, che hanno guidato gli studenti in un approfondi…"
-    },
-    {
-      "id": "news_223bad0ac8d9",
-      "title": "Entra pienamente in vigore dal prossimo 1° gennaio il D.Lgs. 62/2024, con il suo “progetto divita”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.tecnicadellascuola.it/entra-pienamente-in-vigore-dal-prossimo-1-gennaio-il-d-lgs-62-2024-con-il-suo-progetto-divita",
-      "summary": "Ogni volta che una riforma entra a regime, il rischio per chi lavora a scuola è lo stesso: osservare il cambiamento dall’altezza delle circolari, dei modelli da compilare e delle sigle ministeriali, perdendo di vista ciò che accade quando…"
-    },
-    {
-      "id": "news_db7a3485cc9b",
-      "title": "Docenti precari, doppio canale da GpS ok ma ci sono anche tutti gli idonei: servono soldi per un piano straordinario di stabilizzazione da 200mila candidati – VIDEO",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-24",
-      "url": "https://www.tecnicadellascuola.it/docenti-precari-doppio-canale-da-gps-ok-ma-ci-sono-anche-tutti-gli-idonei-sallunghi-la-coperta-e-avvii-un-piano-straordinario-di-stabilizzazione-per-200mila-candidati-video",
-      "summary": "‘La Tecnica della Scuola’ ha incontrato Luigi Sofia, docente precario della scuola secondaria: “In Italia – ha detto ai nostri microfoni nel corso di un presidio della Flc-Cgil davanti a Montecitorio contro la Manovra 2027 – ci sono miglia…"
-    },
-    {
       "id": "news_56248446e431",
       "title": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
       "source_name": "Il Sole 24 Ore",
@@ -459,6 +459,24 @@
       "published_at": "2026-12-23",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-mobile-entra-nel-vivo-al-via-la-campagna-pubblicitaria.html",
       "summary": ""
+    },
+    {
+      "id": "news_b3bc48fea1e5",
+      "title": "De Matteis: premio di risultato fino a 3170 euro l’anno per ciascun dipendente",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-22",
+      "url": "https://www.ilsole24ore.com/art/de-matteis-premio-risultato-fino-3170-euro-l-anno-ciascun-dipendente-AJibuWuC",
+      "summary": "L’impresa irpina che produce pasta ha siglato con i sindacati il nuovo integrativo che premia le competenze e riconosce flessibilità e disconnessione"
+    },
+    {
+      "id": "news_a7ce4bb4b736",
+      "title": "Tv, la sfida per conquistare il pubblico passa da informazione e dirette",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-22",
+      "url": "https://www.ilsole24ore.com/art/tv-sfida-conquistare-pubblico-passa-informazione-e-dirette-AJ3XTluC",
+      "summary": "Per venticinque volte quest’anno più di dieci milioni di italiani si sono messi davanti al televisore a guardare la pubblicità. Succedeva nelle cinque sere di Sanremo (programma leader di ascolti..."
     },
     {
       "id": "news_cd201f0e21d4",
