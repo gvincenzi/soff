@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-27T14:42:53Z",
-  "count": 607,
+  "generated_at": "2026-12-27T22:32:20Z",
+  "count": 606,
   "sources": [
     "CercoLavoro",
     "Emeis Italia",
     "Gazzetta Ufficiale S4",
     "IProgrammatori.it",
     "InfoBandi CSVnet",
-    "Jobicy",
     "LavoroPerTe Emilia-Romagna",
     "Remotive",
     "RomaLavora",
@@ -1653,20 +1652,6 @@
       "source_name": "CercoLavoro",
       "source_type": "RSS",
       "summary": "Responsabilità Pianificare e gestire le attività per garantire l'implementazione del lavoro standard nelle linee di produzione. Monitorare e analizzare i processi produttivi, i KPI e i costi. Fornire supporto tecnico e formazione ai team d…"
-    },
-    {
-      "id": "jobicy_172107",
-      "title": "Community Field Strategist - Ireland",
-      "organization": "Huntress",
-      "location": "Europe",
-      "remote": true,
-      "category": "Lavoro Remoto / Tech",
-      "published_at": "2026-12-27",
-      "expires_at": "",
-      "url": "https://jobicy.com/jobs/172107-community-field-strategist-ireland-3",
-      "source_name": "Jobicy",
-      "source_type": "API",
-      "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people wh…"
     },
     {
       "id": "rss_a1d4c6ca6abc",
