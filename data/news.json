@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T22:32:20Z",
-  "count": 97,
+  "generated_at": "2026-12-28T17:59:00Z",
+  "count": 103,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -12,373 +12,436 @@
   ],
   "news": [
     {
-      "id": "news_77390e240de1",
+      "id": "news_d3aee89647fa",
+      "title": "Prezzo del gas oltre 66 euro con temperature più fredde nei prossimi giorni",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html",
+      "summary": "I contratti Ttf ad Amsterdam crescono del 3,78 per cento"
+    },
+    {
+      "id": "news_c3060001bd87",
+      "title": "Istat, Italia al decimo posto in Ue per costo del lavoro e retribuzione lorda",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/istat-italia-al-decimo-posto-in-ue-per-costo-del-lavoro-e-retribuzione-lorda_84f222fb-3580-45bf-96be-d361379ba739.html",
+      "summary": "30,1 euro costo del lavoro orario con esclusione dei costi intermedi"
+    },
+    {
+      "id": "news_75207a92e8a3",
+      "title": "Istat, nel 2024 costo del lavoro medio orario a 30,5 euro",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/istat-nel-2024-costo-del-lavoro-medio-orario-a-305-euro_49369309-b7b0-411e-b6c3-c0ca877d3a98.html",
+      "summary": "Costo medio annuale per dipendente a 46.502 euro"
+    },
+    {
+      "id": "news_f139250485d8",
+      "title": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html",
+      "summary": "I contratti future sul mese di gennaio guadagnano l'1,4%"
+    },
+    {
+      "id": "news_1f7270db42f9",
+      "title": "Il gas si mantiene sotto i 64 euro sulla piazza Ttf di Amsterdam",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-si-mantiene-sotto-i-64-euro-sulla-piazza-ttf-di-amsterdam_db71a22c-12dd-4cd1-b602-cce6cb6f53d1.html",
+      "summary": "I contratti future sul mese di gennaio cedono lo 0,5% a 63,5 euro al MWh"
+    },
+    {
+      "id": "news_493fb4bc047f",
       "title": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
       "source_name": "ANSA Economia",
       "category": "Mercato del Lavoro",
-      "published_at": "2026-12-27",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
       "summary": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer"
     },
     {
-      "id": "news_660f754072f5",
-      "title": "Stipendio su conto cointestato, al Senato si punta alle modifiche: torna la gratuità e il cointestato resta ammesso su richiesta. Prevista anche educazione finanziaria",
+      "id": "news_8f637eeed79d",
+      "title": "Jesolo, discoteche aperte contro le feste abusive di Capodanno",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ilsole24ore.com/art/jesolo-discoteche-aperte-contro-feste-abusive-capodanno-AJhh5lyC",
+      "summary": "«Abbiamo già notizie dell’organizzazione di feste di Capodanno abusive: pericolo per i ragazzi e concorrenza sleale per i tanti che lavorano onestamente. Siamo pronti a denunciare alle forze dell’ordine». Franco..."
+    },
+    {
+      "id": "news_6296474f3892",
+      "title": "La struttura del costo del lavoro in Italia",
+      "source_name": "ISTAT Lavoro",
+      "category": "Dati & Statistiche",
+      "published_at": "2026-12-28",
+      "url": "https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/",
+      "summary": "Per le unità economiche con oltre 1.000 dipendenti, il costo del lavoro orario è pari in media a 34,9 euro, circa 11 euro in più di quello rilevato per le unità economiche con 10-49 dipendenti (23,8 euro)"
+    },
+    {
+      "id": "news_67eb2b003fdb",
+      "title": "Liguria, 400mila euro ai Comuni per il trasporto scolastico: i fondi arrivano a gennaio",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/stipendio-su-conto-cointestato-al-senato-si-punta-alle-modifiche-torna-la-gratuita-e-il-cointestato-resta-ammesso-su-richiesta-prevista-anche-educazione-finanziaria/",
-      "summary": "Nata con un consenso trasversale per tutelare l'autonomia economica dei lavoratori — in particolare delle donne — e trasformata in pochi giorni in un terreno di scontro sull'obbligatorietà e sui costi bancari. L'articolo Stipendio su conto…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/liguria-400mila-euro-ai-comuni-per-il-trasporto-scolastico-i-fondi-arrivano-a-gennaio/",
+      "summary": "A gennaio 2027 i Comuni della Liguria riceveranno 400mila euro per il trasporto scolastico, dall'infanzia alle medie. Lo fa sapere la Regione in un comunicato: i fondi, previsti con la legge di stabilità 2026, dovranno sostenere il servizi…"
     },
     {
-      "id": "news_97cdea2271aa",
-      "title": "Spoiler dall’altare alla Messa dei bambini: “Babbo Natale non esiste, Gesù sì”. E scoppia la rivolta dei genitori: “Educare alla fede significa anche saper rispettare i tempi”",
+      "id": "news_dd3465014a80",
+      "title": "Assistenza igienica agli alunni, Anief: i collaboratori scolastici non possono farsi carico di tutto senza organici, formazione e riconoscimento economico",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/spoiler-dallaltare-alla-messa-dei-bambini-babbo-natale-non-esiste-gesu-si-e-scoppia-la-rivolta-dei-genitori-educare-alla-fede-significa-anche-saper-rispettare-i-tempi/",
-      "summary": "C’era chi si aspettava una storia sul bue e l’asinello e chi si è ritrovato con il più brusco degli spoiler natalizi, servito direttamente dall’altare alle quattro e mezza del pomeriggio del 24 dicembre. L'articolo Spoiler dall’altare alla…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/assistenza-igienica-agli-alunni-anief-i-collaboratori-scolastici-non-possono-farsi-carico-di-tutto-senza-organici-formazione-e-riconoscimento-economico/",
+      "summary": "L'assistenza agli alunni nell'uso dei servizi igienici e nella cura dell'igiene personale rientra tra le mansioni dei collaboratori scolastici, e può comprendere anche la pulizia, il lavaggio degli alunni e il cambio dei pannolini. L'artic…"
     },
     {
-      "id": "news_992811612089",
-      "title": "Le professioni a rischio entro il 2032: impiegati amministrativi, cassieri, grafici e persino sviluppatori web. Quali lavori potrebbero essere ridimensionati dall’intelligenza art…",
+      "id": "news_0424879b23eb",
+      "title": "Ansia scolastica e comportamenti problematici, i bambini non sempre cercano volontariamente di attirare l’attenzione",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/le-professioni-a-rischio-entro-il-2032-impiegati-amministrativi-cassieri-grafici-e-persino-sviluppatori-web-quali-lavori-potrebbero-essere-ridimensionati-dallintelligenza-artificiale/",
-      "summary": "Secondo il Future of Jobs Report 2027 del World Economic Forum, entro il 2032 potrebbero scomparire complessivamente 128 milioni di posti di lavoro nelle professioni considerate dall'indagine, a fronte della creazione di 217 milioni di nuo…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/ansia-scolastica-e-comportamenti-problematici-i-bambini-non-sempre-cercano-volontariamente-di-attirare-lattenzione/",
+      "summary": "Secondo Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, questa interpretazione rischia di non cogliere il significato del disagio."
     },
     {
-      "id": "news_a21a40c4b341",
-      "title": "Stipendi, da gennaio nuovi aumenti fino a 56 euro per gli insegnanti e 59 euro per gli ATA, più indennità e una tantum. Anief: servono maggiori risorse",
+      "id": "news_02f1730646f7",
+      "title": "Emma Watson laureata a Oxford: “Essere solo una studentessa era un sogno per me”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/stipendi-da-gennaio-nuovi-aumenti-fino-a-56-euro-per-gli-insegnanti-e-59-euro-per-gli-ata-piu-indennita-e-una-tantum-anief-servono-maggiori-risorse/",
-      "summary": "Con lo stipendio di gennaio 2027 arriveranno nuovi incrementi retributivi per oltre un milione di docenti e lavoratori ATA. Si tratta dell'ultima tranche di aumenti prevista dal contratto collettivo nazionale Istruzione e Ricerca 2025-2027…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/emma-watson-laureata-a-oxford-essere-solo-una-studentessa-era-un-sogno-per-me/",
+      "summary": "Emma Watson ha completato il Master in scrittura creativa all'Università di Oxford. L'attrice, che ha 36 anni, lo ha annunciato sui social con una foto del giorno della laurea, e in un'intervista alla rivista The Shift ha detto di essere “…"
     },
     {
-      "id": "news_47d6b49ead83",
-      "title": "Conguaglio contributivo 2026, dall’INPS le istruzioni su versamenti e TFR. Scadenze fino al 31 marzo",
+      "id": "news_e193d4e51174",
+      "title": "Educatori scolastici: “Perché non possiamo gestire la classe quando manca il docente?”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/conguaglio-contributivo-2026-dallinps-le-istruzioni-su-versamenti-e-tfr-scadenze-fino-al-31-marzo/",
-      "summary": "Con la circolare n. 133 del 23 dicembre 2026, l'INPS fornisce le istruzioni per le operazioni di conguaglio dei contributi previdenziali e assistenziali relativi al 2026."
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/educatori-scolastici-perche-non-possiamo-gestire-la-classe-quando-manca-il-docente/",
+      "summary": "\"Non siamo degli scappati di casa, sappiamo gestire i bambini\". Con questo sfogo lucido e diretto, la pagina Instagram Lelucidell’educazione ha riportato al centro dell’attenzione una delle contraddizioni più evidenti della scuola inclusiv…"
     },
     {
-      "id": "news_41da6b81349e",
-      "title": "Concorso New Design 2026/27 per gli studenti dei licei artistici: architettura e design per la Generazione Alfa. Adesioni entro il 15 gennaio",
+      "id": "news_b0b461e893b9",
+      "title": "Iscrizioni scuola 2027/28 in Trentino, domande dal 19 gennaio al 16 febbraio: orari, documenti per DSA e disabilità e criteri per le classi. CIRCOLARE",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/concorso-new-design-2026-27-per-gli-studenti-dei-licei-artistici-architettura-e-design-per-la-generazione-alfa-adesioni-entro-il-15-gennaio/",
-      "summary": "Con nota del 23 dicembre, il Ministero dell'Istruzione e del Merito comunica l'avvio della XV edizione del concorso New Design, rivolto agli studenti del terzo, quarto e quinto anno di tutti gli indirizzi dei licei artistici statali e pari…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-28-in-trentino-domande-entro-il-16-febbraio-orari-documenti-per-dsa-e-disabilita-e-criteri-per-le-classi-circolare/",
+      "summary": "Cambia la scadenza per le iscrizioni all'anno scolastico 2027/2028 nella Provincia autonoma di Trento. Le famiglie potranno presentare domanda dalle ore 8:00 del 19 gennaio alle ore 17:00 del 16 febbraio 2027, anziché entro il 15 febbraio,…"
     },
     {
-      "id": "news_c86a118ce335",
-      "title": "Anno di prova 2026/27, formazione, tutoraggio e portfoglio: cosa devono fare i neoassunti. QUESTION TIME con Vulcano (FLC Cgil) LIVE Lunedì 28 dicembre alle 14:30",
+      "id": "news_6f3fc73824d5",
+      "title": "ATA, una tantum e aumenti a gennaio, terza fascia e CIAD nel 2027. QUESTION TIME con Dal Pino (ANIEF) LIVE Martedì 29 dicembre alle 15:00",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/anno-di-prova-2026-27-formazione-tutoraggio-e-portfoglio-cosa-devono-fare-i-neoassunti-question-time-con-vulcano-flc-cgil-live-lunedi-28-dicembre-alle-1430/",
-      "summary": "Con la nota del 15 dicembre, il Ministero dell'Istruzione e del Merito ha fornito le indicazioni sulle attività formative per il personale docente in periodo di formazione e prova nell'anno scolastico 2026/2027, compresi gli insegnanti di…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/ata-una-tantum-e-aumenti-a-gennaio-terza-fascia-e-ciad-nel-2027-question-time-con-dal-pino-anief-live-martedi-29-dicembre-alle-1500/",
+      "summary": "Il 2026 si chiude per il personale ATA con la firma della parte economica del CCNL Istruzione e Ricerca 2025-2027 e con una tornata di immissioni in ruolo che ha coperto quasi interamente il contingente autorizzato. Il 2027 si apre con gli…"
     },
     {
-      "id": "news_6a6adcf06952",
-      "title": "100 migliori scienziate del mondo, l’Italia piazza 13 ricercatrici: più del doppio di Spagna, Regno Unito e India. Davanti ci sono solo gli Stati Uniti",
+      "id": "news_a83b30f2ca39",
+      "title": "Studiare informatica conviene ancora? Crescono gli specialisti di intelligenza artificiale e sicurezza informatica, diminuiscono gli sviluppatori web e i collaudatori di software",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/100-migliori-scienziate-del-mondo-litalia-piazza-13-ricercatrici-piu-del-doppio-di-spagna-regno-unito-e-india-davanti-ci-sono-solo-gli-stati-uniti/",
-      "summary": "Tra i più di 6 milioni di ricercatori censiti dall'AD Scientific Index, una piattaforma internazionale che classifica gli scienziati in base all'impatto delle loro pubblicazioni, sono state selezionate le 100 donne con i punteggi più alti.…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/studiare-informatica-conviene-ancora-crescono-gli-specialisti-di-intelligenza-artificiale-e-sicurezza-informatica-diminuiscono-gli-sviluppatori-web-e-i-collaudatori-di-software/",
+      "summary": "Il Future of Jobs Report 2027 del World Economic Forum delinea uno scenario nel quale, all'interno dello stesso settore, convivono professioni con prospettive di forte crescita e altre maggiormente esposte all'automazione. L'articolo Studi…"
     },
     {
-      "id": "news_588180fb3cba",
-      "title": "Percorsi abilitanti da 30 CFU per triennalisti, selezione per titoli solo se le domande superano i posti. Pillole di Question Time",
+      "id": "news_335c1a8f5184",
+      "title": "Asili nido e scuole dell’infanzia, in Valle d’Aosta 767mila euro per edifici più sicuri, arredi e aiuti alle famiglie: i Comuni possono fare domanda entro il 22 febbraio 2027",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/percorsi-abilitanti-da-30-cfu-per-triennalisti-selezione-per-titoli-solo-se-le-domande-superano-i-posti-pillole-di-question-time/",
-      "summary": "Nel Question Time del 27 novembre 2026 su Orizzonte Scuola, condotto da Andrea Carlino con la partecipazione di Sonia Cannas, docente ed esperta in normativa scolastica, è stato affrontato anche il tema dell’accesso ai percorsi abilitanti…"
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/asili-nido-e-scuole-dellinfanzia-in-valle-daosta-767mila-euro-per-edifici-piu-sicuri-arredi-e-aiuti-alle-famiglie-i-comuni-possono-fare-domanda-entro-il-22-febbraio-2027/",
+      "summary": "La Valle d'Aosta ha oltre 767mila euro da destinare ai servizi per i bambini da zero a sei anni. La Giunta regionale ha difatti approvato i criteri per programmare gli interventi del 2026. L'articolo Asili nido e scuole dell’infanzia, in V…"
     },
     {
-      "id": "news_595520fcdd3a",
-      "title": "Il burnout dei docenti nasce dalla routine, non da mancanza di resilienza: “Il lavoro che non finisce mai e ci segue fino a casa”. Uno studio internazionale",
+      "id": "news_4579e5287abd",
+      "title": "Assunzioni 2027 da GPS, i posti residui si conosceranno soltanto ad agosto. Domanda “al buio”, niente mini call veloce e possibili scorrimenti ripetuti",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.orizzontescuola.it/il-burnout-dei-docenti-nasce-dalla-routine-non-da-mancanza-di-resilienza-il-lavoro-che-non-finisce-mai-e-ci-segue-fino-a-casa-uno-studio-internazionale/",
-      "summary": "Non è la mancanza di resilienza individuale, ma l'accumulo quotidiano di ore di programmazione sottratte, cambi di orario improvvisi e carichi amministrativi a spingere i docenti verso il burnout."
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/assunzioni-2027-da-gps-i-posti-residui-si-conosceranno-soltanto-ad-agosto-domanda-al-buio-niente-mini-call-veloce-e-possibili-scorrimenti-ripetuti/",
+      "summary": "Ne ha parlato Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino, a seguito dell'informativa ministeriale sul nuovo sistema di reclutamento.…"
     },
     {
-      "id": "news_36d119565b97",
-      "title": "Contratto scuola 2025/2027, firma all’inizio dell’anno? Ecco quando sarà il prossimo incontro",
+      "id": "news_914d1d997938",
+      "title": "Il futuro sta tutto nei mestieri introvabili",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/contratto-scuola-2025-2027-firma-allinizio-del-2027-ecco-quando-sara-il-prossimo-incontro",
-      "summary": "Rinnovo contratto scuola 2025/2027, si continua con la parte normativa dopo la firma definitiva della parte economica dello scorso 1° luglio. Il primo incontro in merito, tra Aran e sindacati, si è svolto il 12 maggio, il 22 luglio si è sv…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/il-futuro-sta-tutto-nei-mestieri-introvabili",
+      "summary": "Sono mestieri richiesti, preziosi, fruttuosi. Beato chi è in possesso delle competenze adeguate per poterli svolgere! Fortunato lui, anche perché, in realtà, non sembra (dalle statistiche ufficiali) che siano in molti a possedere le abilit…"
     },
     {
-      "id": "news_7c47d90c8d6e",
-      "title": "Concorso docenti 2027, come compilare la domanda – VIDEO TUTORIAL",
+      "id": "news_14bb403cc2b4",
+      "title": "Programmare gli acquisti scolastici per il 2027: metodo, codice dei contratti e raccordo con il bilancio",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-come-compilare-la-domanda-video-tutorial-3",
-      "summary": "Fino alle 23.59 del 30 dicembre è possibile presentare le domande di partecipazione ai concorsi per docenti 2027. I posti sono 7668 per infanzia e primaria e 6200 per la secondaria di primo e secondo grado di posto comune. Al video tutoria…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/programmare-gli-acquisti-scolastici-per-il-2027-metodo-codice-dei-contratti-e-raccordo-con-il-bilancio",
+      "summary": "In un’istituzione scolastica, la qualità della gestione negoziale si misura prima ancora della pubblicazione di un avviso o dell’invio di un ordine: si gioca nella capacità di programmare per tempo i fabbisogni. Impostare già nelle settima…"
     },
     {
-      "id": "news_dc2607e2e826",
-      "title": "Iscrizioni scolastiche degli alunni adottati, le procedure a tutela della riservatezza: indicazioni per l’a.s. 2027/28",
+      "id": "news_65d845721633",
+      "title": "Una tantum Ata gennaio 2027: a chi spetta e a quanto ammonta",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-degli-alunni-adottati-le-procedure-a-tutela-della-riservatezza-indicazioni-per-la-s-2027-28",
-      "summary": "La tutela della riservatezza dei minori assume particolare rilievo nelle operazioni di iscrizione scolastica degli alunni che sono stati adottati o che si trovano in fase di preadozione. La Nota prot. n. 222952 del 22 dicembre 2026 conferm…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/una-tantum-ata-gennaio-2027-a-chi-spetta-e-a-quanto-ammonta",
+      "summary": "Stipendi personale scolastico gennaio 2027: come previsto dalla firma della parte economica del Contratto Scuola 2025/2027 il personale Ata avrà aumenti, come riporta Anief, tra i 25,90 euro (i collaboratori scolastici ad inizio carriera)…"
     },
     {
-      "id": "news_baafc553fb5b",
-      "title": "Ho una laurea del vecchio ordinamento: come verifico se posso insegnare?",
+      "id": "news_358663fc1c12",
+      "title": "Nidi e infanzia, in Valle d’Aosta arriva un finanziamento da 767mila euro",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/ho-una-laurea-del-vecchio-ordinamento-come-verifico-se-posso-insegnare",
-      "summary": "Per accedere all’insegnamento nella scuola pubblica italiana, bisogna possedere titolo di studio specifico per l’ordine o grado di scuola in cui si intende insegnare. In buona sostanza il requisito per accedere all’insegnamento è il titolo…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/nidi-e-infanzia-in-valle-daosta-arriva-un-finanziamento-da-767mila-euro",
+      "summary": "Più continuità tra asilo nido e scuola dell’infanzia, aiuti alle famiglie ed edifici più sicuri. La Giunta regionale della Valle d’Aosta ha approvato i criteri per programmare gli interventi a favore del sistema integrato zero-sei anni, ci…"
     },
     {
-      "id": "news_27b1ce785753",
-      "title": "Congedo parentale all’80% e al 30%, in quale ordine fruire dei mesi spettanti: circolare INPS",
+      "id": "news_1a418abb79cb",
+      "title": "Voto fuori sede 2027, opportunità per docenti e personale ATA fuori regione: domanda al Comune di domicilio entro il 31 dicembre 2026",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/congedo-parentale-all80-e-al-30-in-quale-ordine-fruire-dei-mesi-spettanti-circolare-inps",
-      "summary": "Con la circolare n. 130 del 23 dicembre 2026, l’INPS interviene sulle modalità di fruizione dei periodi indennizzabili di congedo parentale, precisando l’ordine in cui ciascun genitore può accedere ai mesi spettanti. La ripartizione dei no…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/voto-fuori-sede-2027-opportunita-per-docenti-e-personale-ata-fuori-regione-domanda-al-comune-di-domicilio-entro-il-31-dicembre-2026",
+      "summary": "La legge 180 del 9 ottobre 2026 ha introdotto la possibilità di votare fuori sede per i cittadini che, per diversi motivi, si trovano domiciliati in una Regione diversa da quella di residenza. Docenti e personale ATA che lavorano lontano d…"
     },
     {
-      "id": "news_b5294f345339",
-      "title": "Bocciatura dopo le prove di recupero, esiti non comunicati e contestazioni sul PDP: famiglia fa ricorso al TAR",
+      "id": "news_3a7047a47e2d",
+      "title": "Insegna per tre mesi in un liceo, ma non riceve lo stipendio: “Impossibile emetterlo per mancanza di fondi”. Il caso",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/bocciatura-dopo-le-prove-di-recupero-esiti-non-comunicati-e-contestazioni-sul-pdp-famiglia-fa-ricorso-al-tar",
-      "summary": "La mancata comunicazione degli esiti delle prove di recupero dei debiti formativi e il rispetto delle misure previste dal Piano didattico personalizzato (PDP) sono al centro dell’ordinanza n. 5757 del 21 dicembre 2026 del TAR Lombardia, Se…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/insegna-per-tre-mesi-in-un-liceo-ma-non-riceve-lo-stipendio-impossibile-emetterlo-per-mancanza-di-fondi-il-caso",
+      "summary": "Insegnare per mesi senza ricevere lo stipendio. E senza comprenderne la ragione, cosa che forse è persino peggiore. È il caso di un giovane docente nella scuola superiore di secondo grado, che da dodici settimane non vede retribuita la sup…"
     },
     {
-      "id": "news_69d7a88394c1",
-      "title": "Iscrizioni scolastiche 2027/2028 degli alunni con disabilità e DSA: quali documenti presentare?",
+      "id": "news_3ad0186d5cad",
+      "title": "L’assistenza agli alunni nei servizi igienici rientra tra le mansioni dei collaboratori scolastici. Anief: “Non possono fare tutto da soli”",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-2027-2028-degli-alunni-con-disabilita-e-dsa-quali-documenti-presentare",
-      "summary": "Per gli alunni e gli studenti con disabilità o disturbi specifici di apprendimento (DSA), la presentazione della domanda di iscrizione deve essere accompagnata dagli adempimenti documentali necessari per garantire l’attivazione delle misur…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/lassistenza-agli-alunni-nei-servizi-igienici-rientra-tra-le-mansioni-dei-collaboratori-scolastici-anief-non-possono-fare-tutto-da-soli",
+      "summary": "L’assistenza agli alunni nei servizi igienici e nell’igiene personale rientra tra le mansioni dei collaboratori scolastici e può comprendere pulizia, lavaggio e cambio dei pannolini. Lo ribadisce un orientamento applicativo dell’ARAN del n…"
     },
     {
-      "id": "news_23c1af87b2c7",
-      "title": "Carta Docente 2027, altro Natale senza bonus: ma quando verrà sbloccata?",
+      "id": "news_bc2777f3c9cb",
+      "title": "Stipendio docenti gennaio 2027, quando sarà visibile l’importo con gli aumenti? E quando verrà accreditato? Le date di NoiPa",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/carta-docente-2027-5",
-      "summary": "Il residuo della Carta Docente è stato finalmente attivato martedì 15 settembre: sono stati resi disponibili i residui relativi all’anno scolastico 2025/2026 e gli importi riconosciuti ai beneficiari di sentenze. Le previsioni In molti si…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/stipendio-docenti-gennaio-2027-2",
+      "summary": "Stipendio docenti gennaio 2027, domani, 29 dicembre 2026, alle ore 14:00, è prevista su NoiPA l’emissione ordinaria che dovrebbe includere gli aumenti previsti in seguito alla firma della parte economica del Contratto Scuola 2025/2027. Dom…"
     },
     {
-      "id": "news_17ad2434a681",
-      "title": "PEI e verbali del GLO, la scuola deve garantire ai genitori l’accesso agli atti",
+      "id": "news_6a09a76fdafc",
+      "title": "L’addio al 16enne accoltellato a Milano: la bara bianca portata dai compagni di scuola",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/pei-e-verbali-del-glo-la-scuola-deve-garantire-ai-genitori-laccesso-agli-atti",
-      "summary": "La scuola non può negare ai genitori l’accesso ai PEI e ai verbali delle riunioni del Gruppo di lavoro operativo per l’inclusione (GLO) per il solo fatto che i Piani educativi individualizzati siano già stati sottoscritti dalla famiglia. L…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/laddio-al-16enne-accoltellato-a-milano-la-bara-bianca-portata-dai-compagni-di-scuola",
+      "summary": "A Milano l’ultimo saluto al 16enne ucciso con una coltellata la sera dell’8 dicembre si è trasformato in un grande abbraccio. La bara bianca è arrivata alla chiesa di Santa Maria del Rosario portata in spalla dai compagni di scuola, tra la…"
     },
     {
-      "id": "news_ec886863bdd5",
-      "title": "Iscrizioni scolastiche in eccedenza, quali criteri possono adottare le scuole: vietata la precedenza in base all’ordine di arrivo delle domande",
+      "id": "news_425dbc437475",
+      "title": "Bullismo a scuola, alunno di una primaria ottiene risarcimento, ma ridotto del 20% perché ha reagito alle aggressioni",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-in-eccedenza-quali-criteri-possono-adottare-le-scuole-vietata-la-precedenza-in-base-allordine-di-arrivo-delle-domande",
-      "summary": "La disponibilità di posti nelle scuole può risultare insufficiente rispetto al numero delle domande di iscrizione ricevute. Anche per l’a.s. 2027/2028 il Ministero dell’Istruzione e del Merito, con la Nota prot. n. 222952 del 22 dicembre 2…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/bullismo-a-scuola-alunno-di-una-primaria-ottiene-risarcimento-ma-ridotto-del-20-perche-ha-reagito-alle-aggressioni",
+      "summary": "Risarcimento per gli episodi di bullismo subiti a scuola, sì, ma con una riduzione per aver reagito. È la vicenda di uno studente di una scuola primaria dell’hinterland milanese, che secondo Open è stato indennizzato per le violenze di cui…"
     },
     {
-      "id": "news_43e7399e3d77",
-      "title": "Colloqui con i genitori e 40+40 ore: il dirigente non può escludere i ricevimenti generali, ecco cosa prevede l’articolo 44 del CCNL scuola",
+      "id": "news_d0d4bac6f973",
+      "title": "Stipendio docenti gennaio 2027, ecco a quanto ammontano gli aumenti",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/colloqui-con-i-genitori-e-4040-ore-il-dirigente-non-puo-escludere-i-ricevimenti-generali-ecco-cosa-prevede-larticolo-44-del-ccnl-scuola",
-      "summary": "Un docente, nostro lettore, ci ha scritto per chiedere chiarimenti in merito alla possibilità di escludere i ricevimenti generali dei genitori dal monte ore annuale delle 40+40 ore di attività funzionali all’insegnamento. A disporlo è stat…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/stipendio-docenti-gennaio-2027",
+      "summary": "Con il nuovo anno si completa il quadro degli aumenti per il personale di scuola, università, ricerca e Afam. Da gennaio 2027 arriverà infatti l’ultima tranche degli incrementi stipendiali previsti dal CCNL “Istruzione e Ricerca” 2025-2027…"
     },
     {
-      "id": "news_56f21a4e5da4",
-      "title": "Come coinvolgere la classe? Il carisma c’entra poco: ecco le strategie da usare",
+      "id": "news_5d39a0b6de69",
+      "title": "Concorso docenti 2027, ecco i posti per regione – ALLEGATI PDF",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/come-coinvolgere-la-classe-il-carisma-centra-poco-ecco-le-strategie-da-usare",
-      "summary": "Coinvolgere una classe non è una questione di carisma o di talento innato. Eppure ai docenti si chiede continuamente di catturare l’attenzione, stimolare la curiosità e rendere gli studenti protagonisti. Ma con quali strumenti? La buona vo…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-posti-per-regione",
+      "summary": "Fino alle 23.59 del 30 dicembre è possibile presentare le domande di partecipazione ai concorsi per docenti 2027. Su InPa è stato pubblicato il relativo bando per quanto riguarda posti comuni e di sostegno di infanzia e primaria e un altro…"
     },
     {
-      "id": "news_4dd5be5f3c15",
-      "title": "Transizione digitale scuola 4.0, corsi di formazione per il personale: richiedi quello adatto al tuo istituto",
+      "id": "news_2bb8dc032f82",
+      "title": "Ricostruzione di carriera Istanze Online, domanda entro il 31 dicembre: chi può presentarla e come",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/transizione-digitale-scuola-4-0-corsi-di-formazione-per-il-personale-richiedi-quello-adatto-al-tuo-istituto",
-      "summary": "Con il recente Avviso pubblico prot. n. 274909 del 16 novembre 2026, il Ministero dell’Istruzione e del Merito (MIM) ha avviato la nuova fase di finanziamenti per gli anni scolastici 2026-2027, finalizzata a promuovere azioni di formazione…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/ricostruzione-di-carriera-istanze-online",
+      "summary": "La ricostruzione di carriera è un procedimento amministrativo che a seguito della riforma introdotta dal decreto 69 del 2023 convertito in legge n° 103 dello stesso anno, ha riscritto la valutazione del servizio pre ruolo per docenti e ATA…"
     },
     {
-      "id": "news_2092d9c8068f",
-      "title": "Ata terza fascia, aggiornamento nel 2027: la Ciad è uno dei requisiti, ottienila in tempo",
+      "id": "news_61461a35fa85",
+      "title": "Carta del docente, la Sicilia la estende alle scuole regionali: 500 euro all’anno",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/ata-terza-fascia-aggiornamento-nel-2027-la-ciad-e-uno-dei-requisiti-ottienila-in-tempo",
-      "summary": "Il prossimo aggiornamento delle graduatorie di terza fascia del personale ATA (Amministrativo, Tecnico e Ausiliario) è previsto per la primavera del 2027. Da queste graduatorie le scuole attingono per il conferimento delle supplenze tempor…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/carta-del-docente-la-sicilia-la-estende-alle-scuole-regionali-500-euro-allanno",
+      "summary": "Anche gli insegnanti delle scuole regionali siciliane avranno la loro Carta del docente. La novità arriva con la manovra finanziaria, al cui interno l’Assemblea regionale siciliana ha approvato l’emendamento a prima firma di Jose Marano, c…"
     },
     {
-      "id": "news_9a6b787f689c",
-      "title": "Intelligenza artificiale: come progettare lezioni efficaci senza delegare il ruolo del docente?",
+      "id": "news_a4086aa4519a",
+      "title": "Permessi orari fino a 10 ore annue, per il personale scolastico che ha figli con una invalidità pari o superiore al 74%",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-27",
-      "url": "https://www.tecnicadellascuola.it/intelligenza-artificiale-come-progettare-lezioni-efficaci-senza-delegare-il-ruolo-del-docente",
-      "summary": "L’intelligenza artificiale può diventare un’alleata preziosa nella preparazione delle lezioni, ma saperla utilizzare non significa accettare automaticamente ogni sua proposta. Per un docente, la vera sfida è capire come sfruttarne le poten…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/permessi-orari-fino-a-10-ore-annue-per-il-personale-scolastico-che-ha-figli-con-una-invalidita-pari-o-superiore-al-74",
+      "summary": "Una docente con un figlio minorenne con invalidità pari o superiore al 74% aveva chiesto un permesso orario di 4 ore, pari all’intera giornata del suo orario di lezione per esami strumentali prenotati per il figlio. La scuola non ha autori…"
     },
     {
-      "id": "news_660e18944b80",
-      "title": "Nuove Indicazioni Nazionali per i licei in vigore dal 2027? Il Consiglio di Stato ha dato il via libera, Valditara può firmare il regolamento",
+      "id": "news_e90ea6617345",
+      "title": "Attacco Cuba, Flc Cgil condanna l’aggressione degli Stati Uniti: “Vicini ai lavoratori che garantiscono il diritto all’istruzione”",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/nuove-indicazioni-nazionali-per-i-licei-in-vigore-dal-2027-il-consiglio-di-stato-ha-dato-il-via-libera-valditara-puo-firmare-il-regolamento",
-      "summary": "Via libera del Consiglio di Stato al regolamento che detta le nuove Indicazioni nazionali per i licei: la decisione è arrivata a fine novembre scorso. Si tratta dei programmi scolastici che dall’anno scolastico 2027/28 entreranno in vigore…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/attacco-cuba-flc-cgil-condanna-laggressione-degli-stati-uniti-vicini-ai-lavoratori-che-garantiscono-il-diritto-allistruzione",
+      "summary": "Ferma condanna per l’attacco militare sferrato dagli Stati Uniti contro Cuba e appello affinché siano mantenuti i servizi per la popolazione, a partire dall’istruzione e dalla sanità. È quanto scrive in una nota la Federazione Lavoratori d…"
     },
     {
-      "id": "news_a48a60705120",
-      "title": "Scuola, personale Ata trattato malissimo: tanto lavoro extra, i più bassi stipendi della Pa, niente buoni pasto, continui tagli e precarietà – VIDEO intervista a Santoro (Flc-Cgil)",
+      "id": "news_6d7efe8da21b",
+      "title": "Cedolino pensione gennaio 2027, importo più basso? Solo in alcuni casi, per gli altri dovrebbero scattare aumenti",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/scuola-personale-ata-trattato-malissimo-tanto-lavoro-extra-i-piu-bassi-stipendi-della-pa-niente-buoni-pasto-continui-tagli-e-precarieta-video-intervista-a-santoro-cgil",
-      "summary": "I problemi del personale amministrativo, tecnico e ausiliario della scuola sono innumerevoli. E con gli anni si stanno ampliando. ‘La Tecnica della Scuola’ ne ha parlato con Anna Maria Santoro, storica conoscitrice del personale Ata e resp…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/cedolino-pensione-gennaio-2027",
+      "summary": "Il Governo sta tagliando le pensioni? Niente di più falso. A dirlo la stessa presidente del Consiglio Giorgia Meloni, in un video pubblicato lo scorso 27 novembre sul suo profilo X. “Con questo Governo nessuna pensione è stata mai tagliata…"
     },
     {
-      "id": "news_b3ef1e086ef9",
-      "title": "Scuole di montagne e dei piccoli paesi: il caso del Piemonte è emblematico ma non unico",
+      "id": "news_9efa5bb7f78e",
+      "title": "Minacce di morte sulla lavagna contro una ragazza di tredici anni, il caso in una scuola media. Il papà: “Chi tace è complice”",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/scuole-di-montagne-e-dei-piccoli-paesi-il-caso-del-piemonte-e-emblematico-ma-non-unico",
-      "summary": "In Piemonte oltre quattro Comuni montani su dieci non hanno una scuola statale. Sono 192 su 473, pari al 40,6%: una percentuale che supera di oltre il doppio la media nazionale della montagna (19,6%) e rappresenta il dato più alto del Nord…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/minacce-di-morte-sulla-lavagna-contro-una-ragazza-di-tredici-anni-il-caso-in-una-scuola-media-il-papa-chi-tace-e-complice",
+      "summary": "Una scritta recante “minacce di morte”, in bella vista sulla lavagna. Destinataria, una ragazza di 13 anni, che frequenta una secondaria di primo grado ad Ascoli Piceno, nelle Marche. A riferire i fatti è Il Resto del Carlino, secondo cui…"
     },
     {
-      "id": "news_cb0f69af4a42",
-      "title": "Trasferimento di iscrizione e cambio di indirizzo scolastico, le procedure da seguire: nel primo biennio delle superiori il riorientamento è possibile entro il 31 gennaio",
+      "id": "news_50fe7a5b8c2e",
+      "title": "Manovra 2027, buono scuole paritarie di 1500 euro esteso fino al 2029: ecco come funziona",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/trasferimento-di-iscrizione-e-cambio-di-indirizzo-scolastico-le-procedure-da-seguire-nel-primo-biennio-delle-superiori-il-riorientamento-e-possibile-entro-il-31-gennaio",
-      "summary": "La scelta della scuola o dell’indirizzo di studi può essere modificata anche dopo il perfezionamento dell’iscrizione, nel rispetto delle condizioni previste dalla normativa e della disponibilità di posti. Con la Nota prot. n. 222952 del 22…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/manovra-2027-buono-scuole-paritarie-di-1500-euro-esteso-fino-al-2029-ecco-come-funziona",
+      "summary": "Manovra 2027, ci siamo: la Legge di Bilancio per il prossimo anno, com’è noto, deve essere convertita in legge entro il 31 dicembre. Il 21 dicembre è stata votata la fiducia al testo con 216 sì, 134 no e 4 astenuti; il via libera di Montec…"
     },
     {
-      "id": "news_86a987993853",
-      "title": "Educare alla pace, ai diritti umani e allo sviluppo sostenibile. L’Unesco pubblica tre guide perdocenti, studenti e società civile",
+      "id": "news_47d9fd4a7630",
+      "title": "Istruzione degli adulti 2027/2028, chi può iscriversi ai percorsi dei CPIA e ai corsi di secondo livello",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/educare-alla-pace-ai-diritti-umani-e-allo-sviluppo-sostenibile-lunesco-pubblica-tre-guide-perdocenti-studenti-e-societa-civile",
-      "summary": "Il 20 novembre 2023 i 194 Stati membri dell’UNESCO approvavano, nel corso della 42ª Conferenza generale, la nuova Raccomandazione sull’educazione alla pace, ai diritti umani, alla comprensione internazionale, alla cooperazione, alle libert…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/istruzione-degli-adulti-2027-2028-chi-puo-iscriversi-ai-percorsi-dei-cpia-e-ai-corsi-di-secondo-livello",
+      "summary": "I percorsi di istruzione degli adulti offrono la possibilità di conseguire titoli di studio, completare l’obbligo di istruzione e acquisire competenze linguistiche anche dopo l’interruzione del percorso scolastico ordinario. La Nota prot.…"
     },
     {
-      "id": "news_e0d68c4e16fa",
-      "title": "Dopo Natale, come vivere le feste senza l’ansia della perfezione: i consigli dello psicologo Belardo",
+      "id": "news_3b21086c306f",
+      "title": "Come insegnare meglio? Le pubblicazioni digitali della Tecnica della Scuola sono sfogliabili online, scopri piani e pacchetti",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/dopo-natale-come-vivere-le-feste-senza-lansia-della-perfezione-i-consigli-dello-psicologo-belardo",
-      "summary": "Passato il Natale, restano le giornate che portano a Capodanno e all’Epifania, tra inviti, tavolate e primi bilanci. Un periodo associato alla serenità, che può però diventare fonte di pressione emotiva. A indicare come attraversarlo con m…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/come-insegnare-meglio-le-pubblicazioni-digitali-della-tecnica-della-scuola-sono-sfogliabili-online-scopri-piani-e-pacchetti",
+      "summary": "Da oggi la formazione e l’aggiornamento per il mondo della scuola si arricchiscono di una nuova opportunità: è possibile sfogliare direttamente online le pubblicazioni digitali della Tecnica della Scuola. Questa novità nasce per offrire a…"
     },
     {
-      "id": "news_7de7e178af77",
-      "title": "Congedo parentale alternato a ferie e malattia, come si conteggiano le assenze: circolare INPS",
+      "id": "news_330cc3e18c7a",
+      "title": "Scuole migliori al mondo, premiato istituto brasiliano con sede in una favela: “Accoglie bambini in cerca di un futuro migliore”",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/congedo-parentale-alternato-a-ferie-e-malattia-come-si-conteggiano-le-assenze-circolare-inps",
-      "summary": "Con la circolare n. 130 del 23 dicembre 2026, l’INPS fornisce importanti chiarimenti sul computo del congedo parentale quando la sua fruizione si alterna a periodi di ferie, malattia o assenze ad altro titolo. L’effettiva ripresa del servi…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/scuole-migliori-al-mondo-premiato-istituto-brasiliano-con-sede-in-una-favela-accoglie-bambini-in-cerca-di-un-futuro-migliore",
+      "summary": "C’è una scuola brasiliana situata in una favela tra gli istituti migliori al mondo. La scuola GET IV Centenario di Rio de Janeiro, nel quartiere di Maré, ha vinto il premio World’s Best School nella categoria “superamento delle avversità”,…"
     },
     {
-      "id": "news_0c44be43dd8d",
-      "title": "Verifiche scritte da svolgere in classe, per alcune materie c’è un carico di lavoro in più non riconosciuto di circa 300 ore",
+      "id": "news_77aa6136ae3f",
+      "title": "Commissione sul disagio giovanile, Anna Monia Alfieri e Loredana Perla tra i membri: chi sono gli altri nomi scelti da Valditara?",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/verifiche-scritte-da-svolgere-in-classe-per-alcune-materie-ce-un-carico-di-lavoro-non-riconosciuto-di-circa-300-ore-in-piu",
-      "summary": "Una delle più evidenti disparità contrattuali del personale docente è senza alcun dubbio il non riconoscere circa 300 oer di lavoro in più per l’obbligtorietà di produrre oltre 30 tracce l’anno di verifiche scritte, correggere circa 750 el…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/commissione-sul-disagio-giovanile-anna-monia-alfieri-e-loredana-perla-tra-i-membri-chi-sono-gli-altri-nomi-scelti-da-valditara",
+      "summary": "Lo scorso 24 dicembre, giorno della vigilia di Natale, il ministro dell’Istruzione e del Merito Giuseppe Valditara ha fatto un importante annuncio intervenendo a Storie Italiane, condotto da Eleonora Daniele su Rai1. Il capo del dicastero…"
     },
     {
-      "id": "news_8eea5352f5e9",
-      "title": "Obbligo di istruzione, gli adempimenti delle scuole e delle famiglie per il 2027/2028: comunicazione annuale per l’istruzione parentale entro il 16 febbraio 2027",
+      "id": "news_2dc7ac850de2",
+      "title": "Molotov davanti una scuola sotto Natale, due minorenni indagati per procurato pericolo. Genitori informati dei fatti",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/obbligo-di-istruzione-gli-adempimenti-delle-scuole-e-delle-famiglie-per-il-2027-2028-comunicazione-annuale-per-listruzione-parentale-entro-il-16-febbraio-2027",
-      "summary": "Le operazioni di iscrizione rappresentano un momento fondamentale per verificare l’assolvimento dell’obbligo di istruzione e prevenire situazioni di dispersione scolastica. La Nota MIM prot. n. 222952 del 22 dicembre 2026 richiama le respo…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/molotov-davanti-una-scuola-sotto-natale-due-minorenni-indagati-per-procurato-pericolo-genitori-informati-dei-fatti",
+      "summary": "Nemmeno per le festività i vandali vanno in vacanza. E continuano a prendere di mira le scuole, causando danni agli edifici e agli strumenti didattici utilizzati giorno dopo giorno da studenti e docenti. L’ultimo caso arriva da Capodistria…"
     },
     {
-      "id": "news_2ac165c0c91f",
-      "title": "Iscrizioni ai percorsi IeFP 2027/2028, come conseguire una qualifica o un diploma professionale",
+      "id": "news_6738451eca3d",
+      "title": "Audio docente contro Meloni, alunna sospesa. Salvini: “Coraggiosa, ha la mia solidarietà. Sulla prof preferisco tacere”",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-ai-percorsi-iefp-2027-2028-come-conseguire-una-qualifica-o-un-diploma-professionale",
-      "summary": "Dopo la conclusione del primo ciclo di istruzione, gli studenti possono assolvere l’obbligo di istruzione anche attraverso la frequenza dei percorsi di istruzione e formazione professionale (IeFP). Le modalità di iscrizione per l’a.s. 2027…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/audio-docente-contro-meloni-alunna-sospesa-salvini-coraggiosa-ha-la-mia-solidarieta-sulla-docente-preferisco-tacere",
+      "summary": "Il caso dell’audio di una docente contro Meloni ha avuto importanti aggiornamenti negli scorsi giorni: la studentessa che lo ha registrato in classe è stata sospesa per cinque giorni. La ragazza e la sua famiglia hanno ricevuto il supporto…"
     },
     {
-      "id": "news_8fc1822dc398",
-      "title": "Educazione civica in diretta, pace, guerra e cittadinanza e intelligenza artificiale in classe: rivedi i due incontri del 2026/27",
+      "id": "news_f796a3e6f764",
+      "title": "Sostegno, la storia di Davide, 11enne con paralisi celebrale: “È felice di andare a scuola, tutt’altra cosa rispetto all’istruzione domiciliare”",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/educazione-civica-in-diretta-pace-guerra-e-cittadinanza-e-intelligenza-artificiale-in-classe-rivedi-i-due-incontri-del-2026-27",
-      "summary": "Prosegue anche in questo anno scolastico l’iniziativa gratuita della Tecnica della Scuola per gli studenti e le scuole superiori. Due anni fa, con DM 183 del 7 settembre 2024, il Ministero dell’Istruzione e del Merito ha pubblicato le nuov…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/sostegno-la-storia-di-davide-11enne-con-paralisi-celebrale-e-felice-di-andare-a-scuola-tuttaltra-cosa-rispetto-allistruzione-domiciliare",
+      "summary": "Una bella storia di sostegno e inclusione scolastica, proprio sotto le festività natalizie. A raccontarla a la Repubblica è Valentina, mamma di Davide, un ragazzo bolognese di 11 anni, affetto da paralisi celebrale. “Ha avuto un’emorragia…"
     },
     {
-      "id": "news_5cea182b0ab6",
-      "title": "Cos’è il Consiglio d’Istituto a scuola? Le relazioni sindacali ed il rispetto dei ruoli svolti",
+      "id": "news_65d02ffc4697",
+      "title": "Pensione a 64 anni ma con assegno ridotto, Pacifico (Anief): meglio dai 60 anni per i docenti, senza penalizzazioni",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/cose-il-consiglio-distituto-a-scuola-le-relazioni-sindacali-ed-il-rispetto-dei-ruoli-svolti",
-      "summary": "Nella gestione delle istituzioni scolastiche diversi sono i momenti topici che impegnano, ai diversi livelli e responsabilità, il personale. Negli anni si sono accumulati adempimenti e obblighi a cui la scuola, nell’ambito delle sue finali…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/pensione-a-64-anni-ma-con-assegno-ridotto-pacifico-anief-meglio-dai-60-anni-per-i-docenti-senza-penalizzazioni",
+      "summary": "Nella legge di Bilancio 2027, oltre allo stop ai tagli alla scuola c’è anche la possibilità di andare in pensione a 64 anni. I requisiti? Come riporta La Repubblica, si tratta di 39 anni di contributi per gli uomini, 38 per le donne. La mi…"
     },
     {
-      "id": "news_526fd3259990",
-      "title": "Matematica scuola primaria, giusto imparare a memoria? Come rendere la materia appassionante?",
+      "id": "news_f1780510b1ea",
+      "title": "Congedo parentale, quando si conteggiano sabati, domeniche e festivi: determinante è l’effettiva ripresa dell’attività lavorativa tra due periodi",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/matematica-scuola-primaria-giusto-imparare-a-memoria-come-rendere-la-materia-appassionante",
-      "summary": "Quanti bambini imparano la matematica a memoria senza comprenderla davvero? Forse il problema non è la loro difficoltà, ma un metodo che lascia poco spazio alla sperimentazione. Perché non provare a trasformare oggetti quotidiani in strume…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/congedo-parentale-quando-si-conteggiano-sabati-domeniche-e-festivi-determinante-e-leffettiva-ripresa-dellattivita-lavorativa-tra-due-periodi",
+      "summary": "Con la circolare n. 130 del 23 dicembre 2026, l’INPS fornisce chiarimenti sul computo delle giornate festive e di riposo settimanale in caso di fruizione frazionata del congedo parentale. Quando i giorni non lavorativi si conteggiano Se il…"
     },
     {
-      "id": "news_bd2bd0f5faa4",
-      "title": "Quando si torna a scuola dopo le vacanze di Natale? Le date regione per regione",
+      "id": "news_62a5a38737e6",
+      "title": "Manovra 2027 sbarcata in Senato: voto finale a stretto giro, ecco quando",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/quando-si-torna-a-scuola-dopo-le-vacanze-di-natale-2",
-      "summary": "Le campanelle si sono fermate il 23 dicembre in gran parte del Paese, per tornare a suonare dopo l’Epifania. Il calendario scolastico 2026/2027 prevede però qualche differenza tra le regioni, con inizio e fine delle vacanze spostati di un…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/manovra-2027-presentati-1200-emendamenti-il-28-dicembre-sbarca-in-senato-voto-finale-a-stretto-giro-ecco-quando",
+      "summary": "Manovra 2027, ci siamo: la Legge di Bilancio per il prossimo anno, com’è noto, deve essere convertita in legge entro il 31 dicembre. Il 21 dicembre è stata votata la fiducia al testo con 216 sì, 134 no e 4 astenuti; il via libera di Montec…"
     },
     {
-      "id": "news_6619262a301d",
-      "title": "Corsi scuole, offerta formativa anno scolastico 2026/2027: ecco come docenti e personale possono aggiornarsi",
+      "id": "news_668aab37ef8a",
+      "title": "Calo delle nascite, l’Emilia-Romagna approva una legge per la natalità. Dai nidi alle scuole aperte d’estate, 38 milioni in tre anni",
       "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
-      "published_at": "2026-12-26",
-      "url": "https://www.tecnicadellascuola.it/corsi-scuole-offerta-formativa-anno-scolastico-2026-2027-ecco-come-docenti-e-personale-possono-aggiornarsi",
-      "summary": "La gestione di un’istituzione scolastica moderna richiede competenze sempre più trasversali, aggiornate e immediatamente spendibili. Per i Dirigenti Scolastici, la scelta dei percorsi di aggiornamento per il proprio personale rappresenta u…"
+      "published_at": "2026-12-28",
+      "url": "https://www.tecnicadellascuola.it/calo-delle-nascite-lemilia-romagna-approva-una-legge-per-la-natalita-dai-nidi-alle-scuole-aperte-destate-38-milioni-in-tre-anni",
+      "summary": "Dal 2014 ad oggi l’Italia ha perso circa un milione e mezzo di abitanti. Nel 2025 il numero medio di figli per donna ha raggiunto il minimo storico di 1,14. E anche i primi dati provvisori dell’Istat relativi ai primi sette mesi del 2026 r…"
     },
     {
       "id": "news_e78d3669de03",
@@ -478,15 +541,6 @@
       "published_at": "2026-12-22",
       "url": "https://www.ilsole24ore.com/art/de-matteis-premio-risultato-fino-3170-euro-l-anno-ciascun-dipendente-AJibuWuC",
       "summary": "L’impresa irpina che produce pasta ha siglato con i sindacati il nuovo integrativo che premia le competenze e riconosce flessibilità e disconnessione"
-    },
-    {
-      "id": "news_a7ce4bb4b736",
-      "title": "Tv, la sfida per conquistare il pubblico passa da informazione e dirette",
-      "source_name": "Il Sole 24 Ore",
-      "category": "Economia & Lavoro",
-      "published_at": "2026-12-22",
-      "url": "https://www.ilsole24ore.com/art/tv-sfida-conquistare-pubblico-passa-informazione-e-dirette-AJ3XTluC",
-      "summary": "Per venticinque volte quest’anno più di dieci milioni di italiani si sono messi davanti al televisore a guardare la pubblicità. Succedeva nelle cinque sere di Sanremo (programma leader di ascolti..."
     },
     {
       "id": "news_cd201f0e21d4",
