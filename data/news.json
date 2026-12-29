@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T17:59:00Z",
-  "count": 103,
+  "generated_at": "2026-12-29T02:01:21Z",
+  "count": 100,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -11,6 +11,15 @@
     "Tecnica della Scuola"
   ],
   "news": [
+    {
+      "id": "news_9bf88dc85eb6",
+      "title": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html",
+      "summary": "Ad Amsterdam i contratti Ttf segnano un +4,3%"
+    },
     {
       "id": "news_d3aee89647fa",
       "title": "Prezzo del gas oltre 66 euro con temperature più fredde nei prossimi giorni",
@@ -28,6 +37,15 @@
       "published_at": "2026-12-28",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/istat-italia-al-decimo-posto-in-ue-per-costo-del-lavoro-e-retribuzione-lorda_84f222fb-3580-45bf-96be-d361379ba739.html",
       "summary": "30,1 euro costo del lavoro orario con esclusione dei costi intermedi"
+    },
+    {
+      "id": "news_6a2d8e848cc7",
+      "title": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html",
+      "summary": "Incassati tutti i 194 miliardi Ue. Fitto: 'Percorso importante'. Foti: 'Risultato storico'"
     },
     {
       "id": "news_75207a92e8a3",
@@ -66,6 +84,15 @@
       "summary": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer"
     },
     {
+      "id": "news_a2094a94aa3a",
+      "title": "Terzo valico: ripartono i lavori, primi treni nel 2029",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2026-12-28",
+      "url": "https://www.ilsole24ore.com/art/terzo-valico-ripartono-lavori-primi-treni-2029-AJRXWEzC",
+      "summary": "Regione Liguria convoca un tavolo per superare le criticità e rispettare i tempi di realizzazione"
+    },
+    {
       "id": "news_8f637eeed79d",
       "title": "Jesolo, discoteche aperte contro le feste abusive di Capodanno",
       "source_name": "Il Sole 24 Ore",
@@ -73,6 +100,15 @@
       "published_at": "2026-12-28",
       "url": "https://www.ilsole24ore.com/art/jesolo-discoteche-aperte-contro-feste-abusive-capodanno-AJhh5lyC",
       "summary": "«Abbiamo già notizie dell’organizzazione di feste di Capodanno abusive: pericolo per i ragazzi e concorrenza sleale per i tanti che lavorano onestamente. Siamo pronti a denunciare alle forze dell’ordine». Franco..."
+    },
+    {
+      "id": "news_9becc3336ebb",
+      "title": "Assegno ordinario di invalidità: nuove funzionalità per la domanda",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-28",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-nuove-funzionalit-per-la-domanda.html",
+      "summary": ""
     },
     {
       "id": "news_6296474f3892",
@@ -84,6 +120,87 @@
       "summary": "Per le unità economiche con oltre 1.000 dipendenti, il costo del lavoro orario è pari in media a 34,9 euro, circa 11 euro in più di quello rilevato per le unità economiche con 10-49 dipendenti (23,8 euro)"
     },
     {
+      "id": "news_211906734a31",
+      "title": "Supplenze docenti 2026/27: ecco gli interpelli con presa di servizio dal 7 gennaio",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/scuole-alla-ricerca-di-docenti-tramite-interpello-ecco-gli-avvisi-in-aggiornamento/",
+      "summary": "Supplenze docenti: gli interpelli dell'anno scolastico 2026/27. Numerose scuola alla ricerca di insegnanti, anche per supplenze al 30 giugno e 31 agosto. L'articolo è aggiornato ogni giorno ma il consiglio è di cliccare anche sul link che…"
+    },
+    {
+      "id": "news_9fcc8ff43186",
+      "title": "Supplenze docenti 2026, bollettini natalizi da GPS: attenzione alla data della presa di servizio [AGGIORNATO]",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/supplenze-docenti-ecco-i-bollettini-nomine-al-31-agosto-o-30-giugno-2027-in-aggiornamento/",
+      "summary": "Supplenze docenti a.s. 2026/27: proseguono i bollettini dalle GPS, anche se i turni sono sempre meno numerosi."
+    },
+    {
+      "id": "news_9b23568c5dad",
+      "title": "Assunzioni da GPS prima fascia, contratto a tempo determinato, anno di prova e lezione simulata. Attenzione alla rinuncia: si rischia di perdere anche le supplenze",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/assunzioni-da-gps-prima-fascia-contratto-a-tempo-determinato-anno-di-prova-e-lezione-simulata-attenzione-alla-rinuncia-si-rischia-di-perdere-anche-le-supplenze/",
+      "summary": "Il funzionamento è stato illustrato da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino."
+    },
+    {
+      "id": "news_817d40a47ca3",
+      "title": "Riforma istituti tecnici, Grafica e comunicazione: come cambiano le discipline e le ore delle classi A010, A065, A061 e A041",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-grafica-e-comunicazione-come-cambiano-le-discipline-e-le-ore-delle-classi-a010-a065-a061-e-a041/",
+      "summary": "Le indicazioni sono state fornite da Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre dedicata ai nuovi quadri orari degli istituti tecnici."
+    },
+    {
+      "id": "news_1898459e0d1f",
+      "title": "Garante per l’infanzia, cambia l’organizzazione dell’Ufficio: le regole su consigliere, esperti e dirigenti. In vigore dal 12 gennaio",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/garante-per-linfanzia-cambia-lorganizzazione-dellufficio-le-regole-su-consigliere-esperti-e-dirigenti-in-vigore-dal-12-gennaio/",
+      "summary": "Dal 12 gennaio 2027 l'Ufficio dell'Autorità garante per l'infanzia e l'adolescenza avrà nuove regole di organizzazione."
+    },
+    {
+      "id": "news_d518b8683411",
+      "title": "Sufficienza in latino e greco ma ben 6 debiti formativi. Alunno bocciato fa ricorso, ma il TAR dice no: per i giudici non contano solo le materie d’indirizzo",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/sufficienza-in-latino-e-greco-ma-sei-debiti-formativi-alunno-bocciao-fa-ricorso-ma-il-tar-dice-no-per-i-giudici-non-contano-solo-le-materie-dindirizzo/",
+      "summary": "Un liceo classico non può promuovere uno studente con sei insufficienze nemmeno se le materie di indirizzo risultano sufficienti, perché la legge impone il sei in tutte le discipline e il voto di scrutinio non è la semplice media matematic…"
+    },
+    {
+      "id": "news_ad770775c591",
+      "title": "Compiti scritti dall’IA, il timore si sgonfia: un anno fa preoccupava il 22% di chi la usa, oggi il 16%. La ricerca",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/compiti-scritti-dallia-il-timore-si-sgonfia-un-anno-fa-preoccupava-il-22-di-chi-la-usa-oggi-il-16-la-ricerca/",
+      "summary": "Che uno studente si faccia scrivere un tema dall'intelligenza artificiale preoccupa meno di prima. Nel 2025 il rischio di imbrogliare nei compiti era indicato dal 22% degli adulti che usano l'IA negli Stati Uniti; quest'anno la quota è sce…"
+    },
+    {
+      "id": "news_739345a76612",
+      "title": "Stipendi docenti e Ata, il 29 dicembre visibile l’importo netto di gennaio. Cosa è previsto",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/stipendi-docenti-e-ata-il-29-dicembre-visibile-limporto-netto-di-gennaio-cosa-e-previsto/",
+      "summary": "Martedì 29 dicembre il sistema NoiPA avvia la lavorazione ordinaria dello stipendio di gennaio 2027 per il personale scolastico e della pubblica amministrazione."
+    },
+    {
+      "id": "news_f007f768f176",
+      "title": "Personale scolastico senza gli anni richiesti per la pensione minima, il limite dei 70 anni non è più fisso: la sentenza della Cassazione",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-28",
+      "url": "https://www.orizzontescuola.it/personale-scolastico-senza-gli-anni-richiesti-per-la-pensione-minima-il-limite-dei-70-anni-non-e-piu-fisso-la-sentenza-della-cassazione/",
+      "summary": "Settant'anni non sono più un limite rigido per chi lavora a scuola e non ha ancora diritto alla pensione di vecchiaia. A stabilirlo è la Corte di Cassazione, Sezione Lavoro, con la sentenza n. 31889 pubblicata il 15 dicembre 2026. L'artico…"
+    },
+    {
       "id": "news_67eb2b003fdb",
       "title": "Liguria, 400mila euro ai Comuni per il trasporto scolastico: i fondi arrivano a gennaio",
       "source_name": "Orizzonte Scuola",
@@ -93,85 +210,13 @@
       "summary": "A gennaio 2027 i Comuni della Liguria riceveranno 400mila euro per il trasporto scolastico, dall'infanzia alle medie. Lo fa sapere la Regione in un comunicato: i fondi, previsti con la legge di stabilità 2026, dovranno sostenere il servizi…"
     },
     {
-      "id": "news_dd3465014a80",
-      "title": "Assistenza igienica agli alunni, Anief: i collaboratori scolastici non possono farsi carico di tutto senza organici, formazione e riconoscimento economico",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_487290f7747c",
+      "title": "Disagio giovanile, la lungimiranza di Valditara e il valore dei diciotto esperti; gli studenti saranno protagonisti",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/assistenza-igienica-agli-alunni-anief-i-collaboratori-scolastici-non-possono-farsi-carico-di-tutto-senza-organici-formazione-e-riconoscimento-economico/",
-      "summary": "L'assistenza agli alunni nell'uso dei servizi igienici e nella cura dell'igiene personale rientra tra le mansioni dei collaboratori scolastici, e può comprendere anche la pulizia, il lavaggio degli alunni e il cambio dei pannolini. L'artic…"
-    },
-    {
-      "id": "news_0424879b23eb",
-      "title": "Ansia scolastica e comportamenti problematici, i bambini non sempre cercano volontariamente di attirare l’attenzione",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/ansia-scolastica-e-comportamenti-problematici-i-bambini-non-sempre-cercano-volontariamente-di-attirare-lattenzione/",
-      "summary": "Secondo Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, questa interpretazione rischia di non cogliere il significato del disagio."
-    },
-    {
-      "id": "news_02f1730646f7",
-      "title": "Emma Watson laureata a Oxford: “Essere solo una studentessa era un sogno per me”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/emma-watson-laureata-a-oxford-essere-solo-una-studentessa-era-un-sogno-per-me/",
-      "summary": "Emma Watson ha completato il Master in scrittura creativa all'Università di Oxford. L'attrice, che ha 36 anni, lo ha annunciato sui social con una foto del giorno della laurea, e in un'intervista alla rivista The Shift ha detto di essere “…"
-    },
-    {
-      "id": "news_e193d4e51174",
-      "title": "Educatori scolastici: “Perché non possiamo gestire la classe quando manca il docente?”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/educatori-scolastici-perche-non-possiamo-gestire-la-classe-quando-manca-il-docente/",
-      "summary": "\"Non siamo degli scappati di casa, sappiamo gestire i bambini\". Con questo sfogo lucido e diretto, la pagina Instagram Lelucidell’educazione ha riportato al centro dell’attenzione una delle contraddizioni più evidenti della scuola inclusiv…"
-    },
-    {
-      "id": "news_b0b461e893b9",
-      "title": "Iscrizioni scuola 2027/28 in Trentino, domande dal 19 gennaio al 16 febbraio: orari, documenti per DSA e disabilità e criteri per le classi. CIRCOLARE",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-28-in-trentino-domande-entro-il-16-febbraio-orari-documenti-per-dsa-e-disabilita-e-criteri-per-le-classi-circolare/",
-      "summary": "Cambia la scadenza per le iscrizioni all'anno scolastico 2027/2028 nella Provincia autonoma di Trento. Le famiglie potranno presentare domanda dalle ore 8:00 del 19 gennaio alle ore 17:00 del 16 febbraio 2027, anziché entro il 15 febbraio,…"
-    },
-    {
-      "id": "news_6f3fc73824d5",
-      "title": "ATA, una tantum e aumenti a gennaio, terza fascia e CIAD nel 2027. QUESTION TIME con Dal Pino (ANIEF) LIVE Martedì 29 dicembre alle 15:00",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/ata-una-tantum-e-aumenti-a-gennaio-terza-fascia-e-ciad-nel-2027-question-time-con-dal-pino-anief-live-martedi-29-dicembre-alle-1500/",
-      "summary": "Il 2026 si chiude per il personale ATA con la firma della parte economica del CCNL Istruzione e Ricerca 2025-2027 e con una tornata di immissioni in ruolo che ha coperto quasi interamente il contingente autorizzato. Il 2027 si apre con gli…"
-    },
-    {
-      "id": "news_a83b30f2ca39",
-      "title": "Studiare informatica conviene ancora? Crescono gli specialisti di intelligenza artificiale e sicurezza informatica, diminuiscono gli sviluppatori web e i collaudatori di software",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/studiare-informatica-conviene-ancora-crescono-gli-specialisti-di-intelligenza-artificiale-e-sicurezza-informatica-diminuiscono-gli-sviluppatori-web-e-i-collaudatori-di-software/",
-      "summary": "Il Future of Jobs Report 2027 del World Economic Forum delinea uno scenario nel quale, all'interno dello stesso settore, convivono professioni con prospettive di forte crescita e altre maggiormente esposte all'automazione. L'articolo Studi…"
-    },
-    {
-      "id": "news_335c1a8f5184",
-      "title": "Asili nido e scuole dell’infanzia, in Valle d’Aosta 767mila euro per edifici più sicuri, arredi e aiuti alle famiglie: i Comuni possono fare domanda entro il 22 febbraio 2027",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/asili-nido-e-scuole-dellinfanzia-in-valle-daosta-767mila-euro-per-edifici-piu-sicuri-arredi-e-aiuti-alle-famiglie-i-comuni-possono-fare-domanda-entro-il-22-febbraio-2027/",
-      "summary": "La Valle d'Aosta ha oltre 767mila euro da destinare ai servizi per i bambini da zero a sei anni. La Giunta regionale ha difatti approvato i criteri per programmare gli interventi del 2026. L'articolo Asili nido e scuole dell’infanzia, in V…"
-    },
-    {
-      "id": "news_4579e5287abd",
-      "title": "Assunzioni 2027 da GPS, i posti residui si conosceranno soltanto ad agosto. Domanda “al buio”, niente mini call veloce e possibili scorrimenti ripetuti",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.orizzontescuola.it/assunzioni-2027-da-gps-i-posti-residui-si-conosceranno-soltanto-ad-agosto-domanda-al-buio-niente-mini-call-veloce-e-possibili-scorrimenti-ripetuti/",
-      "summary": "Ne ha parlato Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino, a seguito dell'informativa ministeriale sul nuovo sistema di reclutamento.…"
+      "url": "https://www.tecnicadellascuola.it/disagio-giovanile-la-lungimiranza-di-valditara-e-il-valore-dei-diciotto-esperti-gli-studenti-saranno-protagonisti",
+      "summary": "Ho letto con particolare attenzione le numerose considerazioni che hanno accompagnato l’istituzione della Commissione nazionale per il contrasto del disagio giovanile e per la promozione del benessere scolastico, fortemente voluta dal Mini…"
     },
     {
       "id": "news_914d1d997938",
@@ -435,30 +480,12 @@
       "summary": "Manovra 2027, ci siamo: la Legge di Bilancio per il prossimo anno, com’è noto, deve essere convertita in legge entro il 31 dicembre. Il 21 dicembre è stata votata la fiducia al testo con 216 sì, 134 no e 4 astenuti; il via libera di Montec…"
     },
     {
-      "id": "news_668aab37ef8a",
-      "title": "Calo delle nascite, l’Emilia-Romagna approva una legge per la natalità. Dai nidi alle scuole aperte d’estate, 38 milioni in tre anni",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-28",
-      "url": "https://www.tecnicadellascuola.it/calo-delle-nascite-lemilia-romagna-approva-una-legge-per-la-natalita-dai-nidi-alle-scuole-aperte-destate-38-milioni-in-tre-anni",
-      "summary": "Dal 2014 ad oggi l’Italia ha perso circa un milione e mezzo di abitanti. Nel 2025 il numero medio di figli per donna ha raggiunto il minimo storico di 1,14. E anche i primi dati provvisori dell’Istat relativi ai primi sette mesi del 2026 r…"
-    },
-    {
       "id": "news_e78d3669de03",
       "title": "INPS Servizi: online l’avviso di selezione per il Direttore Generale",
       "source_name": "INPS News",
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-24",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-servizi-online-l-avviso-di-selezione-per-il-direttore-generale.html",
-      "summary": ""
-    },
-    {
-      "id": "news_ed20f6000673",
-      "title": "Operazioni di conguaglio 2026: le istruzioni",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-24",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.operazioni-di-conguaglio-2026-le-istruzioni.html",
       "summary": ""
     },
     {
@@ -507,6 +534,15 @@
       "summary": ""
     },
     {
+      "id": "news_ed20f6000673",
+      "title": "Operazioni di conguaglio 2026: le istruzioni",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.operazioni-di-conguaglio-2026-le-istruzioni.html",
+      "summary": ""
+    },
+    {
       "id": "news_56248446e431",
       "title": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
       "source_name": "Il Sole 24 Ore",
@@ -532,15 +568,6 @@
       "published_at": "2026-12-23",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-mobile-entra-nel-vivo-al-via-la-campagna-pubblicitaria.html",
       "summary": ""
-    },
-    {
-      "id": "news_b3bc48fea1e5",
-      "title": "De Matteis: premio di risultato fino a 3170 euro l’anno per ciascun dipendente",
-      "source_name": "Il Sole 24 Ore",
-      "category": "Economia & Lavoro",
-      "published_at": "2026-12-22",
-      "url": "https://www.ilsole24ore.com/art/de-matteis-premio-risultato-fino-3170-euro-l-anno-ciascun-dipendente-AJibuWuC",
-      "summary": "L’impresa irpina che produce pasta ha siglato con i sindacati il nuovo integrativo che premia le competenze e riconosce flessibilità e disconnessione"
     },
     {
       "id": "news_cd201f0e21d4",
@@ -883,60 +910,6 @@
       "published_at": "2026-12-15",
       "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.sicurezza-sul-lavoro-dall-inail-50-milioni-di-euro-per-finanziare-la-formazione-aggiuntiva.html",
       "summary": "Al via una campagna nazionale rivolta ai Fondi paritetici interprofessionali per promuovere progetti formativi sulla prevenzione"
-    },
-    {
-      "id": "news_595c2b1ff59c",
-      "title": "Congedo per malattie gravi: come versare i contributi volontari",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-14",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-per-malattie-gravi-come-versare-i-contributi-volontari.html",
-      "summary": ""
-    },
-    {
-      "id": "news_39075d139d4c",
-      "title": "Osservatorio sulle imprese: i dati 2025",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-14",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sulle-imprese-i-dati-2025.html",
-      "summary": ""
-    },
-    {
-      "id": "news_c4ff5da0a9d8",
-      "title": "Online l’interpello per posti funzione territoriali",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-14",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.online-l-interpello-per-posti-funzione-territoriali.html",
-      "summary": ""
-    },
-    {
-      "id": "news_59914c7489c7",
-      "title": "Borse di studio ITS Academy 2026-2027: online il bando",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-14",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.borse-di-studio-its-academy-2026-2027-online-il-bando.html",
-      "summary": ""
-    },
-    {
-      "id": "news_cb3eb3e3a385",
-      "title": "Programma ITACA 2027-2028: pubblicate le graduatorie",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-14",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.programma-itaca-2027-2028-pubblicate-le-graduatorie.html",
-      "summary": ""
-    },
-    {
-      "id": "news_bb765d96f507",
-      "title": "Smart working e invecchiamento attivo: a Cagliari un confronto sulle nuove strategie per la salute e la prevenzione nei luoghi di lavoro",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-14",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.smart-working-e-invecchiamento-attivo-a-cagliari-un-confronto-sulle-nuove-strategie-per-la-salute-e-la-prevenzione-nei-luoghi-di-lavoro.html",
-      "summary": "L'iniziativa è stata promossa dalla Direzione regionale Inail Sardegna in collaborazione con l'Università di Cagliari"
     }
   ]
 }
