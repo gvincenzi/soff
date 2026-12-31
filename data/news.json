@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:50:58Z",
-  "count": 95,
+  "generated_at": "2026-12-31T15:32:08Z",
+  "count": 103,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -11,6 +11,384 @@
     "Tecnica della Scuola"
   ],
   "news": [
+    {
+      "id": "news_86826351deb4",
+      "title": "Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-31",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
+      "summary": "'Un atto di inaudita gravità e di totale irresponsabilità sociale'"
+    },
+    {
+      "id": "news_f54097d61b97",
+      "title": "Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps",
+      "source_name": "ANSA Economia",
+      "category": "Mercato del Lavoro",
+      "published_at": "2026-12-31",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
+      "summary": "'Non è un clic day', chiarisce l'Istituto nel fornire spiegazioni in una circolare"
+    },
+    {
+      "id": "news_2a89e29edd4f",
+      "title": "Portale delle prestazioni occasionali: nuova sezione da gennaio 2027",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-31",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.portale-delle-prestazioni-occasionali-nuova-sezione-da-gennaio-2027.html",
+      "summary": ""
+    },
+    {
+      "id": "news_78ccd2eb7cb0",
+      "title": "DSU per il calcolo dell’ISEE: aggiornato il modello",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-31",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.dsu-per-il-calcolo-dell-isee-aggiornato-il-modello.html",
+      "summary": ""
+    },
+    {
+      "id": "news_d2ad4f62c84e",
+      "title": "Caregiver familiari: da lunedì 4 gennaio al via le domande",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-31",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
+      "summary": ""
+    },
+    {
+      "id": "news_39cba0b33c7e",
+      "title": "Dal 1° gennaio sulle reti RAI la campagna “SIISL, connessi al lavoro”",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-31",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.dal-1-gennaio-sulle-reti-rai-la-campagna-siisl-connessi-al-lavoro.html",
+      "summary": ""
+    },
+    {
+      "id": "news_f8db6cfd9444",
+      "title": "INPS per i Giovani: il vademecum digitale 2026",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-31",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-per-i-giovani-il-vademecum-digitale-2026.html",
+      "summary": ""
+    },
+    {
+      "id": "news_0184c6d3c9de",
+      "title": "ISEE 2027, nuovo modello DSU dal 1° gennaio: cambiano le istruzioni per la compilazione. Messaggio INPS",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/isee-2027-nuovo-modello-dsu-dal-1-gennaio-cambiano-le-istruzioni-per-la-compilazione-messaggio-inps/",
+      "summary": "Dal 1° gennaio 2027 entra in vigore il nuovo modello della Dichiarazione Sostitutiva Unica (DSU), necessario per il calcolo dell'ISEE. L'INPS, con il messaggio n. 4399 del 30 dicembre 2026, illustra le novità."
+    },
+    {
+      "id": "news_0cf796489f23",
+      "title": "Orfani per crimini domestici, istituito il Registro nazionale: scuole coinvolte nei percorsi di assistenza e tutela. La legge in Gazzetta",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/orfani-per-crimini-domestici-istituito-il-registro-nazionale-scuole-coinvolte-nei-percorsi-di-assistenza-e-tutela-la-legge-in-gazzetta/",
+      "summary": "Pubblicata in Gazzetta Ufficiale la legge n. 240 del 28 dicembre 2026, che istituisce il Registro nazionale degli orfani per crimini domestici, con particolare attenzione agli orfani di femminicidio."
+    },
+    {
+      "id": "news_aa6d42ebb2f7",
+      "title": "ANAC, convertito in legge il decreto sulla continuità delle funzioni",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/anac-convertito-in-legge-il-decreto-sulla-continuita-delle-funzioni/",
+      "summary": "Pubblicata in Gazzetta Ufficiale la legge n. 236 del 28 dicembre 2026, che converte il decreto-legge n. 200 del 6 novembre 2026 relativo alla continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC)."
+    },
+    {
+      "id": "news_824eae27d7d0",
+      "title": "Che cosa ci fanno insieme Ulisse, Kimi Antonelli e Maurizio Cattelan? Li ha scelti la Treccani per raccontare il 2026",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/che-cosa-ci-fanno-insieme-ulisse-kimi-antonelli-e-maurizio-cattelan-li-ha-scelti-la-treccani-per-raccontare-il-2026/",
+      "summary": "Tra i personaggi del 2026 scelti dalla Treccani ce n'è uno che nessuno ha mai incontrato, se non tra le pagine di un libro: Ulisse."
+    },
+    {
+      "id": "news_3d32037a3b95",
+      "title": "Auguri di buon anno su WhatsApp e social, attenzione alle truffe: come riconoscere messaggi pericolosi",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/auguri-di-buon-anno-su-whatsapp-e-social-attenzione-alle-truffe-come-riconoscere-messaggi-pericolosi/",
+      "summary": "Con l'arrivo del nuovo anno aumentano gli scambi di messaggi di auguri su WhatsApp, social network, SMS ed e-mail. Dietro un semplice \"Buon anno\" possono però nascondersi tentativi di phishing, virus e collegamenti pericolosi."
+    },
+    {
+      "id": "news_79020244446e",
+      "title": "Gassmann: “A scuola non ci andavo perché ne avevo paura. Ho avuto solo professori che punivano”. Poi l’ammissione: “Ero un po’ bullo”",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/gassmann-a-scuola-non-ci-andavo-perche-ne-avevo-paura-ho-avuto-solo-professori-che-punivano-poi-lammissione-ero-un-po-bullo/",
+      "summary": "C'è stato un tempo in cui Alessandro Gassmann, la mattina, a scuola non ci voleva proprio andare. Non era pigrizia: aveva paura."
+    },
+    {
+      "id": "news_ad8832c8bdc3",
+      "title": "Pensioni 2027, aumenti del 3,2% da gennaio: pensione minima a 631,43 euro. Ecco i nuovi importi e le date dei pagamenti INPS",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/pensioni-2027-aumenti-del-32-da-gennaio-pensione-minima-a-63143-euro-ecco-i-nuovi-importi-e-le-date-dei-pagamenti-inps/",
+      "summary": "Dal 1° gennaio 2027 scatta la rivalutazione delle pensioni del 3,2% per l'adeguamento al costo della vita."
+    },
+    {
+      "id": "news_350326e3d8cc",
+      "title": "Docente precaria chiede 250mila euro, l’istituto risponde chiedendone 500mila per le vignette sui social. Ecco la decisione dei giudici",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/docente-non-stabilizzata-chiede-oltre-250mila-euro-listituto-risponde-chiedendone-500mila-per-le-vignette-sui-social-il-giudice-non-da-ragione-a-nessuno-ecco-perche/",
+      "summary": "A Roma, il Tribunale del Lavoro ha chiuso una lunga battaglia legale tra una docente di economia e l'università presso cui aveva insegnato per otto anni. Con la sentenza n. 12042 del 1° dicembre scorso, il giudice ha respinto sia la richie…"
+    },
+    {
+      "id": "news_7f7033d4fb18",
+      "title": "“La diversità non è un pericolo”, l’appello di Andrea Maggi: “Classi separate per gli stranieri? L’esclusione è una pretesa irricevibile. Senza integrazione non c’è insegnamento”",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/la-diversita-non-e-un-pericolo-lappello-di-andrea-maggi-classi-separate-per-gli-stranieri-lesclusione-e-una-pretesa-irricevibile-senza-integrazione-non-ce-insegnamento/",
+      "summary": "Nel quarto numero della rivista Scuola e Formazione web, edito dalla Cisl Scuola, il docente di Lettere nella scuola secondaria di primo grado e scrittore Andrea Maggi interviene sul tema dell'integrazione scolastica con un articolo intito…"
+    },
+    {
+      "id": "news_ee08394a8870",
+      "title": "Disabilità, dal 1° gennaio nuove procedure in tutta Italia: come richiedere il progetto di vita tramite INPS",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.orizzontescuola.it/disabilita-dal-1-gennaio-nuove-procedure-in-tutta-italia-come-richiedere-il-progetto-di-vita-tramite-inps/",
+      "summary": "Dal 1° gennaio 2027 la riforma della disabilità entra a regime su tutto il territorio nazionale. L'INPS, con il messaggio n. 4371 del 29 dicembre , comunica l'estensione dei servizi telematici SISDA a tutte le province italiane."
+    },
+    {
+      "id": "news_f04497fa62d2",
+      "title": "Carta Docente ridotta, contratto scuola firmato, stop agli istituti tecnici, Nuove Indicazioni Nazionali: il 2026 per i docenti",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/carta-docente-ridotta-contratto-scuola-firmato-stop-agli-istituti-tecnici-nuove-indicazioni-nazionali-il-2026-per-i-docenti",
+      "summary": "Il 2026 è stato un anno particolarmente intenso per la scuola italiana. Non si è trattato soltanto di un susseguirsi di novità amministrative, ma di un periodo nel quale sono intervenuti cambiamenti destinati a incidere sulla didattica, su…"
+    },
+    {
+      "id": "news_2ffa53841e1e",
+      "title": "Concorso docenti secondaria, cambiano gli USR responsabili: il decreto con le nuove aggregazioni regionali",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-secondaria-cambiano-gli-usr-responsabili-il-decreto-con-le-nuove-aggregazioni-regionali",
+      "summary": "Con il decreto n. 2943 del 31 dicembre 2026, il Ministero dell’Istruzione e del Merito ha definito una nuova mappa degli Uffici Scolastici Regionali (USR) responsabili delle singole procedure concorsuali su posto comune per la scuola secon…"
+    },
+    {
+      "id": "news_f15d9aabc126",
+      "title": "Concorso docenti 2027, attenzione alle nuove aggregazioni regionali delle procedure: decreti MIM",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-attenzione-alle-nuove-aggregazioni-regionali-delle-procedure-decreti-mim",
+      "summary": "Con i decreti direttoriali n. 2942 e n. 2943 del 31 dicembre 2026, il Ministero dell’Istruzione e del Merito ha disposto ulteriori aggregazioni territoriali delle procedure concorsuali per l’accesso ai ruoli del personale docente. I provve…"
+    },
+    {
+      "id": "news_60cba9fd88e7",
+      "title": "Docente con due lauree e 18 anni di precariato: “Ho fatto anche la donna delle pulizie per arrivare a fine mese”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/docente-con-due-lauree-e-18-anni-di-precariato-ho-fatto-anche-la-donna-delle-pulizie-per-arrivare-a-fine-mese",
+      "summary": "Due lauree, diciotto anni tra i banchi e un posto fisso che non arriva. È la storia di una donna di 55 anni, docente di Storia dell’Arte di Rimini, raccontata al Corriere della Sera in un’intervista passata. Una vicenda che riporta l’atten…"
+    },
+    {
+      "id": "news_88ee1fa87246",
+      "title": "“Vi auguro di perdervi tutte le volte che sarà necessario”: la lettera di fine anno di Enrico Galiano ai giovani",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/vi-auguro-di-perdervi-tutte-le-volte-che-sara-necessario-la-lettera-di-fine-anno-di-enrico-galiano-ai-giovani",
+      "summary": "“Vi auguro di non sapere che strada prendere. Vi auguro di non avere idea di chi volete diventare”. È il messaggio di fine anno rivolto ai ragazzi da Enrico Galiano, docente, scrittore e content creator, su Il Libriaio. Auguri non convenzi…"
+    },
+    {
+      "id": "news_e1e26ba99060",
+      "title": "Harry Potter serie TV, che cosa insegna Hogwarts ai professori di oggi",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/harry-potter-serie-tv",
+      "summary": "Hogwarts torna in cattedra. Il 25 dicembre sono arrivati su HBO Max i primi due episodi della serie “Harry Potter e la pietra filosofale”, mentre il terzo è atteso il 4 gennaio, a ridosso del rientro in classe. Un’occasione per rileggere l…"
+    },
+    {
+      "id": "news_990f9f43c08a",
+      "title": "“Non mi devi toccare”, da gennaio nelle scuole l’iniziativa del centro dedicato alla studentessa vittima di femminicidio",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/non-mi-devi-toccare-da-gennaio-nelle-scuole-liniziativa-del-centro-dedicato-alla-studentessa-vittima-di-femminicidio",
+      "summary": "“Non mi devi toccare”. Quattro semplici parole che contengono il messaggio più importante, quello per l’educazione e il rispetto, che a partire da gennaio sarà portato nelle scuole italiane dal Centro culturale giovanile Chiara Gualzetti d…"
+    },
+    {
+      "id": "news_6ae4c32a90ea",
+      "title": "Scuola 4.0, quasi 17 milioni di euro per armadietti e nuove dotazioni didattiche: pubblicato il decreto",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/scuola-4-0-quasi-17-milioni-di-euro-per-armadietti-e-nuove-dotazioni-didattiche-pubblicato-il-decreto",
+      "summary": "Con il D.M. 242 del 9 dicembre 2026, il Ministero dell’Istruzione e del Merito ha destinato 16.761.000 euro al finanziamento di progetti finalizzati a garantire la continuità degli interventi del PNRR e, in particolare, dell’investimento 3…"
+    },
+    {
+      "id": "news_05a9b2201211",
+      "title": "Interpelli scuola, come possono candidarsi i docenti",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/interpelli-scuola-come-possono-candidarsi-i-docenti",
+      "summary": "Cosa sono gli interpelli? Come riuscire a insegnare scegliendo una via “atipica”? Esistono ancora le Mad? Facciamo chiarezza. La nota 157048 del 9 luglio 2025 richiama le procedure contenute nella Ordinanza ministeriale n. 88 del 16 maggio…"
+    },
+    {
+      "id": "news_507d2bcaaa87",
+      "title": "Carnevale 2027, ecco le regioni che faranno ponte",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/carnevale-2027-ecco-le-regioni-che-faranno-ponte",
+      "summary": "Studenti e docenti guardano già al nuovo anno in cerca delle prossime vacanze prolungate. Il 2027, almeno in primavera, concede poco sul fronte delle festività nazionali: il 25 aprile cade di domenica, il 1° maggio di sabato e il 2 giugno…"
+    },
+    {
+      "id": "news_f773949c0132",
+      "title": "Per chi votano gli studenti italiani? Cinque Stelle al primo posto, poi Fratelli d’Italia e Alleanza Verdi e Sinistra – I dati",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/per-chi-votano-gli-studenti-italiani-cinque-stelle-al-primo-posto-poi-fratelli-ditalia-e-alleanza-verdi-e-sinistra-i-dati",
+      "summary": "Per chi votano gli studenti italiani? In maggioranza per il Movimento Cinque Stelle, ma anche per Fratelli d’Italia, Alleanza Verdi e Sinistra e in misura minore per gli altri partiti dell’arco costituzionale. A riferirlo è un’analisi a fi…"
+    },
+    {
+      "id": "news_a59b2ebdce6d",
+      "title": "Psicologo a scuola, lezioni in carcere e partecipazione giovanile – Rivedi “Logos” dell’autunno 2026",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/psicologo-a-scuola-lezioni-in-carcere-e-partecipazione-giovanile-rivedi-logos-dellautunno-2026",
+      "summary": "Dalla chiusura di Rai Scuola alle proteste che hanno infiammato le piazze italiane, dagli stipendi dei docenti troppo bassi per contrastare il caro vita alla necessità di aumentare la dotazione di psicologi nelle scuole italiane. E ancora,…"
+    },
+    {
+      "id": "news_07b48950a523",
+      "title": "Mobilità docenti 2027/2028, il bonus una tantum di 3 punti per la prima volta. Vale solo per la mobilità volontaria",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/mobilita-docenti-2027-2028-il-bonus-una-tantum-di-3-punti-per-la-prima-volta-vale-solo-per-la-mobilita-volontaria",
+      "summary": "Per la prima volta da quando è stato istituito il punteggio aggiuntivo di 3 punti per avere assolto alla funzione triennale di docente orientarore o docente tutor per l’orientamento potrà essere utilizzato per la mobilità territoriale dei…"
+    },
+    {
+      "id": "news_6727bde00c7c",
+      "title": "Legge di Bilancio 2027, la scheda della CISL Scuola: “Restano storture da correggere”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/legge-di-bilancio-2027-la-scheda-della-cisl-scuola-restano-storture-da-correggere",
+      "summary": "La CISL Scuola ha pubblicato una scheda di lettura della Legge di Bilancio 2027 (legge 30 dicembre 2026, n. 242), dedicata alle misure che toccano più da vicino il mondo dell’istruzione. Di seguito quanto reso noto dal sindacato. La scheda…"
+    },
+    {
+      "id": "news_7a962e1e615d",
+      "title": "Imparare la storia a scuola con un gioco da tavolo: l’iniziativa in Sardegna. “Strumento con un importante valore educativo”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/imparare-la-storia-a-scuola-con-un-gioco-da-tavolo-liniziativa-in-sardegna-strumento-con-un-importante-valore-educativo",
+      "summary": "Imparare la storia attraverso un gioco da tavolo. È l’iniziativa messa in campo dal Comune di Bonarcado, poco più di 1.500 abitanti in provincia di Oristano, per approfondire la conoscenza della storia e del patrimonio culturale della Sard…"
+    },
+    {
+      "id": "news_eadfdecd20d5",
+      "title": "CSPI, quattro pareri su licei, maturità e GPS: la sintesi della CISL Scuola",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/cspi-quattro-pareri-su-licei-maturita-e-gps-la-sintesi-della-cisl-scuola",
+      "summary": "Due sperimentazioni liceali, la seconda prova del Made in Italy e una nuova procedura di assunzione: sono i temi dei quattro pareri approvati all’unanimità dal Consiglio Superiore della Pubblica Istruzione (CSPI) nella plenaria telematica…"
+    },
+    {
+      "id": "news_dd5b166b6b17",
+      "title": "Studenti caregiver, dal 2027 previsto il riconoscimento delle competenze anche all’esame di Maturità: cosa prevede la legge 239/2026",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/studenti-caregiver-dal-2027-previsto-il-riconoscimento-delle-competenze-anche-allesame-di-maturita-cosa-prevede-la-legge-239-2026",
+      "summary": "L’esperienza acquisita dagli studenti che assistono un familiare con disabilità o in condizioni di non autosufficienza potrà essere valorizzata durante il percorso di istruzione e formazione, anche ai fini del successivo inserimento profes…"
+    },
+    {
+      "id": "news_7e5aa89cb89b",
+      "title": "Iscrizioni scolastiche 2027/2028, istruzioni operative e scadenze per le scuole",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-2027-2028-istruzioni-operative-e-scadenze-per-le-scuole",
+      "summary": "Le segreterie sono ormai ai blocchi di partenza e le attività fervono negli uffici in vista della tornata annuale delle iscrizioni alla scuola dell’infanzia e alle classi iniziali della scuola primaria e secondaria di primo e secondo grado…"
+    },
+    {
+      "id": "news_aba03e9a110e",
+      "title": "Prof registrata, Valditara risponde a Castellana: “Studenti liberi di segnalare”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/prof-registrata-valditara-risponde-a-castellana-studenti-liberi-di-segnalare",
+      "summary": "Il ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha replicato sui social a Vito Carlo Castellana, coordinatore nazionale della Gilda degli Insegnanti, citando l’articolo della Tecnica della Scuola che ne riportava l’appello su…"
+    },
+    {
+      "id": "news_45f597bbe6b3",
+      "title": "Manovra 2027, Cnddu: “Salvati 6.974 posti nella scuola. Servono organici commisurati ai territori, riequilibrio retributivo e spesa più efficace”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/manovra-2027-cnddu-salvati-6-974-posti-nella-scuola-servono-organici-commisurati-ai-territori-riequilibrio-retributivo-e-spesa-piu-efficace",
+      "summary": "Sì alla cancellazione delle previste riduzioni di 6.974 posti negli organici scolastici, ma grande attenzione alla necessità di una maggiore coerenza tra programmazione finanziaria e fabbisogni del sistema nazionale di istruzione. È la sin…"
+    },
+    {
+      "id": "news_23203ceab72c",
+      "title": "Legge di bilancio 2027 in Gazzetta Ufficiale: ecco cosa cambia per la scuola – SCARICA IL TESTO",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/legge-di-bilancio-2027-in-gazzetta-ufficiale-ecco-cosa-cambia-per-la-scuola-scarica-il-testo",
+      "summary": "La Legge di Bilancio 2027 è stata pubblicata in Gazzetta Ufficiale nella serata del 30 dicembre. Il provvedimento arriva così al traguardo dopo il via libera definitivo del Senato, che il 29 dicembre lo ha approvato con 107 voti favorevoli…"
+    },
+    {
+      "id": "news_b0d0577c5100",
+      "title": "Ricognizione inventariale, scadenza 31 dicembre. E se non si riesce a rispettare questo termine?",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/ricognizione-inventariale-scadenza-31-dicembre-e-se-non-si-riesce-a-rispettare-questo-termine",
+      "summary": "La ricognizione dei beni va fatta entro cinque anni dalla precedente. Se l’ultima è riferita al 31 dicembre 2021, il termine cade il 31 dicembre. Se è più recente, la scadenza è successiva. Per questa verifica la commissione non è obbligat…"
+    },
+    {
+      "id": "news_95b4a9dc9613",
+      "title": "Quota 64, Fornero: “Si insiste sulle pensioni come fosse una priorità. Smettere di lavorare prima è una libertà, ma l’importo si riduce”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/quota-64-fornero-si-insiste-sulle-pensioni-come-fosse-una-priorita-smettere-di-lavorare-prima-e-una-liberta-ma-limporto-si-riduce",
+      "summary": "Nella legge di Bilancio 2027, oltre allo stop ai tagli alla scuola c’è anche la possibilità di andare in pensione a 64 anni. I requisiti? Come riporta La Repubblica, si tratta di 39 anni di contributi per gli uomini, 38 per le donne. Elsa…"
+    },
+    {
+      "id": "news_82bb4fc78b82",
+      "title": "Iscrizioni scolastiche 2027/2028, nessuna precedenza a chi presenta prima la domanda: vale anche l’ultimo giorno utile",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-2027-2028-nessuna-precedenza-a-chi-presenta-prima-la-domanda-vale-anche-lultimo-giorno-utile",
+      "summary": "Presentare la domanda di iscrizione scolastica il primo giorno oppure aspettare l’ultimo giorno utile non fa alcuna differenza: le richieste vengono trattate senza tenere conto dell’ordine cronologico di presentazione. A chiarirlo è il Min…"
+    },
+    {
+      "id": "news_c8593b1b5bb0",
+      "title": "Stipendio docenti gennaio 2027, importo visibile su NoiPa: aumenti presenti?",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2026-12-31",
+      "url": "https://www.tecnicadellascuola.it/stipendio-docenti-gennaio-2027-importo-visibile-su-noipa-aumenti-presenti",
+      "summary": "Stipendio docenti gennaio 2027: il 29 dicembre c’è stata, su NoiPA, l’emissione ordinaria che dovrebbe includere gli aumenti previsti in seguito alla firma della parte economica del Contratto Scuola 2025/2027. L’importo netto totale del ce…"
+    },
     {
       "id": "news_749bb83d7fc2",
       "title": "Terzo valico, accordo tra Fs e Webuild, ripresa dei lavori dal 4 gennaio",
@@ -30,24 +408,6 @@
       "summary": "Ascoltate le richieste dei sindacati"
     },
     {
-      "id": "news_200b58c6e510",
-      "title": "A Saipem contratto offshore in Africa subsahariana da 3 miliardi dollari",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/a-saipem-contratto-offshore-in-africa-subsahariana-da-3-miliardi-dollari_406ee187-9de0-4bb3-b17e-9a19259e8c32.html",
-      "summary": "Per le attività preliminari fino ad un valore massimo di 600 milioni"
-    },
-    {
-      "id": "news_6f190ac325ce",
-      "title": "Il prezzo del gas viaggia in calo a 63 euro al megawattora",
-      "source_name": "ANSA Economia",
-      "category": "Mercato del Lavoro",
-      "published_at": "2026-12-30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/il-prezzo-del-gas-viaggia-in-calo-a-63-euro-al-megawattora_9c6d1c61-5792-4ffc-b2df-0970ef2f836b.html",
-      "summary": "Ad Amsterdam i contratti Ttf cedono l'1,27 per cento"
-    },
-    {
       "id": "news_3b59444995ce",
       "title": "Accordo con Lendlease, Principia si riprende 112mila mq nel quartiere Mind",
       "source_name": "Il Sole 24 Ore",
@@ -57,103 +417,67 @@
       "summary": "Principia e Lendlease hanno chiuso un accordo che apre una nuova fase di sviluppo di Mind, Milano Innovation District, grazie al quale Principia assume la piena proprietà di aree per..."
     },
     {
-      "id": "news_b34f90f1b7b4",
-      "title": "I robot si allenano in una palestra di 600 metri quadri a Padova",
-      "source_name": "Il Sole 24 Ore",
-      "category": "Economia & Lavoro",
+      "id": "news_ed42bfb285a2",
+      "title": "Riforma della disabilità: novità per i medici certificatori",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-30",
-      "url": "https://www.ilsole24ore.com/art/i-robot-si-allenano-una-palestra-600-metri-quadri-padova-AJKvx4zC",
-      "summary": "Iniziativa di Human Robotics, startup milanese - Allenamenti mirati, dalla sicurezza sul lavoro all’assistenza domiciliare, dalla Gdo all’agricoltura"
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-novit-per-i-medici-certificatori.html",
+      "summary": ""
     },
     {
-      "id": "news_3f7f8cf87a50",
-      "title": "Manovra 2027, legge in Gazzetta Ufficiale: salvi quasi 7mila posti tra docenti e ATA, bonus paritarie fino a 1.500 euro, 500 euro per strumenti musicali, pensioni Quota 64. TESTO",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
+      "id": "news_92bfe5ac3d35",
+      "title": "Screening patologie oncologiche e cardiovascolari 2026-2027: il bando",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/manovra-2027-legge-in-gazzetta-ufficiale-dalle-misure-per-la-scuola-a-quelle-per-le-famiglie-testo/",
-      "summary": "La Legge di Bilancio 2027 è ufficialmente entrata in vigore: dopo il via libera definitivo del Parlamento di martedì 29 dicembre, il provvedimento è stato pubblicato sulla Gazzetta Ufficiale come legge n. 242 del 30 dicembre (Bilancio di p…"
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.screening-patologie-oncologiche-e-cardiovascolari-2026-2027-il-bando.html",
+      "summary": ""
     },
     {
-      "id": "news_3b65a15fdf20",
-      "title": "“Due motivi per fare l’insegnante e due per cambiare mestiere”: cosa serve per essere docenti efficaci",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
+      "id": "news_81157604703c",
+      "title": "SISDA: dal 1° gennaio 2027 procedure valide in tutta Italia",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/due-motivi-per-fare-linsegnante-e-due-per-cambiare-mestiere-cosa-serve-per-essere-docenti-efficaci/",
-      "summary": "Ridurre l'insegnamento alle ore frontali o alla trasmissione di nozioni preconfezionate significa non coglierne la natura più profonda: nel suo intervento, la_prof_del_professionale ribalta i luoghi comuni sulla cattedra e ricorda che il v…"
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.sisda-dal-1-gennaio-2027-procedure-valide-in-tutta-italia.html",
+      "summary": ""
     },
     {
-      "id": "news_c3e8d8cc9f4b",
-      "title": "Addio alla gavetta, non più esecutori ma progettisti: come l’IA del 2026 cambierà scuola, lavoro e relazioni. Siamo pronti al futuro che ci attende?",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
+      "id": "news_6f9119756610",
+      "title": "Cessione del quinto: rideterminazione oneri 2027",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/addio-alla-gavetta-non-piu-esecutori-ma-progettisti-come-lia-del-2026-cambiera-scuola-lavoro-e-relazioni-siamo-pronti-al-futuro-che-ci-attende/",
-      "summary": "Nel corso del 2026 la diffusione di sistemi di intelligenza artificiale capaci di operare autonomamente sui computer, l'aumento dei contenuti generati in serie online e il ricorso massiccio ai chatbot da parte dei minori hanno modificato i…"
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.cessione-del-quinto-rideterminazione-oneri-2027.html",
+      "summary": ""
     },
     {
-      "id": "news_fb16974b4acd",
-      "title": "Docente salta gli esami di recupero estivi e viene licenziato, il giudice lo reintegra con 10 giorni di stop senza stipendio: “Atteggiamento di insubordinazione, ma pena eccessiva”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
+      "id": "news_6a3fdb24b153",
+      "title": "Portale della Famiglia: personalizzazione dei contenuti",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/docente-salta-gli-esami-di-recupero-estivi-e-viene-licenziato-il-giudice-lo-reintegra-con-10-giorni-di-stop-senza-stipendio-atteggiamento-di-insubordinazione-ma-pena-eccessiva/",
-      "summary": "Tre giorni di assenza ingiustificata durante gli esami di recupero estivi non bastano per licenziare un insegnante, ma giustificano il massimo della sospensione disciplinare."
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.portale-della-famiglia-personalizzazione-dei-contenuti.html",
+      "summary": ""
     },
     {
-      "id": "news_9095826038f5",
-      "title": "Caregiver familiari, cosa prevede la nuova legge. Tutti gli esempi pratici: come funziona per congedi, orari e part-time",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
+      "id": "news_011c0730a6b5",
+      "title": "Assegno unico e universale: calendario dei pagamenti 2027",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/caregiver-familiari-ecco-cosa-prevede-la-nuova-legge-tutti-gli-esempi-pratici-come-funziona-davvero-per-congedi-orari-e-part-time/",
-      "summary": "È entrata in vigore la legge 29 dicembre 2026, n. 239 (pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre), che introduce una disciplina organica per il riconoscimento e la tutela dei caregiver familiari."
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-calendario-dei-pagamenti-2027.html",
+      "summary": ""
     },
     {
-      "id": "news_8666ceeacc85",
-      "title": "“Sanzioni per chi fa comizi”, la risposta di Valditara alla Gilda: “Studenti liberi di segnalare al preside chi tradisce il ruolo di educatore”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
+      "id": "news_ac224e17affa",
+      "title": "Pensioni 2027: i nuovi importi",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/sanzioni-per-chi-fa-comizi-la-risposta-di-valditara-alla-gilda-studenti-liberi-di-segnalare-al-preside-che-tradisce-il-ruolo-di-educatore/",
-      "summary": "Il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha risposto all’appello del coordinatore della Gilda degli Insegnanti, Carlo Castellana, ribadendo il diritto degli studenti a segnalare al dirigente scolastico eventuali compor…"
-    },
-    {
-      "id": "news_f575aab705d5",
-      "title": "Il potere delle parole contro le fragilità: “Canzone contro la paura” di Brunori Sas tra i banchi di scuola. Insegnare con le canzoni",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/il-potere-delle-parole-contro-le-fragilita-canzone-contro-la-paura-di-brunori-sas-tra-i-banchi-di-scuola-insegnare-con-le-canzoni/",
-      "summary": "Nell'era dell'iperconnessione e della costante ricerca della perfezione esteriore, parlare di insicurezze e vulnerabilità ai preadolescenti può risultare una sfida complessa, ma necessaria. La musica cantautorale contemporanea offre però p…"
-    },
-    {
-      "id": "news_c0469bfd348f",
-      "title": "Adolescenti e social, dopo Meta tocca a Snapchat: accordo fino a 500 milioni di dollari e limiti di tempo sull’app",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/adolescenti-e-social-dopo-meta-tocca-a-snapchat-accordo-fino-a-500-milioni-di-dollari-e-limiti-di-tempo-sullapp/",
-      "summary": "Snapchat metterà un limite al tempo che gli adolescenti possono trascorrere sull'app. È uno degli impegni presi da Snap, la società proprietaria, per chiudere le contestazioni di 39 procuratori generali degli Stati Uniti: l'accusa era di a…"
-    },
-    {
-      "id": "news_dd5da53f5fa5",
-      "title": "Istruzione e formazione, il 65% dei lavoratori avrà bisogno di aggiornarsi entro il 2032. Tredici su cento rischiano di non ricevere la formazione necessaria",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/istruzione-e-formazione-il-65-dei-lavoratori-avra-bisogno-di-aggiornarsi-entro-il-2032-tredici-su-cento-rischiano-di-non-ricevere-la-formazione-necessaria/",
-      "summary": "È quanto emerge dal Future of Jobs Report 2027 del World Economic Forum, che analizza le prospettive di evoluzione delle competenze professionali e delle strategie formative dei datori di lavoro fino al 2032. L'articolo Istruzione e formaz…"
-    },
-    {
-      "id": "news_1fcbbda51657",
-      "title": "Garante privacy, impennata “preoccupante” di data breach: oltre 2.800 casi da novembre. Che cosa deve fare chi subisce una violazione",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.orizzontescuola.it/garante-privacy-impennata-preoccupante-di-data-breach-oltre-2-800-casi-da-novembre-che-cosa-deve-fare-chi-subisce-una-violazione/",
-      "summary": "Il Garante per la protezione dei dati personali ha lanciato l'allarme sui data breach, gli incidenti informatici che espongono i dati delle persone a chi non dovrebbe vederli."
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensioni-2027-i-nuovi-importi.html",
+      "summary": ""
     },
     {
       "id": "news_a577c796eb77",
@@ -201,219 +525,12 @@
       "summary": "Sul portale dell’Associazione Nazionale Presidi, arriva un bilancio dell’anno 2026, ormai al termine, dal punto di vista dei dirigenti scolastici. Un anno che si chiude tra progressi contrattuali e una legge di bilancio molto deludente, sp…"
     },
     {
-      "id": "news_1a559d0afc65",
-      "title": "Buffon torna a scuola dopo il diploma comprato: “Sto studiando fino a sette ore al giorno, la notte penso a Rosso Malpelo”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/buffon-diploma-comprato",
-      "summary": "Il portiere campione del mondo del 2006 Gianluigi Buffon, 48 anni, ha rilasciato un’intervista a Will Media nel podcast “Mezzo Pieno“, in cui ha parlato del suo grande rammarico, quello di aver comprato un diploma di maturità falso, annunc…"
-    },
-    {
-      "id": "news_50a7620031ce",
-      "title": "I docenti non possono fare politica in classe, vale anche per Valditara quando entra nelle scuole. L’altolà di Corlazzoli sul Fatto Quotidiano",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/i-docenti-non-possono-fare-politica-in-classe-vale-anche-per-valditara-quando-entra-nelle-scuole-laltola-di-corlazzoli-sul-fatto-quotidiano",
-      "summary": "Se gli studenti devono denunciare episodi di indottrinamento da parte dei propri insegnanti, gli stessi dovrebbero denunciare anche i ministri che entrano nelle scuole con le spillette di partito facendo propaganda. È questa la provocazion…"
-    },
-    {
-      "id": "news_dcf873a83950",
-      "title": "Carta Docente 2027, Castellana (Gilda): “C’è chi pensa che gli scioperi non servano, intanto nel Decreto Milleproroghe sono comparse risorse”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/carta-docente-2027-castellana-gilda-ce-chi-pensa-che-gli-scioperi-non-servano-intanto-nel-decreto-milleproroghe-sono-comparse-risorse",
-      "summary": "Il 22 dicembre il Decreto Milleproroghe è approdato al Consiglio dei Ministri, che ha lo approvato, come riporta Ansa, insieme alla Nota di variazioni di Bilancio, necessaria per l’approvazione della manovra in Parlamento. Come al solito,…"
-    },
-    {
-      "id": "news_b745dbf8611c",
-      "title": "Educazione ambientale, non basta parlarne in aula: la gita alla Casa delle Farfalle a Viagrande, un luogo magico per alunni e docenti",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/educazione-ambientale-non-basta-parlarne-in-aula-la-gita-alla-casa-delle-farfalle-a-viagrande-un-luogo-magico-per-alunni-e-docenti",
-      "summary": "Avvicinare gli studenti alla biodiversità significa aiutarli a comprendere quanto sia prezioso e delicato l’equilibrio della natura. Ma per trasmettere davvero il rispetto per l’ambiente non basta parlarne sui libri: occorre dare ai ragazz…"
-    },
-    {
-      "id": "news_da422a4698a1",
-      "title": "Quale scuola nel 2027? Concorsi, assunzioni, contratto, pensioni, Nuove Indicazioni Nazionali: tante novità in arrivo – VIDEO",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/quale-scuola-nel-2027-concorsi-assunzioni-contratto-pensioni-nuove-indicazioni-nazionali-tante-novita-in-arrivo-video",
-      "summary": "Il 2026 va in archivio, pronto a lasciare spazio al nuovo anno. Il 2027 sta per iniziare e come sempre, sono tanti i temi legati alla scuola. Il vecchio anno lascerà in eredità alcune novità in arrivo dal Decreto scuola (ad esempio il tett…"
-    },
-    {
-      "id": "news_f4fb4b57963b",
-      "title": "Le notizie sulla scuola per docenti e dirigenti nella tua email: iscriviti alle newsletter della Tecnica della Scuola",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/le-notizie-sulla-scuola-per-docenti-e-dirigenti-nella-tua-email-iscriviti-alle-newsletter-della-tecnica-della-scuola",
-      "summary": "Circolari, riforme, scadenze, concorsi, didattica, inclusione, intelligenza artificiale, stipendi, graduatorie. Per chi lavora nella scuola, restare aggiornati è diventato quasi un secondo lavoro. E spesso il problema non è la mancanza di…"
-    },
-    {
-      "id": "news_4c13f9a87957",
-      "title": "Prof registrata in classe, caro Ministro lasciamo gli insegnanti in pace: appello di Castellana (Gilda) a Valditara",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/prof-registrata-in-classe-caro-ministro-lasciamo-gli-insegnanti-in-pace-appello-di-castellana-gilda-a-valditara",
-      "summary": "In seguito alla vicenda degli audio registrati in classe che hanno riguardato la docente di San Severo, è intervenuto il coordinatore nazionale della Gilda degli Insegnanti Vito Carlo Castellana con un post su Facebook: “La becera propagan…"
-    },
-    {
-      "id": "news_67719311de49",
-      "title": "Audio docente contro Meloni, colpo di scena: stop alla sospensione dell’alunna che lo ha registrato, la decisione della dirigente",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/audio-docente-contro-meloni-colpo-di-scena-stop-alla-sospensione-dellalunna-che-lo-ha-registrato-la-decisione-della-dirigente",
-      "summary": "Il caso dell’audio di una docente contro Meloni in una scuola pugliese continua a fare notizia: come riporta RaiNews, è stata bloccata la sospensione di cinque giorni nei confronti della studentessa che lo ha registrato in classe. La dirig…"
-    },
-    {
-      "id": "news_f3efc7fff517",
-      "title": "Scuole vandalizzate a Natale, nuovo caso in Umbria. “Inquietante, volevano solo danneggiare e imbrattare”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/scuole-vandalizzate-a-natale-nuovo-caso-in-umbria-inquietante-volevano-solo-danneggiare-e-imbrattare",
-      "summary": "Ancora atti vandalici nelle scuole italiane durante le chiusure natalizie. L’ultimo caso arriva da un piccolo paese dell’Umbria, dove ignoti hanno devastato una secondaria di primo grado, non per sottrarre attrezzature o altri oggetti di v…"
-    },
-    {
-      "id": "news_495555faa60a",
-      "title": "Pensioni scuola, svolta della Cassazione: sì al trattenimento in servizio fino a 71 anni per chi non ha il minimo contributivo",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/pensioni-scuola-svolta-della-cassazione-si-al-trattenimento-in-servizio-fino-a-71-anni-per-chi-non-ha-il-minimo-contributivo",
-      "summary": "Con la sentenza n. 31889 del 15 dicembre 2026, la Sezione Lavoro della Corte di Cassazione ha disposto che il personale scolastico privo dei requisiti contributivi minimi ha diritto a restare in servizio anche oltre i 70 anni, fino al ragg…"
-    },
-    {
-      "id": "news_fcaa1d47735a",
-      "title": "Stipendio docenti gennaio 2027, quando è visibile l’importo?",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/stipendio-docenti-gennaio-2027-quando-e-visibile-limporto",
-      "summary": "Stipendio docenti gennaio 2027, da ieri, 29 dicembre 2026, è prevista su NoiPA l’emissione ordinaria che dovrebbe includere gli aumenti previsti in seguito alla firma della parte economica del Contratto Scuola 2025/2027. In particolare, da…"
-    },
-    {
-      "id": "news_d75664d39f92",
-      "title": "Divieto dell’utilizzo del cellulare in classe, troppo spesso viene infranto come anche i recenti casi di cronaca dimostrano",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/divieto-dellutilizzo-del-cellulare-in-classe-troppo-spesso-viene-infranto-come-anche-i-recenti-casi-di-cronaca-dimostrano",
-      "summary": "Non sono passati nemmeno due anni da quando il Ministro dell’istruzione del Merito, Giuseppe Valditara, aveva emanato la circolare MIM n. 3392 del 16 giugno 2025 sul divieto dell’utilizzo dei cellulari in classe. Tale divieto è già stato r…"
-    },
-    {
-      "id": "news_f098017e9eaa",
-      "title": "Prof. registrata in classe, Manzi (PD): “Valditara smetta di alimentare clima di sospetto, distrugge la fiducia tra ragazzi e docenti”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/prof-registrata-in-classe-manzi-pd-valditara-smetta-di-alimentare-clima-di-sospetto-distrugge-la-fiducia-tra-ragazzi-e-docenti",
-      "summary": "“Il ministro Valditara invita gli studenti a denunciare i propri insegnanti e la chiama libertà. È l’esatto contrario: è la scuola in cui il docente è un sospettato, lo studente un informatore e l’aula un luogo da sorvegliare. Un’idea che…"
-    },
-    {
-      "id": "news_eb6ce7268781",
-      "title": "Valditara: “Crediamo nei giovani, nei loro talenti e nei loro sogni”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/valditara-crediamo-nei-giovani-nei-loro-talenti-e-nei-loro-sogni",
-      "summary": "“Crediamo nei nostri giovani, nei loro talenti, nei loro sogni”. È il messaggio che il ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha affidato ai social con un video che celebra le nuove generazioni, assicurando l’impegno pe…"
-    },
-    {
-      "id": "news_4f70237a6b6f",
-      "title": "ATA, posti aggiuntivi al palo. FLC CGIL: “Grave che le scuole aspettino ancora”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/ata-posti-aggiuntivi-al-palo-flc-cgil-grave-che-le-scuole-aspettino-ancora",
-      "summary": "Quattro mesi dopo l’avvio delle lezioni, in diverse regioni gli incarichi ATA aggiuntivi per le scuole dimensionate non sono ancora partiti. A segnalarlo è la FLC CGIL, che chiama in causa il Ministero per i 19 milioni di euro ripartiti co…"
-    },
-    {
-      "id": "news_d21598fef8f2",
-      "title": "Docente registrata in classe, Luigi Sofia contro Valditara: “E se la propaganda la facesse proprio il ministro?”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/docente-registrata-in-classe-luigi-sofia-contro-valditara-e-se-la-propaganda-la-facesse-proprio-il-ministro",
-      "summary": "“Nessun docente dovrebbe indottrinare i propri studenti. Ma educare al pensiero critico significa anche insegnare a mettere in discussione il potere e le sue scelte, indipendentemente da chi governa”. Sono le parole affidate ai social da L…"
-    },
-    {
-      "id": "news_74efbce53ab0",
-      "title": "Prof registrata in classe, eurodeputato di Fdi invita la studentessa sospesa a Bruxelles: “Difendiamo libertà di pensiero dei giovani”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/prof-registrata-in-classe-eurodeputato-di-fdi-invita-la-studentessa-sospesa-a-bruxelles-difendiamo-liberta-di-pensiero-dei-giovani",
-      "summary": "Non si placano le polemiche sul caso della docente registrata da una sua alunna durante una lezione, mentre criticava il governo Meloni. Dopo la sospensione di cinque giorni a carico della giovane, e dopo l’intervento del ministro dell’Ist…"
-    },
-    {
-      "id": "news_e7390fca398a",
-      "title": "Pensioni quota 64, Fornero contro la manovra: “Incoraggiare chi ha i requisiti è un errore profondo, a pagare saranno i giovani”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/pensioni-quota-64-fornero-contro-la-manovra-incoraggiare-chi-ha-i-requisiti-e-un-errore-profondo-a-pagare-saranno-i-giovani",
-      "summary": "La legge di bilancio appena approvata in via definitiva dal Senato non convince Elsa Fornero. Ospite di In Onda, su La7, il 29 dicembre, l’economista ed ex ministra del Lavoro del governo Monti ha parlato di un provvedimento “di corto ragg…"
-    },
-    {
-      "id": "news_ee73337e6460",
-      "title": "Perché rallentare è l’unico modo per salvare la scuola",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/perche-rallentare-e-lunico-modo-per-salvare-la-scuola",
-      "summary": "Viviamo in un’epoca che ha trasformato la velocità in una virtù morale e l’accelerazione in un imperativo categorico. Questa frenesia ha invaso le aule scolastiche come un gas inodore, sostituendo il tempo dell’apprendimento con il tempo d…"
-    },
-    {
-      "id": "news_daca36a0ab6a",
-      "title": "Tredicesima e supplenze brevi: i controlli dell’ufficio personale della scuola",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/tredicesima-e-supplenze-brevi-i-controlli-dellufficio-personale-della-scuola",
-      "summary": "Nel mese di dicembre, l’amministrazione delle supplenze brevi e saltuarie richiede all’ufficio del personale particolare rigore nella gestione di un adempimento retributivo complesso: la determinazione e la liquidazione della tredicesima m…"
-    },
-    {
-      "id": "news_ca0d7b6c6f6f",
-      "title": "Concorso docenti 2027, scadenza domanda 30 dicembre: a che ora?",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-scadenza-domanda-30-dicembre-a-che-ora",
-      "summary": "Fino a oggi, 30 dicembre, è possibile presentare le domande di partecipazione ai concorsi per docenti 2027. Su InPa è stato pubblicato il relativo bando per quanto riguarda posti comuni e di sostegno di infanzia e primaria e un altro per q…"
-    },
-    {
-      "id": "news_a08bb34ec4ea",
-      "title": "Iscrizioni scuola 2027/2028, anche senza codice fiscale è possibile iscrivere i figli: ecco cosa prevede il MIM",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-30",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028-anche-senza-codice-fiscale-e-possibile-iscrivere-i-figli-ecco-cosa-prevede-il-mim",
-      "summary": "Anche i genitori stranieri privi di codice fiscale e le famiglie con figli appena arrivati in Italia possono procedere con l’iscrizione scolastica. In alcuni casi, però, è necessario rivolgersi direttamente alla scuola, mentre per i minori…"
-    },
-    {
       "id": "news_e7415043fec3",
       "title": "Addizionale sui diritti di imbarco: indicazioni per i gestori",
       "source_name": "INPS News",
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-29",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.addizionale-sui-diritti-di-imbarco-indicazioni-per-i-gestori.html",
-      "summary": ""
-    },
-    {
-      "id": "news_50c13b875147",
-      "title": "Borse di studio universitarie e di specializzazione 2024-2025: bando",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-29",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.borse-di-studio-universitarie-e-di-specializzazione-2024-2025-bando.html",
       "summary": ""
     },
     {
@@ -426,6 +543,15 @@
       "summary": ""
     },
     {
+      "id": "news_50c13b875147",
+      "title": "Borse di studio universitarie e di specializzazione 2024-2025: bando",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-29",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.borse-di-studio-universitarie-e-di-specializzazione-2024-2025-bando.html",
+      "summary": ""
+    },
+    {
       "id": "news_6f8f4f15dc2c",
       "title": "Sicurezza stradale, siglata a Trento una convenzione tra Inail e Automobile Club",
       "source_name": "INAIL News",
@@ -433,33 +559,6 @@
       "published_at": "2026-12-29",
       "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.sicurezza-stradale--siglata-a-trento-una-convenzione-tra-inail-e-automobile-club.html",
       "summary": "L’accordo prevede iniziative rivolte a lavoratori, aziende e studenti per la promozione della sicurezza, prevenzione degli incidenti stradali e infortuni in itinere"
-    },
-    {
-      "id": "news_9f6a6ebca3a4",
-      "title": "Studentessa “documenta” le critiche della docente contro il Governo; il centro-destra la difende, sarà necessario sentire la Corte Costituzionale?",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-29",
-      "url": "https://www.tecnicadellascuola.it/studentessa-documenta-le-critiche-della-docente-contro-il-governo-il-centro-destra-la-difende-sara-necessario-sentire-la-corte-costituzionale",
-      "summary": "Il caso della studentessa di un liceo pugliese che ha usato il cellulare per riprendere uno stralcio dell’intervento di un insegnante che aveva criticato il Governo Meloni ha provocato anche la reazione del ministro Valditara che ha tentat…"
-    },
-    {
-      "id": "news_8641f82bbf61",
-      "title": "Iscrizioni 2027/2028, le novità introdotte: il latino nella scuola di I grado, i nuovi Licei Tecnologici, i quadri orari e gli stranieri nelle classi",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-29",
-      "url": "https://www.tecnicadellascuola.it/iscrizioni-2027-2028-le-novita-introdotte-il-latino-nella-scuola-di-i-grado-i-nuovi-licei-tecnologici-i-quadri-orari-e-gli-stranieri-nelle-classi",
-      "summary": "Con la pubblicazione della Nota prot. n. 222952 del 22 dicembre 2026, il Ministero dell’Istruzione e del Merito ha indicato le regole da adottare per le iscrizioni all’anno scolastico 2027/2028. Le domande potranno essere presentate dalle…"
-    },
-    {
-      "id": "news_0e4448d762f9",
-      "title": "In Sicilia la metà della popolazione non è arrivata al diploma: i dati del censimento della popolazione Istat",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-29",
-      "url": "https://www.tecnicadellascuola.it/in-sicilia-la-meta-della-popolazione-non-e-arrivata-al-diploma-i-dati-del-censimento-della-popolazione-istat",
-      "summary": "Sono dati preoccupanti quelli che arrivano dal Censimento permanente della popolazione 2025 dell’Istat e che riguardano i divari ancora fin troppo presenti tra la Sicilia e il resto del Paese. La metà della popolazione dell’isola infatti,…"
     },
     {
       "id": "news_9becc3336ebb",
@@ -516,15 +615,6 @@
       "summary": ""
     },
     {
-      "id": "news_be86833735db",
-      "title": "Settore artigianato: chiarimenti su adesione al FSBA e inquadramento",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-24",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.settore-artigianato-chiarimenti-su-adesione-al-fsba-e-inquadramento.html",
-      "summary": ""
-    },
-    {
       "id": "news_427ddc9ae3f5",
       "title": "Campagna Solleciti RED 2025: al via la video guida personalizzata",
       "source_name": "INPS News",
@@ -540,6 +630,15 @@
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-24",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.operazioni-di-conguaglio-2026-le-istruzioni.html",
+      "summary": ""
+    },
+    {
+      "id": "news_be86833735db",
+      "title": "Settore artigianato: chiarimenti su adesione al FSBA e inquadramento",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
+      "published_at": "2026-12-24",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.settore-artigianato-chiarimenti-su-adesione-al-fsba-e-inquadramento.html",
       "summary": ""
     },
     {
@@ -838,33 +937,6 @@
       "published_at": "2026-12-17",
       "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.a-cagliari--presentate-le-linee-guida-per-la-prevenzione-del-rischio-da-calore-nel-polo-industriale-di-sarroch.html",
       "summary": "Il convegno ha illustrato i risultati del progetto “Lavoro Sicuro”, promosso da Confindustria Sardegna Meridionale e dalla Direzione regionale Inail Sardegna"
-    },
-    {
-      "id": "news_d7287decb60b",
-      "title": "Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-16",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-l-osservatorio-con-i-dati-di-ottobre-2026.html",
-      "summary": ""
-    },
-    {
-      "id": "news_37f20a41ab51",
-      "title": "Visit PNRR-Lavoro: pubblicata la graduatoria degli idonei",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-16",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.visit-pnrr-lavoro-pubblicata-la-graduatoria-degli-idonei.html",
-      "summary": ""
-    },
-    {
-      "id": "news_4d2ea7e94d03",
-      "title": "Sport e reinserimento: a Lamezia Terme l’open day Inail-Cip Calabria 2026",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-16",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.sport-e-reinserimento-a-lamezia-terme-l-open-day-inail-cip-calabria-2026.html",
-      "summary": "Al Centro protesi Inail una giornata dedicata allo sport paralimpico come strumento di riabilitazione e reinserimento sociale, con le testimonianze di atleti e attività sportive aperte ai partecipanti"
     }
   ]
 }
