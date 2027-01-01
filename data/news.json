@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:57:14Z",
+  "generated_at": "2027-01-01T23:55:08Z",
   "count": 96,
   "sources": [
     "ANSA Economia",
@@ -21,6 +21,51 @@
       "summary": "Confermate le detrazioni per le ristrutturazioni e le agevolazioni sui mobili"
     },
     {
+      "id": "news_2e63e15a5dfb",
+      "title": "“Glielo dia”, dice Galimberti: perché secondo il filosofo negare il cellulare in quarta elementare isola i bambini dalla classe",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-01",
+      "url": "https://www.orizzontescuola.it/glielo-dia-dice-galimberti-perche-secondo-il-filosofo-negare-il-cellulare-in-quarta-elementare-isola-i-bambini-dalla-classe/",
+      "summary": "Intervenuto nel programma Lezioni private di Luca Sommi per approfondire il tema della paura e dell'angoscia, il filosofo Umberto Galimberti ha analizzato il modo in cui la tecnologia ha trasformato l'esistenza contemporanea, soffermandosi…"
+    },
+    {
+      "id": "news_267581f1e311",
+      "title": "Perché leggere ai bambini è “un dono magico”: le tre dimensioni della lettura condivisa spiegate da Alberto Pellai",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-01",
+      "url": "https://www.orizzontescuola.it/perche-leggere-ai-bambini-e-un-dono-magico-le-tre-dimensioni-della-lettura-condivisa-spiegate-da-alberto-pellai/",
+      "summary": "Sfogliare un albo illustrato insieme a un bambino non è soltanto un piacevole passatempo prima della nanna, ma uno degli strumenti più efficaci per accompagnarne la crescita interiore. Ospite della trasmissione Geo su Rai Tre, lo psicotera…"
+    },
+    {
+      "id": "news_c28afb6d622e",
+      "title": "Ansia scolastica, come devono collaborare scuola e famiglia? La psicologa: “Ognuno con il proprio ruolo”",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-01",
+      "url": "https://www.orizzontescuola.it/ansia-scolastica-come-devono-collaborare-scuola-e-famiglia-la-psicologa-ognuno-con-il-proprio-ruolo/",
+      "summary": "A evidenziarlo è stata Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, il format di Orizzonte Scuola condotto da Francesco Bunetto."
+    },
+    {
+      "id": "news_722edc4f15aa",
+      "title": "Borse di studio INPS per università e specializzazione 2024/25, domande dal 26 gennaio al 25 febbraio",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-01",
+      "url": "https://www.orizzontescuola.it/borse-di-studio-inps-per-universita-e-specializzazione-2024-25-domande-dal-26-gennaio-al-25-febbraio/",
+      "summary": "L'INPS ha pubblicato il bando di concorso “Borse di studio per corsi universitari di laurea e corsi universitari di specializzazione post lauream 2024-2025”, destinato a sostenere gli studenti nei percorsi di formazione universitaria e di…"
+    },
+    {
+      "id": "news_5c069be58854",
+      "title": "Smartphone, 50 minuti a notte per gli adolescenti anche se il giorno dopo c’è scuola: è lui a rubare il sonno o lo si usa perché non si dorme? Lo studio",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-01",
+      "url": "https://www.orizzontescuola.it/smartphone-50-minuti-a-notte-per-gli-adolescenti-anche-se-il-giorno-dopo-ce-scuola-e-lui-a-rubare-il-sonno-o-lo-si-usa-perche-non-si-dorme-lo-studio/",
+      "summary": "Cinquanta minuti. È il tempo che un gruppo di adolescenti americani ha passato in media con lo smartphone in mano tra le dieci di sera e le sei del mattino, nelle notti in cui il giorno dopo c'era scuola."
+    },
+    {
       "id": "news_10ba70c3d8ef",
       "title": "Minori, più di 1 su 4 a rischio povertà o esclusione sociale: il report Unicef",
       "source_name": "Orizzonte Scuola",
@@ -31,7 +76,7 @@
     },
     {
       "id": "news_ad2cfb10e23e",
-      "title": "“Abbiamo fatto un guaio enorme”, Nicola Gratteri contro le serie TV violente imitate dai ragazzi: “Si dia spazio a figure positive come docenti, poliziotti o sacerdoti”",
+      "title": "“Abbiamo fatto un guaio enorme”, Gratteri contro le serie TV violente imitate dai ragazzi: “Si dia spazio a figure positive come docenti, poliziotti o sacerdoti”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2027-01-01",
@@ -40,7 +85,7 @@
     },
     {
       "id": "news_4ee2c0a65374",
-      "title": "“Il docente di oggi non è più un modello”, lo sfogo di Filippo Caccamo su stipendi bassi, perdita di autorevolezza e ragazzi che vogliono solo essere ricchi",
+      "title": "“Il docente di oggi non è più un modello”, lo sfogo di Caccamo su stipendi bassi, perdita di autorevolezza e ragazzi che vogliono solo essere ricchi",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2027-01-01",
@@ -49,7 +94,7 @@
     },
     {
       "id": "news_60a953b3e907",
-      "title": "“Meno nozioni e più pensiero”, la sfida di Franco Lorenzoni contro la didattica trasmissiva: “La fretta uccide la curiosità”",
+      "title": "“Meno nozioni e più pensiero”, la sfida di Lorenzoni contro la didattica trasmissiva: “La fretta uccide la curiosità”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2027-01-01",
@@ -58,7 +103,7 @@
     },
     {
       "id": "news_8c4a3f215a26",
-      "title": "“L’eccellenza come unico traguardo”, perché secondo Stefania Andreoli gli adolescenti temono il fallimento: “Troppa pressione spegne i ragazzi”",
+      "title": "“L’eccellenza come unico traguardo”, perché secondo Andreoli gli adolescenti temono il fallimento: “Troppa pressione spegne i ragazzi”",
       "source_name": "Orizzonte Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2027-01-01",
@@ -66,49 +111,22 @@
       "summary": "Crisi di panico prima di una prova, timore costante di deludere e senso di inadeguatezza legato al rendimento: è la fotografia della salute mentale giovanile tracciata dalla psicoterapeuta Stefania Andreoli."
     },
     {
-      "id": "news_2d0f4e7a172d",
-      "title": "Nuovi bonus in arrivo: dal 2027 sconti su scuole paritarie, strumenti musicali, casa e famiglie con il via libera alla Manovra",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_5771ec6abf31",
+      "title": "Mattarella agli italiani: date più fiducia ai giovani sognatori, meno all’intelligenza artificiale priva di sentimento e portatrice d’odio",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/nuovi-bonus-in-arrivo-dal-2027-sconti-su-scuole-paritarie-strumenti-musicali-casa-e-famiglie-con-il-via-libera-alla-manovra/",
-      "summary": "Con il via libera definitivo del Senato alla nuova Manovra finanziaria per il 2027 e la pubblicazione in Gazzetta Ufficiale entrano in vigore e vengono prorogate numerose agevolazioni fiscali e contributi diretti destinati a famiglie, stud…"
+      "url": "https://www.tecnicadellascuola.it/mattarella-agli-italiani-date-piu-fiducia-ai-giovani-sognatori-meno-allintelligenza-artificiale-priva-di-sentimento-e-portatrice-dodio",
+      "summary": "Intelligenza artificiale, umanità, giovani, odio: sono le parole chiave del messaggio agli italiani di fine anno da parte del Presidente della Repubblica. Sergio Mattarella non ha nascosto che anche lui qualche giorno fa aveva pensato di a…"
     },
     {
-      "id": "news_e785516c6da9",
-      "title": "“Giudicare il compito e non la persona”, la proposta di Daniela Lucangeli per superare il blocco da prestazione: “Lo sbaglio non è una colpa. Le emozioni guidano ogni apprendiment…",
-      "source_name": "Orizzonte Scuola",
+      "id": "news_8ba8c8e9d384",
+      "title": "Il prof valuta 4 la prova di matematica, ma il ds si impone d’autorità per modificare la valutazione. Grave illecito",
+      "source_name": "Tecnica della Scuola",
       "category": "Scuola & Formazione",
       "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/giudicare-il-compito-e-non-la-persona-la-proposta-di-daniela-lucangeli-per-superare-il-blocco-da-prestazione-lo-sbaglio-non-e-una-colpa-le-emozioni-guidano-ogni-apprendimento/",
-      "summary": "Ansia, paura dell’errore e sensazione di inadeguatezza non sono semplici stati d’animo passeggeri, ma freni biologici capaci di ostacolare la memoria e il ragionamento logico."
-    },
-    {
-      "id": "news_79e5ac29bba8",
-      "title": "Elenchi aggiuntivi GPS ed elenchi regionali per il ruolo, decreti non pubblicati entro il 31 dicembre ma nessuna conseguenza sulle domande da compilare",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/elenchi-aggiuntivi-gps-ed-elenchi-regionali-per-il-ruolo-decreti-non-pubblicati-entro-il-31-dicembre-ma-nessuna-conseguenza-sulle-domande-da-compilare/",
-      "summary": "Attesi entro il 31 dicembre, perché questa è la data inserita nella normativa, i due decreti non sono stati ancora pubblicati dal Ministero dell'Istruzione e del merito."
-    },
-    {
-      "id": "news_9158f609d66e",
-      "title": "Prima 70 euro in meno, poi 50 in più ma rimane il blocco acquisto pc e tablet: la Carta docente per gli insegnanti continua a far parlare di sé",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/prima-70-euro-in-meno-poi-50-in-piu-ma-rimane-il-blocco-acquisto-pc-e-tablet-la-carta-docente-per-gli-insegnanti-continua-a-far-parlare-di-se/",
-      "summary": "Il 2026 è stato un anno importante per la Carta docente, fino a quel momento annualmente riconosciuta agli insegnanti dalla Legge La Buona Scuola del 2015 per un valore di 500 euro."
-    },
-    {
-      "id": "news_2f1539a30118",
-      "title": "Disabilità, dal 1° gennaio 2027 entra in vigore in tutto il Paese la riforma dopo due anni di sperimentazione. Locatelli: “Una svolta non solo organizzativa, ma culturale”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/dal-1-gennaio-2027-entra-in-vigore-in-tutto-il-paese-la-riforma-dopo-due-anni-di-sperimentazione-locatelli-una-svolta-non-solo-organizzativa-ma-culturale/",
-      "summary": "Da oggi, 1° gennaio 2027, entra ufficialmente in vigore su tutto il territorio italiano la piena applicazione della riforma sulla disabilità. Ad annunciarlo, attraverso un video diffuso sui social, è stata il Ministro per le Disabilità Ale…"
+      "url": "https://www.tecnicadellascuola.it/il-prof-valuta-4-la-prova-di-matematica-ma-il-ds-si-impone-dautorita-per-modificare-la-valutazione-grave-illecito",
+      "summary": "Un docente X ci racconta una storia totalmente incredibile. Il suo dirigente scolastico lo convoca più volte in ufficio di presidenza per chiedere la modifica del voto di una prova di matematica di uno studente. In tale prova scritta il pr…"
     },
     {
       "id": "news_03ad4ca531d8",
@@ -406,24 +424,6 @@
       "published_at": "2026-12-31",
       "url": "https://www.tecnicadellascuola.it/harry-potter-serie-tv",
       "summary": "Hogwarts torna in cattedra. Il 25 dicembre sono arrivati su HBO Max i primi due episodi della serie “Harry Potter e la pietra filosofale”, mentre il terzo è atteso il 4 gennaio, a ridosso del rientro in classe. Un’occasione per rileggere l…"
-    },
-    {
-      "id": "news_990f9f43c08a",
-      "title": "“Non mi devi toccare”, da gennaio nelle scuole l’iniziativa del centro dedicato alla studentessa vittima di femminicidio",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/non-mi-devi-toccare-da-gennaio-nelle-scuole-liniziativa-del-centro-dedicato-alla-studentessa-vittima-di-femminicidio",
-      "summary": "“Non mi devi toccare”. Quattro semplici parole che contengono il messaggio più importante, quello per l’educazione e il rispetto, che a partire da gennaio sarà portato nelle scuole italiane dal Centro culturale giovanile Chiara Gualzetti d…"
-    },
-    {
-      "id": "news_6ae4c32a90ea",
-      "title": "Scuola 4.0, quasi 17 milioni di euro per armadietti e nuove dotazioni didattiche: pubblicato il decreto",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/scuola-4-0-quasi-17-milioni-di-euro-per-armadietti-e-nuove-dotazioni-didattiche-pubblicato-il-decreto",
-      "summary": "Con il D.M. 242 del 9 dicembre 2026, il Ministero dell’Istruzione e del Merito ha destinato 16.761.000 euro al finanziamento di progetti finalizzati a garantire la continuità degli interventi del PNRR e, in particolare, dell’investimento 3…"
     },
     {
       "id": "news_3b59444995ce",
