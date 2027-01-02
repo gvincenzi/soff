@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T23:55:08Z",
-  "count": 96,
+  "generated_at": "2027-01-02T14:42:45Z",
+  "count": 87,
   "sources": [
     "ANSA Economia",
     "INAIL News",
@@ -12,6 +12,249 @@
   ],
   "news": [
     {
+      "id": "news_d8da81d9b61d",
+      "title": "Assolombarda, Ferraris nuovo direttore generale",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2027-01-02",
+      "url": "https://www.ilsole24ore.com/art/assolombarda-ferraris-nuovo-direttore-generale-AJkn8H2C",
+      "summary": "Innovazione, trasformazione digitale, internazionalizzazione . Sono i pilastri centrali della nuova direzione di Assolombarda, assegnata a Cristian Ferraris. Nomina deliberata dal Consiglio di Presidenza del 14 dicembre scorso con decorren…"
+    },
+    {
+      "id": "news_95aa057155e7",
+      "title": "«Caro vita e incertezza frenano l’arredo. Ma tiene il mercato dei grandi progetti»",
+      "source_name": "Il Sole 24 Ore",
+      "category": "Economia & Lavoro",
+      "published_at": "2027-01-02",
+      "url": "https://www.ilsole24ore.com/art/caro-vita-e-incertezza-frenano-l-arredo-ma-tiene-mercato-grandi-progetti-AJHBpC0C",
+      "summary": "Parla Elia Vismara, presidente di Federlegno arredo: per fine anno si prevede un calo attorno al 3%. Focus su formazione e contract"
+    },
+    {
+      "id": "news_4e2bceba1b35",
+      "title": "Valditara: “La libertà di insegnamento non è libertà di indottrinamento. Continuerò a difendere studenti e docenti”",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/valditara-la-liberta-di-insegnamento-non-e-liberta-di-indottrinamento-continuero-a-difendere-studenti-e-docenti/",
+      "summary": "\"Contro ogni invito all'omertà, contro ogni intimidazione, continuerò a difendere il diritto degli studenti ad avere una istruzione seria e pluralista, capace di favorire la libertà di giudizio e lo spirito critico di ogni giovane\"."
+    },
+    {
+      "id": "news_d4d512f51126",
+      "title": "Gli studenti occupano la scuola, il preside impone loro fino a quattro incontri obbligatori con le Forze dell’ordine",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/a-scuola-dalle-forze-dellordine-ecco-i-provvedimenti-di-un-liceo-in-campania-dopo-assenze-e-occupazione/",
+      "summary": "Gli studenti di un liceo, in provincia di Napoli, coinvolti nelle assenze collettive dei giorni 19, 20 e 21 ottobre e nell'occupazione dell'istituto del 26 ottobre 2026 dovranno partecipare obbligatoriamente a incontri extracurriculari di…"
+    },
+    {
+      "id": "news_ff361b0df645",
+      "title": "80 euro ogni due mesi: al via dal 1° gennaio i moduli per la Carta Acquisti destinata a genitori di bimbi sotto i 3 anni e over 65. MODULI",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/80-euro-ogni-due-mesi-al-via-dal-1-gennaio-i-moduli-per-la-carta-acquisti-destinata-a-genitori-di-bimbi-sotto-i-3-anni-e-over-65-moduli/",
+      "summary": "Dal 1° gennaio sono disponibili sul sito del Ministero dell'Economia e delle Finanze i moduli per richiedere la Carta Acquisti, il contributo di 80 euro bimestrali destinato ai cittadini di età pari o superiore ai 65 anni e ai genitori di…"
+    },
+    {
+      "id": "news_1b865d648fd4",
+      "title": "Sport a Scuola 2026/27, adesioni entro l’8 gennaio per infanzia e primaria",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/sport-a-scuola-2026-27-adesioni-entro-l8-gennaio-per-infanzia-e-primaria/",
+      "summary": "Si avvicina la scadenza per aderire ai progetti “Sport a Scuola” (ex Scuola Attiva) per l'anno scolastico 2026/2027."
+    },
+    {
+      "id": "news_d5f460527d24",
+      "title": "Didattica a distanza per le aree interessate dalla guerra nel golfo. Emirati chiudono asili, scuole e Università",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/didattica-a-distanza-per-le-aree-interessate-dalla-guerra-nel-golfo-emirati-chiudono-asili-scuole-e-universita/",
+      "summary": "Gli Emirati Arabi Uniti spostano online le attività di asili, scuole e istituti di istruzione superiore a partire da lunedì 4 gennaio. La misura riguarda studenti, docenti e personale amministrativo degli istituti pubblici e privati in tut…"
+    },
+    {
+      "id": "news_46d351b7c36a",
+      "title": "Bando INPS screening oncologici e cardiovascolari: chi può partecipare e come fare domanda dall’11 gennaio",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/bando-inps-screening-oncologici-e-cardiovascolari-chi-puo-partecipare-e-come-fare-domanda-dall11-gennaio/",
+      "summary": "Pubblicato il bando INPS 2026-2027 per la prevenzione e la diagnosi precoce delle patologie oncologiche e cardiovascolari."
+    },
+    {
+      "id": "news_30042cc44be7",
+      "title": "Concorso dirigente scolastico: 88 videolezioni, oltre 150 ore di formazione, simulatori e video pillole per il ripasso. Il corso di Orizzonte Scuola è già attivo",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/concorso-dirigenti-il-ministero-prepara-il-nuovo-bando-gioca-danticipo-preparati/",
+      "summary": "Orizzonte Scuola propone un percorso di formazione articolato in 88 videolezioni, oltre 150 ore di formazione e nove aree tematiche, affidato a dirigenti scolastici, professionisti ed esperti delle diverse discipline. Il corso è già attivo…"
+    },
+    {
+      "id": "news_064d41889808",
+      "title": "La ricchezza dei giovani dipende più dall’eredità o dall’istruzione? Ecco cosa risponde uno studio di Bankitalia",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/la-riccheizza-dei-giovani-dipende-di-piu-dalleredita-o-dallistruzione-ecco-cosa-risponde-uno-studio-di-bankitalia/",
+      "summary": "Le eredità possono aiutare le generazioni più giovani ad accumulare patrimonio, ma rischiano anche di trasmettere nel tempo i vantaggi economici delle famiglie più ricche. È il doppio effetto evidenziato da uno studio della Banca d’Italia,…"
+    },
+    {
+      "id": "news_a35b25e3707f",
+      "title": "“Carta docente a 500 euro e buoni pasto per docenti e ATA”, ecco cosa chiede ANIEF tramite gli emendamenti al Decreto Milleproroghe",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/carta-docente-a-500-euro-e-buoni-pasto-per-docenti-e-ata-ecco-cosa-chiede-anief-tramite-gli-emendamenti-al-decreto-milleproroghe/",
+      "summary": "Nei prossimi giorni il sindacato autonomo Anief presenterà una serie di emendamenti per modificare il decreto Milleproroghe 2027 (decreto-legge 31 dicembre 2026, n. 244), pubblicato nella Gazzetta Ufficiale n. 303 del 31 dicembre 2026 ed e…"
+    },
+    {
+      "id": "news_413f48ed7d3d",
+      "title": "Concorso docenti 2027, prezzi in promozione sui corsi di preparazione di Orizzonte Scuola: videolezioni, simulatori, mappe mentali e giochi interattivi",
+      "source_name": "Orizzonte Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.orizzontescuola.it/concorso-docenti-2027-preparati-in-anticipo-con-i-corsi-di-orizzonte-scuola-videolezioni-simulatori-mappe-mentali-e-giochi-interattivi-prezzi-in-promozione/",
+      "summary": "Pubblicati i bandi per Infanzia-Primaria (scopri i posti messi a bando) e Secondaria I e II grado (scopri i posti messi a bando) Preparati con noi Corsi, giunti alla seconda edizione, che combinano videolezioni, materiali didattici, eserci…"
+    },
+    {
+      "id": "news_4476fd84e433",
+      "title": "Registrazioni in classe, USB contro Valditara: “La scuola non è il Grande Fratello”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/registrazioni-in-classe-usb-contro-valditara-la-scuola-non-e-il-grande-fratello",
+      "summary": "Il caso della registrazione in classe di una docente che avrebbe criticato il Governo continua a far discutere. USB Scuola contesta il ministro dell’Istruzione Giuseppe Valditara, secondo cui uno studente può usare il cellulare per documen…"
+    },
+    {
+      "id": "news_f2a7f35af97a",
+      "title": "Audio della prof contro Meloni, Valditara: “Contro ogni invito all’omertà”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/audio-della-prof-contro-meloni-valditara-contro-ogni-invito-allomerta",
+      "summary": "Il ministro Giuseppe Valditara difende la studentessa sospesa per cinque giorni dopo aver registrato in classe una docente che avrebbe attaccato il Governo Meloni. Per il ministro va tutelato il diritto a un’istruzione pluralista, contrast…"
+    },
+    {
+      "id": "news_4c73c3506f34",
+      "title": "Milleproroghe 2027 in Gazzetta Ufficiale, Anief chiede buoni pasto e ritorno della Carta del docente a 500 euro",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/milleproroghe-2027-in-gazzetta-ufficiale-anief-chiede-buoni-pasto-e-ritorno-della-carta-del-docente-a-500-euro",
+      "summary": "Il decreto Milleproroghe 2027 è in Gazzetta Ufficiale. Il decreto-legge n. 244 del 31 dicembre 2026, pubblicato lo stesso giorno e in vigore dal 1° gennaio, dovrà essere convertito in legge entro 60 giorni. Secondo Anief, però, il passaggi…"
+    },
+    {
+      "id": "news_399198bad08e",
+      "title": "Dispersione scolastica, nuovi finanziamenti nella Legge di Bilancio 2027: dal D.M. 170/2022 al coinvolgimento del territorio",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/dispersione-scolastica-nuovi-finanziamenti-nella-legge-di-bilancio-2027-dal-d-m-170-2022-al-coinvolgimento-del-territorio",
+      "summary": "Con la legge 30 dicembre 2026, n. 242, è stato istituito un fondo di due milioni di euro, ripartiti tra il 2027 e il 2028, destinato al contrasto della dispersione scolastica e dell’abbandono precoce dei percorsi di istruzione e formazione…"
+    },
+    {
+      "id": "news_fbe313296915",
+      "title": "Il dirigente scolastico e i suoi collaboratori hanno l’obbligo di prevenire e contrastare il clima stressogeno a scuola",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/il-dirigente-scolastico-e-i-suoi-collaboratori-hanno-lobbligo-di-prevenire-e-contrastare-il-clima-stressogeno-a-scuola",
+      "summary": "Una docente X ci scrive denunciando che nella sua scuola c’è un clima altamente stressogeno generato dalla poca attenzione organizzativa da parte del dirigente scolastico e dei suoi collaboratori. Ordini di servizio che arrivano all’ultimo…"
+    },
+    {
+      "id": "news_cacce137e586",
+      "title": "Occupano la scuola e saltano le lezioni, il Dirigente scolastico dispone incontri obbligatori con esperti di diritto e con le Forze dell’ordine",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/occupano-la-scuola-e-saltano-le-lezioni-il-dirigente-scolastico-dispone-incontri-obbligatori-con-esperti-di-diritto-e-con-le-forze-dellordine",
+      "summary": "Incontri obbligatori di educazione alla legalità, tenuti da esperti di diritto e rappresentanti delle Forze dell’ordine, per gli studenti che hanno partecipato ad assenze collettive reiterate e all’occupazione dei locali scolastici. È quan…"
+    },
+    {
+      "id": "news_390332ca27b1",
+      "title": "Quando si torna a scuola? Le date regione per regione",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/quando-si-torna-a-scuola",
+      "summary": "Le campanelle si sono fermate il 23 dicembre in gran parte del Paese, per tornare a suonare dopo l’Epifania. Il calendario scolastico 2026/2027 prevede però qualche differenza tra le regioni, con inizio e fine delle vacanze spostati di un…"
+    },
+    {
+      "id": "news_ea94ba3c642b",
+      "title": "Dispersione scolastica, a Torino il quartiere in cui si cresce e le risorse familiari pesano",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/dispersione-scolastica-a-torino-il-quartiere-in-cui-si-cresce-e-le-risorse-familiari-pesano",
+      "summary": "A Torino il quartiere in cui si cresce e le risorse familiari pesano sul percorso scolastico. Lo mostra la ricerca pubblicata su Ricreazione, rivista curata dal presidente Invalsi Roberto Ricci, sulla dispersione implicita, che riguarda ch…"
+    },
+    {
+      "id": "news_c42ff11c7eb9",
+      "title": "Sostegno in Sicilia, in arrivo 1.115 docenti: ecco i posti città per città",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/sostegno-in-sicilia-in-arrivo-1-115-docenti-ecco-i-posti-citta-per-citta",
+      "summary": "Oltre mille insegnanti di sostegno in più per le scuole siciliane. Dopo le proteste sollevate dalla Flc Cgil, l’Ufficio scolastico regionale ha emanato il decreto che integra i posti per l’anno scolastico 2026/2027. Alla ripresa delle lezi…"
+    },
+    {
+      "id": "news_4d9fb1fdad82",
+      "title": "Concorsi docenti 2027, dal 4 all’8 gennaio 2027 lo scioglimento della riserva",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/concorsi-docenti-2027-dal-4-all8-gennaio-2027-lo-scioglimento-della-riserva",
+      "summary": "Con l’avviso n. 38274 del 17 dicembre 2026, il Ministero dell’Istruzione e del Merito ha comunicato le date di apertura delle funzioni telematiche per la presentazione delle istanze di scioglimento della riserva per la partecipazione ai co…"
+    },
+    {
+      "id": "news_889499ab5288",
+      "title": "IA a scuola, Profumo: “Risultati migliori non significano sempre imparare di più. Ecco qual è il ruolo insostituibile del docente”",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/ia-a-scuola-profumo-risultati-migliori-non-significano-sempre-imparare-di-piu-ecco-qual-e-il-ruolo-insostituibile-del-docente",
+      "summary": "Con l’intelligenza artificiale oggi uno studente può tradurre un brano o scrivere un tema in pochi secondi. Ma quanto impara davvero? È l’interrogativo al centro dell’intervento pubblicato oggi su La Stampa da Francesco Profumo, già minist…"
+    },
+    {
+      "id": "news_12aebacb9d54",
+      "title": "Bocciatura di un’alunna con fobia scolastica, il TAR esclude il risarcimento dei danni",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/bocciatura-di-unalunna-con-fobia-scolastica-il-tar-esclude-il-risarcimento-dei-danni",
+      "summary": "Con la sentenza n. 600 del 24 dicembre 2026, il TAR Abruzzo, sezione staccata di Pescara, ha respinto la richiesta di risarcimento dei danni avanzata dai genitori di un’alunna che, inizialmente non ammessa all’Esame di Stato conclusivo del…"
+    },
+    {
+      "id": "news_2ca7aec8309b",
+      "title": "Valutazione dirigenti scolastici: come funziona? I target e chi se ne occupa",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/valutazione-dirigenti-scolastici-come-funziona-i-target-e-chi-se-ne-occupa",
+      "summary": "A partire dall’anno scolastico 2024-2025 è stata introdotta la valutazione dei dirigenti scolastici attraverso un Sistema nazionale che tiene conto dei risultati, definiti e misurati, raggiunti dai singoli dirigenti scolastici. Tale valuta…"
+    },
+    {
+      "id": "news_0ae749effc0c",
+      "title": "Inizio anno, tempo di formazione per docenti e personale? I corsi per le scuole della Tecnica della Scuola",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/inizio-anno-tempo-di-formazione-per-docenti-e-personale-i-corsi-per-le-scuole-della-tecnica-della-scuola",
+      "summary": "La gestione di un’istituzione scolastica moderna richiede competenze sempre più trasversali, aggiornate e immediatamente spendibili. Per i Dirigenti Scolastici, la scelta dei percorsi di aggiornamento per il proprio personale rappresenta u…"
+    },
+    {
+      "id": "news_925badfff343",
+      "title": "eCampus 30 Cfu ex art.13, iscrizioni aperte: scadenze, bando e informazioni utili",
+      "source_name": "Tecnica della Scuola",
+      "category": "Scuola & Formazione",
+      "published_at": "2027-01-02",
+      "url": "https://www.tecnicadellascuola.it/ecampus-30-cfu-ex-art-13-iscrizioni-aperte-scadenze-bando-e-informazioni-utili",
+      "summary": "I percorsi abilitanti da 30 CFU, molto attesi da tanti docenti di ruolo che aspirano a prendere l’abilitazione per un’altra classe di concorso e successivamente utilizzarla ai fini del passaggio di ruolo o di cattedra, sono ripartiti. Al m…"
+    },
+    {
       "id": "news_eb7ffdb01399",
       "title": "Condono, cedolare e bonus, tutte le novità per la casa del 2027",
       "source_name": "ANSA Economia",
@@ -19,96 +262,6 @@
       "published_at": "2027-01-01",
       "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html",
       "summary": "Confermate le detrazioni per le ristrutturazioni e le agevolazioni sui mobili"
-    },
-    {
-      "id": "news_2e63e15a5dfb",
-      "title": "“Glielo dia”, dice Galimberti: perché secondo il filosofo negare il cellulare in quarta elementare isola i bambini dalla classe",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/glielo-dia-dice-galimberti-perche-secondo-il-filosofo-negare-il-cellulare-in-quarta-elementare-isola-i-bambini-dalla-classe/",
-      "summary": "Intervenuto nel programma Lezioni private di Luca Sommi per approfondire il tema della paura e dell'angoscia, il filosofo Umberto Galimberti ha analizzato il modo in cui la tecnologia ha trasformato l'esistenza contemporanea, soffermandosi…"
-    },
-    {
-      "id": "news_267581f1e311",
-      "title": "Perché leggere ai bambini è “un dono magico”: le tre dimensioni della lettura condivisa spiegate da Alberto Pellai",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/perche-leggere-ai-bambini-e-un-dono-magico-le-tre-dimensioni-della-lettura-condivisa-spiegate-da-alberto-pellai/",
-      "summary": "Sfogliare un albo illustrato insieme a un bambino non è soltanto un piacevole passatempo prima della nanna, ma uno degli strumenti più efficaci per accompagnarne la crescita interiore. Ospite della trasmissione Geo su Rai Tre, lo psicotera…"
-    },
-    {
-      "id": "news_c28afb6d622e",
-      "title": "Ansia scolastica, come devono collaborare scuola e famiglia? La psicologa: “Ognuno con il proprio ruolo”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/ansia-scolastica-come-devono-collaborare-scuola-e-famiglia-la-psicologa-ognuno-con-il-proprio-ruolo/",
-      "summary": "A evidenziarlo è stata Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, il format di Orizzonte Scuola condotto da Francesco Bunetto."
-    },
-    {
-      "id": "news_722edc4f15aa",
-      "title": "Borse di studio INPS per università e specializzazione 2024/25, domande dal 26 gennaio al 25 febbraio",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/borse-di-studio-inps-per-universita-e-specializzazione-2024-25-domande-dal-26-gennaio-al-25-febbraio/",
-      "summary": "L'INPS ha pubblicato il bando di concorso “Borse di studio per corsi universitari di laurea e corsi universitari di specializzazione post lauream 2024-2025”, destinato a sostenere gli studenti nei percorsi di formazione universitaria e di…"
-    },
-    {
-      "id": "news_5c069be58854",
-      "title": "Smartphone, 50 minuti a notte per gli adolescenti anche se il giorno dopo c’è scuola: è lui a rubare il sonno o lo si usa perché non si dorme? Lo studio",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/smartphone-50-minuti-a-notte-per-gli-adolescenti-anche-se-il-giorno-dopo-ce-scuola-e-lui-a-rubare-il-sonno-o-lo-si-usa-perche-non-si-dorme-lo-studio/",
-      "summary": "Cinquanta minuti. È il tempo che un gruppo di adolescenti americani ha passato in media con lo smartphone in mano tra le dieci di sera e le sei del mattino, nelle notti in cui il giorno dopo c'era scuola."
-    },
-    {
-      "id": "news_10ba70c3d8ef",
-      "title": "Minori, più di 1 su 4 a rischio povertà o esclusione sociale: il report Unicef",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/minori-piu-di-1-su-4-a-rischio-poverta-o-esclusione-sociale-il-report-unicef/",
-      "summary": "In Italia più di un minore su quattro vive a rischio di povertà o di esclusione sociale. Sono circa 2,4 milioni tra bambini e ragazzi, un po' meno dell'anno precedente."
-    },
-    {
-      "id": "news_ad2cfb10e23e",
-      "title": "“Abbiamo fatto un guaio enorme”, Gratteri contro le serie TV violente imitate dai ragazzi: “Si dia spazio a figure positive come docenti, poliziotti o sacerdoti”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/abbiamo-fatto-un-guaio-enorme-nicola-gratteri-contro-le-serie-tv-violente-imitate-dai-ragazzi-si-dia-spazio-a-figure-positive-come-docenti-poliziotti-o-sacerdoti/",
-      "summary": "Nel corso della puntata di Lezioni private condotta da Luca Sommi e dedicata al tema della paura, il procuratore Nicola Gratteri ha tracciato un quadro ampio e diretto del rapporto tra criminalità organizzata e nuove generazioni. L'articol…"
-    },
-    {
-      "id": "news_4ee2c0a65374",
-      "title": "“Il docente di oggi non è più un modello”, lo sfogo di Caccamo su stipendi bassi, perdita di autorevolezza e ragazzi che vogliono solo essere ricchi",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/il-docente-di-oggi-non-e-piu-un-modello-lo-sfogo-di-filippo-caccamo-su-stipendi-bassi-perdita-di-autorevolezza-e-ragazzi-che-vogliono-solo-essere-ricchi/",
-      "summary": "Durante un'intervista al podcast Il Caffettino, l'ex docente di lettere, Filippo Caccamo (oggi attore comico) ha tracciato un quadro critico della situazione attuale degli insegnanti nella scuola, concentrando l'attenzione sulla perdita di…"
-    },
-    {
-      "id": "news_60a953b3e907",
-      "title": "“Meno nozioni e più pensiero”, la sfida di Lorenzoni contro la didattica trasmissiva: “La fretta uccide la curiosità”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/meno-nozioni-e-piu-pensiero-la-sfida-di-franco-lorenzoni-contro-la-didattica-trasmissiva-la-fretta-uccide-la-curiosita/",
-      "summary": "Mettere da parte la fretta di completare il programma per restituire tempo al pensiero e al dialogo: è l’impostazione pedagogica portata avanti dal maestro ed educatore Franco Lorenzoni, fondatore della Casa-laboratorio di Cenci."
-    },
-    {
-      "id": "news_8c4a3f215a26",
-      "title": "“L’eccellenza come unico traguardo”, perché secondo Andreoli gli adolescenti temono il fallimento: “Troppa pressione spegne i ragazzi”",
-      "source_name": "Orizzonte Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.orizzontescuola.it/leccellenza-come-unico-traguardo-perche-secondo-stefania-andreoli-gli-adolescenti-temono-il-fallimento-troppa-pressione-spegne-i-ragazzi/",
-      "summary": "Crisi di panico prima di una prova, timore costante di deludere e senso di inadeguatezza legato al rendimento: è la fotografia della salute mentale giovanile tracciata dalla psicoterapeuta Stefania Andreoli."
     },
     {
       "id": "news_5771ec6abf31",
@@ -246,51 +399,6 @@
       "summary": "Docenti stanchi e impoveriti: sette su dieci desiderano, in occasione del Natale 2026, “semplicemente” stipendi più alti, mentre due su tre vorrebbero che la propria professione fosse considerata usurante, probabilmente anche ai fini pensi…"
     },
     {
-      "id": "news_66c3d6485e07",
-      "title": "Adhd, cos’è? Ogni studente ha tempi e modi diversi di apprendere: ecco cosa devono sapere i docenti",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.tecnicadellascuola.it/adhd-cose-ogni-studente-ha-tempi-e-modi-diversi-di-apprendere-ecco-cosa-devono-sapere-i-docenti",
-      "summary": "In una classe, ogni studente ha tempi, modalità di apprendimento e capacità di gestione dell’attenzione differenti. Quando però la distrazione, l’impulsività e l’irrequietezza diventano difficoltà costanti, è importante saper riconoscere i…"
-    },
-    {
-      "id": "news_06dc071228e9",
-      "title": "Riforma disabilità in vigore dal 1° gennaio 2027: quali novità? Ecco cosa cambia per il mondo della scuola",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.tecnicadellascuola.it/riforma-disabilita-in-vigore-dal-1-gennaio-2027-quali-novita-ecco-cosa-cambia-per-il-mondo-della-scuola",
-      "summary": "Non solo nuovo Pei: si parla da mesi della cosiddetta “riforma della disabilità” che dovrebbe partire dal 1° gennaio 2027. Ma di cosa si tratta? Cosa cambierà? Quali sono i punti interessanti per famiglie e docenti di sostegno? Cambia la m…"
-    },
-    {
-      "id": "news_3a31d4ff5071",
-      "title": "Quali sono alcuni esempi di grammatica valenziale in italiano? Ecco come imparare la struttura delle frasi",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.tecnicadellascuola.it/quali-sono-alcuni-esempi-di-grammatica-valenziale-in-italiano-ecco-come-imparare-la-struttura-delle-frasi",
-      "summary": "Quante volte gli alunni imparano le regole grammaticali senza riuscire davvero a comprenderne il funzionamento? Per rendere lo studio della lingua più efficace, può essere utile cambiare prospettiva: partire dal verbo, capire quali element…"
-    },
-    {
-      "id": "news_5fd61bb87c69",
-      "title": "Concorso dirigenti scolastici, corso di preparazione online:",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.tecnicadellascuola.it/concorso-dirigenti-scolastici-corso-di-preparazione-online",
-      "summary": "Diventare Dirigente Scolastico è una delle tappe più prestigiose e complesse nella carriera di un docente. Per guidare un’istituzione scolastica non bastano l’entusiasmo e l’esperienza sul campo: occorre una padronanza solida e trasversale…"
-    },
-    {
-      "id": "news_a99b1812f22c",
-      "title": "Quali sono le competenze digitali dei docenti? Il corso che le certifica",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2027-01-01",
-      "url": "https://www.tecnicadellascuola.it/quali-sono-le-competenze-digitali-dei-docenti-il-corso-che-le-certifica",
-      "summary": "Che cosa significa, oggi, essere un docente competente? La professionalità insegnante ha subito una trasformazione profonda, che non riguarda solo l’adozione di strumenti digitali, ma investe la stessa concezione del ruolo educativo. Proge…"
-    },
-    {
       "id": "news_2a89e29edd4f",
       "title": "Portale delle prestazioni occasionali: nuova sezione da gennaio 2027",
       "source_name": "INPS News",
@@ -306,15 +414,6 @@
       "category": "Previdenza & Bonus",
       "published_at": "2026-12-31",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.dsu-per-il-calcolo-dell-isee-aggiornato-il-modello.html",
-      "summary": ""
-    },
-    {
-      "id": "news_d2ad4f62c84e",
-      "title": "Caregiver familiari: da lunedì 4 gennaio al via le domande",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-31",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
       "summary": ""
     },
     {
@@ -336,103 +435,13 @@
       "summary": ""
     },
     {
-      "id": "news_15d1af8c5758",
-      "title": "Sarà un 2027 “tirchio” di ponti, poco importa ai docenti costretti a prendere le ferie sempre a luglio e agosto",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
+      "id": "news_d2ad4f62c84e",
+      "title": "Caregiver familiari: da lunedì 4 gennaio al via le domande",
+      "source_name": "INPS News",
+      "category": "Previdenza & Bonus",
       "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/sara-un-2027-tirchio-di-ponti-poco-importa-ai-docenti-costretti-a-prendere-le-ferie-sempre-a-luglio-e-agosto",
-      "summary": "Finisce un anno. Per molti lavoratori è tempo di resoconti, ma anche di guardare ai momenti di relax dell’anno che verrà. Quali opportunità di ferie regala il 2027 per coloro che svolgono professioni non con turnazioni continue, compresi i…"
-    },
-    {
-      "id": "news_b54558b1064c",
-      "title": "Telefono cellulare proibito a scuola, la regola salta se il docente parla a vanvera. Valditara: gli studenti hanno diritto di registrare un prof indottrinatore pagato dai contribu…",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/telefono-cellulare-proibito-a-scuola-la-regola-salta-se-il-docente-parla-a-vanvera-valditara-gli-studenti-hanno-diritto-di-registrare-un-prof-indottrinatore-pagato-dai-contribuenti",
-      "summary": "“Il cellulare non deve essere utilizzato in classe, e lo ribadisco, ma se uno studente deve documentare un fatto che viola norme ha il diritto di farlo. Sia perché collabora con le istituzioni, sia perché esercita un proprio diritto primar…"
-    },
-    {
-      "id": "news_a8fd855bd548",
-      "title": "Strumenti musicali, dalla Manovra 500 euro di sconto per 16mila studenti che vorranno acquistarli. La ministra Bernini: la bellezza s’impara, si comincia con una chitarra",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/strumenti-musicali-dalla-manovra-500-euro-di-sconto-per-16mila-studenti-che-vorranno-acquistarlo-la-ministra-bernini-la-bellezza-simpara-si-comincia-con-una-chitarra",
-      "summary": "Un contributo fino a 500 euro annui per l’acquisto di uno strumento musicale nell’anno 2027: a beneficiarne saranno gli studenti iscritti al primo anno dei conservatori e dei licei musicali e coreutici statali: a permetterlo è uno degli em…"
-    },
-    {
-      "id": "news_97a094c96c45",
-      "title": "Elenchi aggiuntivi GPS I fascia 2027/2028, atteso oggi il decreto: requisiti, scioglimento riserva e nuove assunzioni in ruolo",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/elenchi-aggiuntivi-gps-i-fascia-2027-2028-atteso-oggi-il-decreto-requisiti-scioglimento-riserva-e-nuove-assunzioni-in-ruolo",
-      "summary": "Secondo quanto disposto dall’articolo 10 dell’Ordinanza Ministeriale n. 27 del 16 febbraio 2026, scade oggi, 31 dicembre 2026, il termine entro cui il Ministro dell’Istruzione e del Merito è chiamato a emanare il decreto per la costituzion…"
-    },
-    {
-      "id": "news_f04497fa62d2",
-      "title": "Carta Docente ridotta, contratto scuola firmato, stop agli istituti tecnici, Nuove Indicazioni Nazionali: il 2026 per i docenti",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/carta-docente-ridotta-contratto-scuola-firmato-stop-agli-istituti-tecnici-nuove-indicazioni-nazionali-il-2026-per-i-docenti",
-      "summary": "Il 2026 è stato un anno particolarmente intenso per la scuola italiana. Non si è trattato soltanto di un susseguirsi di novità amministrative, ma di un periodo nel quale sono intervenuti cambiamenti destinati a incidere sulla didattica, su…"
-    },
-    {
-      "id": "news_2ffa53841e1e",
-      "title": "Concorso docenti secondaria, cambiano gli USR responsabili: il decreto con le nuove aggregazioni regionali",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-secondaria-cambiano-gli-usr-responsabili-il-decreto-con-le-nuove-aggregazioni-regionali",
-      "summary": "Con il decreto n. 2943 del 31 dicembre 2026, il Ministero dell’Istruzione e del Merito ha definito una nuova mappa degli Uffici Scolastici Regionali (USR) responsabili delle singole procedure concorsuali su posto comune per la scuola secon…"
-    },
-    {
-      "id": "news_f15d9aabc126",
-      "title": "Concorso docenti 2027, attenzione alle nuove aggregazioni regionali delle procedure: decreti MIM",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-attenzione-alle-nuove-aggregazioni-regionali-delle-procedure-decreti-mim",
-      "summary": "Con i decreti direttoriali n. 2942 e n. 2943 del 31 dicembre 2026, il Ministero dell’Istruzione e del Merito ha disposto ulteriori aggregazioni territoriali delle procedure concorsuali per l’accesso ai ruoli del personale docente. I provve…"
-    },
-    {
-      "id": "news_60cba9fd88e7",
-      "title": "Docente con due lauree e 18 anni di precariato: “Ho fatto anche la donna delle pulizie per arrivare a fine mese”",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/docente-con-due-lauree-e-18-anni-di-precariato-ho-fatto-anche-la-donna-delle-pulizie-per-arrivare-a-fine-mese",
-      "summary": "Due lauree, diciotto anni tra i banchi e un posto fisso che non arriva. È la storia di una donna di 55 anni, docente di Storia dell’Arte di Rimini, raccontata al Corriere della Sera in un’intervista passata. Una vicenda che riporta l’atten…"
-    },
-    {
-      "id": "news_88ee1fa87246",
-      "title": "“Vi auguro di perdervi tutte le volte che sarà necessario”: la lettera di fine anno di Enrico Galiano ai giovani",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/vi-auguro-di-perdervi-tutte-le-volte-che-sara-necessario-la-lettera-di-fine-anno-di-enrico-galiano-ai-giovani",
-      "summary": "“Vi auguro di non sapere che strada prendere. Vi auguro di non avere idea di chi volete diventare”. È il messaggio di fine anno rivolto ai ragazzi da Enrico Galiano, docente, scrittore e content creator, su Il Libriaio. Auguri non convenzi…"
-    },
-    {
-      "id": "news_e1e26ba99060",
-      "title": "Harry Potter serie TV, che cosa insegna Hogwarts ai professori di oggi",
-      "source_name": "Tecnica della Scuola",
-      "category": "Scuola & Formazione",
-      "published_at": "2026-12-31",
-      "url": "https://www.tecnicadellascuola.it/harry-potter-serie-tv",
-      "summary": "Hogwarts torna in cattedra. Il 25 dicembre sono arrivati su HBO Max i primi due episodi della serie “Harry Potter e la pietra filosofale”, mentre il terzo è atteso il 4 gennaio, a ridosso del rientro in classe. Un’occasione per rileggere l…"
-    },
-    {
-      "id": "news_3b59444995ce",
-      "title": "Accordo con Lendlease, Principia si riprende 112mila mq nel quartiere Mind",
-      "source_name": "Il Sole 24 Ore",
-      "category": "Economia & Lavoro",
-      "published_at": "2026-12-30",
-      "url": "https://www.ilsole24ore.com/art/accordo-lendlease-principia-si-riprende-112mila-mq-quartiere-mind-AJKia00C",
-      "summary": "Principia e Lendlease hanno chiuso un accordo che apre una nuova fase di sviluppo di Mind, Milano Innovation District, grazie al quale Principia assume la piena proprietà di aree per..."
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
+      "summary": ""
     },
     {
       "id": "news_ed42bfb285a2",
@@ -784,96 +793,6 @@
       "published_at": "2026-12-21",
       "url": "https://www.istat.it/microdati/rilevazione-continua-sulle-forze-di-lavoro-dati-longitudinali-a-12-mesi-di-distanza/",
       "summary": "Online i metadati dal 2021 al 2026"
-    },
-    {
-      "id": "news_8dce37cf991f",
-      "title": "Pensionati: il cedolino di pensione di gennaio 2027",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
-      "summary": ""
-    },
-    {
-      "id": "news_76a9a2d6cdb0",
-      "title": "Contact Center: variazioni di orario per le festività natalizie",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.contact-center-variazioni-di-orario-per-le-festivit-natalizie.html",
-      "summary": ""
-    },
-    {
-      "id": "news_f03efc62d44f",
-      "title": "L’Istituto premiato agli European Excellence Awards 2026",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.l-istituto-premiato-agli-european-excellence-awards-2026.html",
-      "summary": ""
-    },
-    {
-      "id": "news_ea3e59f8177e",
-      "title": "Assegno sociale: nuova funzionalità nel servizio",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-sociale-nuova-funzionalit-nel-servizio.html",
-      "summary": ""
-    },
-    {
-      "id": "news_f92bad32071b",
-      "title": "Certificato medico introduttivo: precisazione sull’invio dei dati socioeconomici",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.certificato-medico-introduttivo-precisazione-sull-invio-dei-dati-socioeconomici.html",
-      "summary": ""
-    },
-    {
-      "id": "news_46027d0db3f6",
-      "title": "Home Care Premium 2025: modifica del bando di concorso",
-      "source_name": "INPS News",
-      "category": "Previdenza & Bonus",
-      "published_at": "2026-12-18",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.home-care-premium-2025-modifica-del-bando-di-concorso.html",
-      "summary": ""
-    },
-    {
-      "id": "news_99408560cfbe",
-      "title": "Civ Inail, al via l’ottava consiliatura. Roberta Turi eletta alla presidenza",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-18",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.civ-inail-al-via-l-ottava-consiliatura-roberta-turi-eletta-alla-presidenza.html",
-      "summary": "Alla presenza del ministro Calderone, la Direzione generale di piazzale Pastore ha ospitato la riunione di insediamento dell’organo che definisce linee di indirizzo e obiettivi strategici pluriennali dell’ente"
-    },
-    {
-      "id": "news_a9e926feeeb0",
-      "title": "Dal rilancio del Santa Lucia al decreto 159, la tutela globale integrata del lavoratore al centro del XXV seminario nazionale degli avvocati Inail",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-18",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.dal-rilancio-del-santa-lucia-al-decreto-159-la-tutela-globale-integrata-del-lavoratore-al-centro-del-xxv-seminario-nazionale-degli-avvocati-inail.html",
-      "summary": "Nella doppia cornice della Direzione generale di piazzale Pastore e della Pontificia Università Lateranense, giuristi, rappresentanti delle istituzioni ed esperti si sono confrontati sul ruolo dell’avvocatura pubblica di fronte alle trasfo…"
-    },
-    {
-      "id": "news_3b03bc4d0e5d",
-      "title": "Inail Umbria e Federmanager Perugia per la sicurezza sul lavoro nei comportamenti",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-18",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-umbria-e-federmanager-perugia-per-la-sicurezza-sul-lavoro-nei-comportamenti.html",
-      "summary": "Al centro dell'incontro la realizzazione di attività in sinergia finalizzate alla tutela integrata dei lavoratori"
-    },
-    {
-      "id": "news_40a030b4c5b7",
-      "title": "Rating di sinistrosità e prevenzione, dall’Inail un nuovo strumento per migliorare la sicurezza sul lavoro",
-      "source_name": "INAIL News",
-      "category": "Sicurezza & Lavoro",
-      "published_at": "2026-12-18",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.rating-di-sinistrosit--e-prevenzione--dall-inail-un-nuovo-strumento-per-migliorare-la-sicurezza-sul-lavoro.html",
-      "summary": "L’applicativo consente alle aziende assicurate, al momento della Gestione Industria e Servizi, di misurare le proprie performance, confrontarsi con benchmark omogenei e orientare nuovi investimenti in prevenzione"
     }
   ]
 }
